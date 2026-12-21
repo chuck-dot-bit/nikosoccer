@@ -10,7 +10,7 @@ export function Footer() {
           <p className="footer-brand">
             nikosoccer<span>.football</span>
           </p>
-          <p className="footer-line">Niko Samchuck · Goalkeeper · Class of 2027 · Vancouver, BC</p>
+          <p className="footer-line">Niko — #1 Keeper · Class of 2027 · Vancouver, BC</p>
         </div>
         <nav className="footer-nav" aria-label="Footer">
           {nav.map((item) => (

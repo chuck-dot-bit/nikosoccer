@@ -6,7 +6,7 @@ import { formatBriefDate, storiesIn } from "@/lib/brief";
 import { pageMeta } from "@/lib/seo";
 
 const description =
-  "Sportsbook jingles, goalkeeper howlers, and the viral moments that made the week funnier, written by Niko Samchuck.";
+  "Sportsbook jingles, goalkeeper howlers, and the viral moments that made the week funnier, written by Niko.";
 
 export const metadata: Metadata = pageMeta({
   title: "Laughs",
@@ -31,7 +31,7 @@ export default function LaughsPage() {
       <PageHeader
         kicker="The Sharp Keeper"
         title="Laughs"
-        lede="Jingles, howlers, and the clips fans could not stop sending around. · By Niko Samchuck"
+        lede="Jingles, howlers, and the clips fans could not stop sending around. · By Niko"
       />
       <SectionTabs current="/laughs" />
       <BriefList stories={stories} />

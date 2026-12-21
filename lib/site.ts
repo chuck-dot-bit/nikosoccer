@@ -34,9 +34,9 @@ export const clubSeason = {
 export const recruitingEmail = "nikostef2025@gmail.com";
 export const recruitingLabel = "Scholarship Recruiting Inquiries";
 export const recruitingMailto =
-  "mailto:nikostef2025@gmail.com?subject=Scholarship%20Recruiting%20Inquiry%20%E2%80%94%20Niko%20Samchuck";
+  "mailto:nikostef2025@gmail.com?subject=Recruiting%20Inquiry%20%E2%80%94%20Niko%20%28Class%20of%202027%20GK%29";
 export const recruitingGmail =
-  "https://mail.google.com/mail/?view=cm&to=nikostef2025@gmail.com&su=Scholarship%20Recruiting%20Inquiry%20%E2%80%94%20Niko%20Samchuck";
+  "https://mail.google.com/mail/?view=cm&to=nikostef2025@gmail.com&su=Recruiting%20Inquiry%20%E2%80%94%20Niko%20%28Class%20of%202027%20GK%29";
 
 export const playerStats = [
   { label: "Class of", value: "2027" },
@@ -141,4 +141,4 @@ export const bio = [
 ] as const;
 
 export const siteDescription =
-  "Niko Samchuck is a Class of 2027 goalkeeper from Vancouver, BC. Highlight reel, teams, and accomplishments for college coaches, plus goalkeeper training notes.";
+  "Niko is a Class of 2027 goalkeeper from Vancouver, BC. Highlight reel, teams, and accomplishments for college coaches, plus goalkeeper training notes.";

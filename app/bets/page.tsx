@@ -6,7 +6,7 @@ import { formatBriefDate, storiesIn } from "@/lib/brief";
 import { pageMeta } from "@/lib/seo";
 
 const description =
-  "Odds, sportsbook economics, and the math behind a ticket, written by Niko Samchuck for The Sharp Keeper.";
+  "Odds, sportsbook economics, and the math behind a ticket, written by Niko for The Sharp Keeper.";
 
 export const metadata: Metadata = pageMeta({
   title: "Bets",
@@ -31,7 +31,7 @@ export default function BetsPage() {
       <PageHeader
         kicker="The Sharp Keeper"
         title="Bets"
-        lede="Money, odds, and the house edge. Sports betting is for adults where it is legal. · By Niko Samchuck"
+        lede="Money, odds, and the house edge. Sports betting is for adults where it is legal. · By Niko"
       />
       <SectionTabs current="/bets" />
       <BriefList stories={stories} />

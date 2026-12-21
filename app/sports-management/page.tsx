@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { revenueStreams } from "@/lib/sports";
 
 const description =
-  "How the sporting world makes money: a 16-point look at media rights, sponsorship, matchday, transfers, and the rest of the business, from Niko Samchuck.";
+  "How the sporting world makes money: a 16-point look at media rights, sponsorship, matchday, transfers, and the rest of the business, from Niko.";
 
 export const metadata: Metadata = pageMeta({
   title: "Sports Management",

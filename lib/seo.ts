@@ -6,7 +6,7 @@ export const ogImage = {
   url: "/images/og.jpg",
   width: 1200,
   height: 630,
-  alt: "Niko Samchuck, goalkeeper, Class of 2027",
+  alt: "Niko, goalkeeper, Class of 2027",
 } as const;
 
 export function pageMeta({

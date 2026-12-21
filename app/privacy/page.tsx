@@ -22,8 +22,9 @@ export default function PrivacyPage() {
       <div className="prose legal-prose">
         <h2>What this site is</h2>
         <p>
-          nikosoccer.football publishes Niko Samchuck&apos;s recruiting profile, goalkeeper notes, and
-          editorial pages. There are no user accounts, no comment system, and no checkout on this site.
+          NikoSoccer (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) publishes Niko&apos;s recruiting
+          profile, goalkeeper notes, and editorial pages on nikosoccer.football. There are no user
+          accounts, no comment system, and no checkout on this site.
         </p>
 
         <h2>Cloudflare edge logs</h2>

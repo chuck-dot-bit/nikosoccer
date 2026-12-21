@@ -1,6 +1,6 @@
 # nikosoccer
 
-Recruiting profile and goalkeeper site for Niko Samchuck, Class of 2027, Vancouver, BC.
+Recruiting profile and goalkeeper site for Niko, Class of 2027, Vancouver, BC.
 
 ## Develop
 

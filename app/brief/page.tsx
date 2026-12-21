@@ -6,7 +6,7 @@ import { formatBriefDate, storiesIn } from "@/lib/brief";
 import { pageMeta } from "@/lib/seo";
 
 const description =
-  "Premier League and MLS coverage from a goalkeeper's lens, plus Bets and Laughs, written by Niko Samchuck.";
+  "Premier League and MLS coverage from a goalkeeper's lens, plus Bets and Laughs, written by Niko.";
 
 export const metadata: Metadata = pageMeta({
   title: "The Sharp Keeper",
@@ -31,7 +31,7 @@ export default function BriefPage() {
       <PageHeader
         kicker="The Sharp Keeper"
         title="The Sharp Keeper"
-        lede="Premier League and MLS coverage from a goalkeeper's lens · By Niko Samchuck"
+        lede="Premier League and MLS coverage from a goalkeeper's lens · By Niko"
       />
       <SectionTabs current="/brief" />
       <BriefList stories={stories} filterLeagues />

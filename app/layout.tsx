@@ -11,20 +11,20 @@ import { ogImage, siteName, siteUrl } from "@/lib/seo";
 import { siteDescription } from "@/lib/site";
 import "./globals.css";
 
-const title = "Niko Samchuck | Goalkeeper";
+const title = "Niko | Goalkeeper";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: title,
-    template: "%s · Niko Samchuck",
+    template: "%s · Niko",
   },
   description: siteDescription,
   applicationName: "nikosoccer",
-  authors: [{ name: "Niko Samchuck" }],
-  creator: "Niko Samchuck",
+  authors: [{ name: "Niko" }],
+  creator: "Niko",
   keywords: [
-    "Niko Samchuck",
+    "Niko",
     "goalkeeper",
     "Class of 2027",
     "Vancouver",

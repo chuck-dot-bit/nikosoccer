@@ -7,17 +7,17 @@ import { playerStats, siteDescription, strengths, teams } from "@/lib/site";
 
 export const metadata: Metadata = {
   ...pageMeta({
-    title: "Niko Samchuck | Goalkeeper",
+    title: "Niko | Goalkeeper",
     description: siteDescription,
     path: "/",
   }),
-  title: { absolute: "Niko Samchuck | Goalkeeper" },
+  title: { absolute: "Niko | Goalkeeper" },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Niko Samchuck",
+  name: "Niko",
   jobTitle: "Goalkeeper",
   description:
     "Class of 2027 goalkeeper from Vancouver, BC. Plays for Sir Charles Tupper Secondary and ICSF Columbus Roma.",
@@ -47,12 +47,12 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <section className="hero" aria-label="Niko Samchuck">
+      <section className="hero" aria-label="Niko">
         <div className="hero-stage">
         <figure className="hero-shot hero-fence">
           <img
             src="/images/fence-action.jpg"
-            alt="Niko Samchuck in an orange number 1 kit, seen through a chain-link fence with one arm raised."
+            alt="Niko in an orange number 1 kit, seen through a chain-link fence with one arm raised."
             width={1800}
             height={1012}
             fetchPriority="high"
@@ -69,7 +69,7 @@ export default function HomePage() {
               />
               <img
                 src="/images/pro-club-orange.jpg"
-                alt="Niko Samchuck in an orange ICSF Columbus kit, holding a ball in T1TAN gloves under stadium lights."
+                alt="Niko in an orange ICSF Columbus kit, holding a ball in T1TAN gloves under stadium lights."
                 width={1400}
                 height={2100}
                 fetchPriority="high"
@@ -148,7 +148,7 @@ export default function HomePage() {
                 poster="/images/poster.jpg"
                 width={1280}
                 height={720}
-                aria-label="Niko Samchuck goalkeeper highlight reel"
+                aria-label="Niko goalkeeper highlight reel"
               >
                 <source src="https://media.nikosoccer.football/niko-reel-v20.mp4" type="video/mp4" />
               </video>
@@ -168,7 +168,7 @@ export default function HomePage() {
             <li className="burst-wide">
               <img
                 src="/images/fence-action.jpg"
-                alt="Niko Samchuck in an orange number 1 kit, reaching up behind a chain-link fence."
+                alt="Niko in an orange number 1 kit, reaching up behind a chain-link fence."
                 width={1800}
                 height={1012}
               />
@@ -176,7 +176,7 @@ export default function HomePage() {
             <li>
               <img
                 src="/images/pro-club-orange.jpg"
-                alt="Niko Samchuck in an orange ICSF Columbus kit and T1TAN gloves, holding a ball."
+                alt="Niko in an orange ICSF Columbus kit and T1TAN gloves, holding a ball."
                 width={1400}
                 height={2100}
               />
@@ -184,7 +184,7 @@ export default function HomePage() {
             <li>
               <img
                 src="/images/pro-club-green.jpg"
-                alt="Niko Samchuck in a green ICSF Columbus goalkeeper kit, holding a ball."
+                alt="Niko in a green ICSF Columbus goalkeeper kit, holding a ball."
                 width={1200}
                 height={1923}
               />
@@ -250,7 +250,7 @@ export default function HomePage() {
           <figure className="coach-shot">
             <img
               src="/images/standing-in-goal.jpg"
-              alt="Niko Samchuck standing in goal in an orange kit, with nearby players darkened and blurred."
+              alt="Niko standing in goal in an orange kit, with nearby players darkened and blurred."
               width={1600}
               height={900}
             />

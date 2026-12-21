@@ -22,10 +22,10 @@ export default function TermsPage() {
       <div className="prose legal-prose">
         <h2>Site use</h2>
         <p>
-          nikosoccer.football is the recruiting and editorial site for Niko Samchuck, a Class of 2027
-          goalkeeper from Vancouver, BC. You may browse the pages, watch the highlight reel, and read
-          the published notes. Do not misuse the site, attempt to disrupt it, or copy it for a
-          misleading purpose.
+          NikoSoccer (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) operates nikosoccer.football, the
+          recruiting and editorial site for Niko, a Class of 2027 goalkeeper from Vancouver, BC. You
+          may browse the pages, watch the highlight reel, and read the published notes. Do not misuse
+          the site, attempt to disrupt it, or copy it for a misleading purpose.
         </p>
         <p>
           The player information is provided for college coaches and other visitors who want a clear
