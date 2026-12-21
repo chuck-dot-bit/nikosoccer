@@ -3,18 +3,16 @@ import { BriefList } from "@/components/BriefList";
 import { PageHeader } from "@/components/PageHeader";
 import { SectionTabs } from "@/components/SectionTabs";
 import { formatBriefDate, storiesIn } from "@/lib/brief";
+import { pageMeta } from "@/lib/seo";
 
 const description =
   "Odds, sportsbook economics, and the math behind a ticket, written by Niko Samchuck for The Sharp Keeper.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Bets",
   description,
-  openGraph: {
-    title: "Bets · The Sharp Keeper",
-    description,
-  },
-};
+  path: "/bets",
+});
 
 export default function BetsPage() {
   const stories = storiesIn("Bets").map((story) => ({

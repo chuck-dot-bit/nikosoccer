@@ -1,24 +1,23 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { productHref, products } from "@/lib/products";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Shop",
-  description:
-    "A preview of goalkeeper gear. No prices and no affiliate links yet. Product slots are ready for when the shop opens.",
-  openGraph: {
-    title: "Shop",
-    description:
-      "A preview of goalkeeper gear. No prices and no affiliate links yet. Product slots are ready for when the shop opens.",
-  },
-};
+const description =
+  "A preview of goalkeeper gear on Niko Shop. No prices and no affiliate links yet. Product slots are ready for when the shop opens.";
+
+export const metadata: Metadata = pageMeta({
+  title: "Niko Shop",
+  description,
+  path: "/shop",
+});
 
 export default function ShopPage() {
   return (
     <div className="wrap page">
       <PageHeader
         kicker="Gear"
-        title="Shop"
+        title="Niko Shop"
         lede="Gloves, training kit, and tools for keepers. The cards below are empty slots, ready for affiliate products. Nothing here is for sale yet."
       />
       <aside className="disclosure">

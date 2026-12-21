@@ -5,7 +5,7 @@ export const nav = [
   { href: "/bets", label: "Bets", tab: "Bets", icon: "bets" },
   { href: "/laughs", label: "Laughs", tab: "Laughs", icon: "laughs" },
   { href: "/sports-management", label: "Sports Management", tab: "Sports", icon: "business" },
-  { href: "/shop", label: "Shop", tab: "Shop", icon: "shop" },
+  { href: "/shop", label: "Niko Shop", tab: "Niko Shop", icon: "shop" },
   { href: "/about", label: "About", tab: "About", icon: "about" },
 ] as const;
 

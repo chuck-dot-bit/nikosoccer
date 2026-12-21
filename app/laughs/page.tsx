@@ -3,18 +3,16 @@ import { BriefList } from "@/components/BriefList";
 import { PageHeader } from "@/components/PageHeader";
 import { SectionTabs } from "@/components/SectionTabs";
 import { formatBriefDate, storiesIn } from "@/lib/brief";
+import { pageMeta } from "@/lib/seo";
 
 const description =
   "Sportsbook jingles, goalkeeper howlers, and the viral moments that made the week funnier, written by Niko Samchuck.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Laughs",
   description,
-  openGraph: {
-    title: "Laughs · The Sharp Keeper",
-    description,
-  },
-};
+  path: "/laughs",
+});
 
 export default function LaughsPage() {
   const stories = storiesIn("Laughs").map((story) => ({

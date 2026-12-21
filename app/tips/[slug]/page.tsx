@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Markdown } from "@/components/Markdown";
 import { formatArticleDate, getArticle, getArticles } from "@/lib/articles";
+import { pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
   return getArticles().map((article) => ({ slug: article.slug }));
@@ -18,15 +19,12 @@ export async function generateMetadata({
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article) return { title: "Tip" };
-  return {
+  return pageMeta({
     title: article.title,
     description: article.description,
-    openGraph: {
-      title: article.title,
-      description: article.description,
-      type: "article",
-    },
-  };
+    path: `/tips/${article.slug}`,
+    type: "article",
+  });
 }
 
 export default async function TipPage({ params }: { params: Promise<{ slug: string }> }) {

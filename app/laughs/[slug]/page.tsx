@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { StoryArticle } from "@/components/StoryArticle";
 import { briefBySlug, storiesIn } from "@/lib/brief";
+import { pageMeta } from "@/lib/seo";
 
 type Params = { slug: string };
 
@@ -15,14 +16,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const story = briefBySlug(slug);
   if (!story || story.section !== "Laughs") return { title: "Laughs" };
-  return {
+  return pageMeta({
     title: story.title,
     description: story.summary,
-    openGraph: {
-      title: story.title,
-      description: story.summary,
-    },
-  };
+    path: story.href,
+    type: "article",
+  });
 }
 
 export default async function LaughsStoryPage({ params }: { params: Promise<Params> }) {

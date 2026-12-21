@@ -2,17 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
 import { formatArticleDate, getArticles } from "@/lib/articles";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const description =
+  "Starter notes on the set position, diving, and distribution. General goalkeeper training, not a scouting report.";
+
+export const metadata: Metadata = pageMeta({
   title: "Goalkeeper tips",
-  description:
-    "Starter notes on the set position, diving, and distribution. General goalkeeper training, not a scouting report.",
-  openGraph: {
-    title: "Goalkeeper tips",
-    description:
-      "Starter notes on the set position, diving, and distribution. General goalkeeper training, not a scouting report.",
-  },
-};
+  description,
+  path: "/tips",
+});
 
 export default function TipsPage() {
   const articles = getArticles();

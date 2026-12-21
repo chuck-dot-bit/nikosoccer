@@ -34,7 +34,7 @@ order: 4
 
 Soccer stories live in `data/briefStories.json` and publish at `/brief`. Bets stories live in `data/betsStories.json` and publish at `/bets`. Laughs stories live in `data/laughsStories.json` and publish at `/laughs`. Add a new object at the end of the matching array. Each page sorts by `date`, newest first. Each story is the full piece on this site. `source_url` and `additional_sources` are optional text-article links. Leave out video pages and any link that does not open in Canada. `/news` redirects to `/brief`.
 
-## Shop
+## Niko Shop
 
 Product slots live in `lib/products.ts`. Leave `href` and `price` empty until there is a real affiliate link and a real price. The page says so, and it includes an affiliate disclosure.
 

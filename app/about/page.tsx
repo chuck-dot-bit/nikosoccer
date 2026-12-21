@@ -3,18 +3,17 @@ import Link from "next/link";
 import { Accomplishments } from "@/components/Accomplishments";
 import { PageHeader } from "@/components/PageHeader";
 import { RecruitLink } from "@/components/RecruitLink";
+import { pageMeta } from "@/lib/seo";
 import { bio } from "@/lib/site";
 
-export const metadata: Metadata = {
+const description =
+  "Niko Samchuck is a Class of 2027 goalkeeper from Vancouver, BC. He plays for Sir Charles Tupper Secondary and ICSF Columbus Roma, and has been a keeper since age 8.";
+
+export const metadata: Metadata = pageMeta({
   title: "About",
-  description:
-    "Niko Samchuck is a Class of 2027 goalkeeper from Vancouver, BC. He plays for Sir Charles Tupper Secondary and ICSF Columbus Roma, and has been a keeper since age 8.",
-  openGraph: {
-    title: "About Niko Samchuck",
-    description:
-      "Niko Samchuck is a Class of 2027 goalkeeper from Vancouver, BC. He plays for Sir Charles Tupper Secondary and ICSF Columbus Roma, and has been a keeper since age 8.",
-  },
-};
+  description,
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

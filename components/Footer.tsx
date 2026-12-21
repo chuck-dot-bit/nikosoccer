@@ -21,8 +21,15 @@ export function Footer() {
         </nav>
         <div className="footer-note">
           <RecruitLink />
-          <p>The shop is a preview, with no affiliate links yet.</p>
+          <p>Niko Shop is a preview, with no affiliate links yet.</p>
         </div>
+      </div>
+      <div className="wrap footer-base">
+        <p>© 2026 NikoSoccer / nikosoccer.football</p>
+        <nav className="footer-legal" aria-label="Legal">
+          <Link href="/terms">Terms & Conditions</Link>
+          <Link href="/privacy">Privacy Policy</Link>
+        </nav>
       </div>
     </footer>
   );

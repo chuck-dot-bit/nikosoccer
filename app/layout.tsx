@@ -7,12 +7,14 @@ import "@fontsource/barlow-condensed/latin-700.css";
 import "@fontsource/barlow-condensed/latin-800.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { ogImage, siteName, siteUrl } from "@/lib/seo";
 import { siteDescription } from "@/lib/site";
 import "./globals.css";
 
 const title = "Niko Samchuck | Goalkeeper";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: title,
     template: "%s · Niko Samchuck",
@@ -36,17 +38,21 @@ export const metadata: Metadata = {
     address: false,
   },
   robots: { index: true, follow: true },
+  alternates: { canonical: "/" },
   openGraph: {
     title,
     description: siteDescription,
-    siteName: "nikosoccer",
+    url: "/",
+    siteName,
     locale: "en_CA",
     type: "website",
+    images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description: siteDescription,
+    images: [ogImage.url],
   },
 };
 
@@ -60,15 +66,6 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-CA">
-      <head>
-        <meta property="og:image" content="/images/og.jpg" />
-        <meta property="og:image:alt" content="Niko Samchuck, goalkeeper, Class of 2027" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta name="twitter:image" content="/images/og.jpg" />
-        <meta name="twitter:image:alt" content="Niko Samchuck, goalkeeper, Class of 2027" />
-        <link rel="image_src" href="/images/og.jpg" />
-      </head>
       <body>
         <a className="skip" href="#content">
           Skip to content

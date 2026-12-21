@@ -3,18 +3,16 @@ import { BriefList } from "@/components/BriefList";
 import { PageHeader } from "@/components/PageHeader";
 import { SectionTabs } from "@/components/SectionTabs";
 import { formatBriefDate, storiesIn } from "@/lib/brief";
+import { pageMeta } from "@/lib/seo";
 
 const description =
   "Premier League and MLS coverage from a goalkeeper's lens, plus Bets and Laughs, written by Niko Samchuck.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "The Sharp Keeper",
   description,
-  openGraph: {
-    title: "The Sharp Keeper",
-    description,
-  },
-};
+  path: "/brief",
+});
 
 export default function BriefPage() {
   const stories = storiesIn("soccer").map((story) => ({

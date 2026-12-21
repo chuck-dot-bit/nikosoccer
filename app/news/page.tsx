@@ -4,6 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "The Sharp Keeper",
   robots: { index: false, follow: true },
+  alternates: { canonical: "/brief" },
 };
 
 export default function NewsPage() {

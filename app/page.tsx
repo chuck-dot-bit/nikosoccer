@@ -1,7 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Accomplishments } from "@/components/Accomplishments";
 import { RecruitLink } from "@/components/RecruitLink";
-import { playerStats, strengths, teams } from "@/lib/site";
+import { pageMeta } from "@/lib/seo";
+import { playerStats, siteDescription, strengths, teams } from "@/lib/site";
+
+export const metadata: Metadata = {
+  ...pageMeta({
+    title: "Niko Samchuck | Goalkeeper",
+    description: siteDescription,
+    path: "/",
+  }),
+  title: { absolute: "Niko Samchuck | Goalkeeper" },
+};
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -252,7 +263,7 @@ export default function HomePage() {
             <Link href="/tips">Goalkeeper tips</Link>
             <Link href="/brief">The Sharp Keeper</Link>
             <Link href="/sports-management">Sports management</Link>
-            <Link href="/shop">Shop</Link>
+            <Link href="/shop">Niko Shop</Link>
             <Link href="/about">About Niko</Link>
           </nav>
         </section>
