@@ -155,7 +155,7 @@ export const coachPillars = [
 
 export const coachRequests = [
   "Full 90-minute unedited Veo match film, so coaches can evaluate positioning during quiet periods, communication, and second-half adjustments.",
-  "Academic profile and Class of 2027 eligibility details.",
+  "Academic transcripts and Class of 2027 eligibility details.",
   "Club and varsity coach references.",
   "2027 match and showcase schedule.",
 ] as const;
