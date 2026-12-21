@@ -36,7 +36,7 @@ Soccer stories live in `data/briefStories.json` and publish at `/brief`. Bets st
 
 ## Niko Shop
 
-Product slots live in `lib/products.ts`. Leave `href` and `price` empty until there is a real affiliate link and a real price. The page says so, and it includes an affiliate disclosure.
+The preview catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop`. Keep `asin_ca` and `asin_us` in that file for later affiliate URLs. Store buttons stay disabled until those links are ready. Do not hotlink merchant product images.
 
 ## Contact
 
