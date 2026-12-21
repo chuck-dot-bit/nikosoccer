@@ -137,7 +137,7 @@ export const coachPillars = [
   },
   {
     title: "Distribution & Transition Range",
-    note: "Composure with both feet under pressure for short build-up, paired with long-range goal kicks and quick throws that convert saves into immediate counterattacks.",
+    note: "Composure with both feet under pressure for short build-up, paired with purposeful, accurate goal kicks that find teammates cleanly and keep possession rather than giving the ball away on hopeful long balls. Quick throws still turn saves into immediate counterattacks.",
   },
   {
     title: "Box Command & Wall Organization",
@@ -164,8 +164,8 @@ export const strengths = [
   { title: "Shot-stopping", note: "The first job." },
   { title: "1v1s and penalties", note: "When the chance is one touch." },
   {
-    title: "Accurate distribution",
-    note: "Composed with feet, accurate punts, goal kicks, and quick counter-attacking throws.",
+    title: "Purposeful, accurate goal kicks",
+    note: "Targets teammates with intent to retain possession and launch attacks, rather than surrendering the ball with aimless long balls.",
   },
   {
     title: "Wall set-up & communication",
@@ -180,7 +180,7 @@ export const strengths = [
 export const bio = [
   "Niko is a goalkeeper and a Class of 2027 senior at Sir Charles Tupper Secondary, Vancouver BC. He plays for the Sir Charles Tupper Tigers and for the club side ICSF Columbus Roma.",
   "He has been a goalkeeper since he was 8. He is 6′1″ / 185 cm.",
-  "The parts of his game he leans on are shot-stopping, one-v-ones and penalties, and accurate distribution with punts, goal kicks, and throws. He organizes set-piece walls, commands the back line early, and claims crosses at their highest point.",
+  "The parts of his game he leans on are shot-stopping, one-v-ones and penalties, and purposeful, accurate goal kicks that find teammates and keep possession, along with punts and throws. He organizes set-piece walls, commands the back line early, and claims crosses at their highest point.",
   "Niko holds his D to a high standard and has huge gratitude for their performance along his continuing journey.",
 ] as const;
 
