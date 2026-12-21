@@ -399,12 +399,40 @@ button:hover {
   text-transform: uppercase;
 }
 
-.hero h1 span {
+.hero h1 .hero-name {
   display: block;
+  color: var(--ink);
 }
 
-.hero h1 span:last-child {
+.hero-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.18em;
+  margin-top: 0.08em;
+  line-height: 0.82;
+}
+
+.hero-numeral {
+  display: block;
+  color: #fff7f0;
+  font-weight: 800;
+  font-size: 1.18em;
+  line-height: 0.78;
+  letter-spacing: 0;
+  -webkit-text-stroke: 0.085em var(--orange);
+  paint-order: stroke fill;
+  text-shadow:
+    0.04em 0.05em 0 rgba(20, 8, 0, 0.45),
+    0 0 0.12em rgba(7, 9, 13, 0.7);
+}
+
+.hero-keeper {
+  display: block;
   color: var(--orange);
+  padding-left: 0.2em;
+  border-left: 0.045em solid rgba(255, 247, 240, 0.78);
+  letter-spacing: 0.01em;
+  line-height: 0.8;
 }
 
 .hero-clubs {

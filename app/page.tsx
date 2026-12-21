@@ -72,8 +72,14 @@ export default function HomePage() {
         <div className="hero-copy">
           <p className="hero-kicker">Goalkeeper · Class of 2027</p>
           <h1>
-            <span>Niko</span>
-            <span>Samchuck</span>
+            <span className="hero-name">Niko</span>
+            <span className="hero-lockup">
+              <span className="hero-numeral" aria-hidden="true">
+                1
+              </span>
+              <span className="sr">number 1 </span>
+              <span className="hero-keeper">Keeper</span>
+            </span>
           </h1>
           <p className="hero-clubs">ICSF Columbus · Sir Charles Tupper</p>
           <nav className="hero-ctas" aria-label="On this page">
