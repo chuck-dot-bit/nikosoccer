@@ -3,7 +3,15 @@ import Link from "next/link";
 import { Accomplishments } from "@/components/Accomplishments";
 import { RecruitLink } from "@/components/RecruitLink";
 import { pageMeta } from "@/lib/seo";
-import { playerStats, siteDescription, strengths, teams } from "@/lib/site";
+import {
+  coachPillars,
+  coachRequests,
+  coachSnapshot,
+  playerStats,
+  siteDescription,
+  strengths,
+  teams,
+} from "@/lib/site";
 
 export const metadata: Metadata = {
   ...pageMeta({
@@ -157,45 +165,10 @@ export default function HomePage() {
           </figure>
         </section>
 
-        <section className="block" id="photos">
-          <h2 className="section-title">
-            <span className="idx" aria-hidden="true">
-              02
-            </span>
-            Photos
-          </h2>
-          <ul className="burst-grid">
-            <li className="burst-wide">
-              <img
-                src="/images/fence-action.jpg"
-                alt="Niko in an orange number 1 kit, reaching up behind a chain-link fence."
-                width={1800}
-                height={1012}
-              />
-            </li>
-            <li>
-              <img
-                src="/images/pro-club-orange.jpg"
-                alt="Niko in an orange ICSF Columbus kit and T1TAN gloves, holding a ball."
-                width={1400}
-                height={2100}
-              />
-            </li>
-            <li>
-              <img
-                src="/images/pro-club-green.jpg"
-                alt="Niko in a green ICSF Columbus goalkeeper kit, holding a ball."
-                width={1200}
-                height={1923}
-              />
-            </li>
-          </ul>
-        </section>
-
         <section className="block" id="teams">
           <h2 className="section-title">
             <span className="idx" aria-hidden="true">
-              03
+              02
             </span>
             Teams
           </h2>
@@ -213,7 +186,7 @@ export default function HomePage() {
         <section className="block" id="results">
           <h2 className="section-title">
             <span className="idx" aria-hidden="true">
-              04
+              03
             </span>
             Accomplishments
           </h2>
@@ -223,7 +196,7 @@ export default function HomePage() {
         <section className="block" id="strengths">
           <h2 className="section-title">
             <span className="idx" aria-hidden="true">
-              05
+              04
             </span>
             Strengths
           </h2>
@@ -243,7 +216,7 @@ export default function HomePage() {
         <section className="block" id="contact">
           <h2 className="section-title">
             <span className="idx" aria-hidden="true">
-              06
+              05
             </span>
             For coaches
           </h2>
@@ -255,7 +228,41 @@ export default function HomePage() {
               height={900}
             />
           </figure>
-          <p className="lede">The reel is on this page.</p>
+          <p className="lede">
+            The highlight reel is above. These notes are for college staff evaluating a goalkeeper:
+            the facts on file, the habits that show up in matches, and the materials available on
+            request.
+          </p>
+
+          <h3 className="coach-subhead">Coach evaluation snapshot</h3>
+          <dl className="coach-snapshot" aria-label="Coach evaluation snapshot">
+            {coachSnapshot.map((item) => (
+              <div key={item.label}>
+                <dt>{item.label}</dt>
+                <dd>{item.value}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <h3 className="coach-subhead">Five goalkeeper evaluation pillars</h3>
+          <ul className="coach-pillars">
+            {coachPillars.map((item, index) => (
+              <li key={item.title}>
+                <span className="idx" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h4>{item.title}</h4>
+                <p>{item.note}</p>
+              </li>
+            ))}
+          </ul>
+
+          <h3 className="coach-subhead">Available upon coach request</h3>
+          <ul className="coach-request">
+            {coachRequests.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
           <p className="contact-row">
             <RecruitLink />
           </p>

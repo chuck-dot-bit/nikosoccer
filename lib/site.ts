@@ -116,6 +116,50 @@ export const accomplishments: Accomplishment[] = [
   },
 ];
 
+export const coachSnapshot = [
+  { label: "Class of", value: "2027" },
+  { label: "Position", value: "Goalkeeper (#1)" },
+  { label: "Height", value: "6′1″ / 185 cm" },
+  { label: "Base", value: "Vancouver, BC, Canada" },
+  {
+    label: "Club",
+    value:
+      "ICSF Columbus Roma · 2026–27, 1st place at winter break, 17-team table · 2026 Canada Soccer U-17 Nationals",
+  },
+  { label: "High school", value: "Sir Charles Tupper Tigers" },
+  { label: "Recruiting targets", value: "North America — U SPORTS, NCAA & NAIA" },
+] as const;
+
+export const coachPillars = [
+  {
+    title: "Shot-Stopping & Angle Management",
+    note: "Reaction saves, clean handling — catching or redirecting into safe zones — sharp lateral footwork, and 1v1 timing. Proven in high-stakes moments, including the 2026 Canada Soccer U-17 Nationals penalty shootout.",
+  },
+  {
+    title: "Distribution & Transition Range",
+    note: "Composure with both feet under pressure for short build-up, paired with long-range goal kicks and quick throws that convert saves into immediate counterattacks.",
+  },
+  {
+    title: "Box Command & Wall Organization",
+    note: "Vocal leadership across all three thirds, disciplined wall set-up and communication on set pieces, and decisive timing on crosses and corners.",
+  },
+  {
+    title: "90-Minute Concentration & Reset",
+    note: "Staying switched on through quiet stretches, resetting immediately after difficult sequences, and managing match tempo whether protecting a lead or chasing a game.",
+  },
+  {
+    title: "Big-Match Pedigree & Coachability",
+    note: "Tested in provincial and national tournament play while competing at the same time for top club and varsity high school sides.",
+  },
+] as const;
+
+export const coachRequests = [
+  "Full 90-minute unedited Veo match film, so coaches can evaluate positioning during quiet periods, communication, and second-half adjustments.",
+  "Academic profile and Class of 2027 eligibility details.",
+  "Club and varsity coach references.",
+  "2027 match and showcase schedule.",
+] as const;
+
 export const strengths = [
   { title: "Shot-stopping", note: "The first job." },
   { title: "1v1s and penalties", note: "When the chance is one touch." },

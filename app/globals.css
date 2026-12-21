@@ -855,37 +855,93 @@ button:hover {
   font-size: 0.95rem;
 }
 
-.burst-grid {
+.coach-subhead {
+  margin: 1.6rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 0.95;
+}
+
+.coach-snapshot {
   display: grid;
-  gap: 0.8rem;
+  gap: 0;
+  margin: 0;
+  border: 1px solid var(--orange);
+  background: #0d0d0f;
+}
+
+.coach-snapshot div {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.75rem 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.coach-snapshot div:first-child {
+  border-top: 0;
+}
+
+.coach-snapshot dt {
+  color: var(--orange);
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.92rem;
+}
+
+.coach-snapshot dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+.coach-pillars,
+.coach-request {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.burst-grid li {
-  margin: 0;
-  overflow: hidden;
-  background: #101012;
+.coach-pillars {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.coach-pillars li {
+  background: var(--bg-raise);
   border: 1px solid var(--line);
   border-left: 3px solid var(--orange);
+  padding: 1rem 1rem 1.1rem;
 }
 
-.burst-grid img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.coach-pillars h4 {
+  margin: 0.3rem 0 0.45rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  line-height: 0.98;
 }
 
-.burst-grid li:not(.burst-wide) img {
-  aspect-ratio: 3 / 4;
-  object-position: center 8%;
+.coach-pillars p {
+  margin: 0;
+  color: var(--muted);
 }
 
-.burst-wide img {
-  aspect-ratio: 16 / 9;
-  object-position: center 42%;
+.coach-request {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.coach-request li {
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--orange);
+  background: var(--bg-raise);
+  color: var(--ink);
 }
 
 .season-callout {
@@ -1439,12 +1495,8 @@ button:hover {
 @media (min-width: 700px) {
   .team-grid,
   .product-grid,
-  .burst-grid {
+  .coach-pillars {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .burst-wide {
-    grid-column: 1 / -1;
   }
 }
 
@@ -1476,6 +1528,25 @@ button:hover {
   .strength-grid li:nth-child(5):last-child {
     grid-column: 4 / span 2;
     width: auto;
+  }
+}
+
+@media (min-width: 880px) {
+  .coach-snapshot {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .coach-snapshot div:nth-child(2) {
+    border-top: 0;
+  }
+
+  .coach-snapshot div:nth-child(odd) {
+    border-right: 1px solid var(--line);
+  }
+
+  .coach-snapshot div:last-child {
+    grid-column: 1 / -1;
+    border-right: 0;
   }
 }
 
