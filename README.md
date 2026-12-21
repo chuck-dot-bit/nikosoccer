@@ -42,4 +42,4 @@ The preview catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop
 
 Scholarship recruiting inquiries go to nikostef2025@gmail.com. The link is a mailto with a subject line, with Copy email and Open in Gmail beside it. Do not add a phone number, a home address, or a social handle.
 
-The highlight reel plays from `https://media.nikosoccer.football/niko-reel-v20.mp4` and stops on the Accomplishments card.
+The highlight reel plays from `https://media.nikosoccer.football/niko-reel-v21.mp4` and stops on the Accomplishments card.

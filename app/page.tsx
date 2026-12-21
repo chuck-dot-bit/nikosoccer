@@ -158,10 +158,10 @@ export default function HomePage() {
                 height={720}
                 aria-label="Niko goalkeeper highlight reel"
               >
-                <source src="https://media.nikosoccer.football/niko-reel-v20.mp4" type="video/mp4" />
+                <source src="https://media.nikosoccer.football/niko-reel-v21.mp4" type="video/mp4" />
               </video>
             </div>
-            <figcaption>Highlight reel, 2:32. Sir Charles Tupper Secondary and ICSF Columbus Roma.</figcaption>
+            <figcaption>Highlight reel, 2:05. Sir Charles Tupper Secondary and ICSF Columbus Roma.</figcaption>
           </figure>
         </section>
 
