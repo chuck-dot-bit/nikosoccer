@@ -134,7 +134,7 @@ export const strengths = [
 ] as const;
 
 export const bio = [
-  "Niko Samchuck is a goalkeeper and a Class of 2027 senior at Sir Charles Tupper Secondary, Vancouver BC. He plays for the Sir Charles Tupper Tigers and for the club side ICSF Columbus Roma.",
+  "Niko is a goalkeeper and a Class of 2027 senior at Sir Charles Tupper Secondary, Vancouver BC. He plays for the Sir Charles Tupper Tigers and for the club side ICSF Columbus Roma.",
   "He has been a goalkeeper since he was 8. He is 6′1″ / 185 cm.",
   "The parts of his game he leans on are shot-stopping, one-v-ones and penalties, and accurate distribution with punts, goal kicks, and throws. He organizes set-piece walls, commands the back line early, and claims crosses at their highest point.",
   "Niko holds his D to a high standard and has huge gratitude for their performance along his continuing journey.",
