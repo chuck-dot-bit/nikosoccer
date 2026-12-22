@@ -36,7 +36,7 @@ Soccer stories live in `data/briefStories.json` and publish at `/brief`. Bets st
 
 ## Niko Shop
 
-The preview catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop`. Keep `asin_ca` and `asin_us` in that file for later affiliate URLs. Store buttons stay disabled until those links are ready. Do not hotlink merchant product images.
+The catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop`. Each card builds an Amazon.ca link from `asin_ca` with the Associates tag `nikosoccer20-20`. Do not hotlink merchant product images.
 
 ## Contact
 

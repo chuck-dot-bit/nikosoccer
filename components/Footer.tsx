@@ -21,7 +21,7 @@ export function Footer() {
         </nav>
         <div className="footer-note">
           <RecruitLink />
-          <p>Niko Shop is a preview, with no affiliate links yet.</p>
+          <p>As an Amazon Associate, we earn from qualifying purchases.</p>
         </div>
       </div>
       <div className="wrap footer-base">

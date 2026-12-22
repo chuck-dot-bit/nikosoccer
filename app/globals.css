@@ -1280,22 +1280,6 @@ button:hover {
   color: var(--muted);
 }
 
-.shop-preview-banner {
-  border: 1px solid var(--orange);
-  background:
-    linear-gradient(90deg, rgba(255, 107, 0, 0.16), transparent 42%),
-    #121214;
-  padding: 1rem 1.05rem 1.1rem;
-  margin: 0 0 1.2rem;
-}
-
-.shop-preview-banner p:last-child {
-  margin: 0;
-  max-width: 46rem;
-  color: var(--ink);
-  font-size: 1.08rem;
-}
-
 .shop-filters {
   display: flex;
   flex-wrap: wrap;
@@ -1359,16 +1343,26 @@ button:hover {
   padding: 0.22rem 0.48rem;
 }
 
-.shop-link-soon,
-.shop-link-soon:hover,
-.shop-link-soon:disabled {
+.shop-amazon-link {
   justify-self: start;
   margin-top: 0.45rem;
-  background: transparent;
-  color: var(--muted);
-  border: 1px solid var(--line);
-  cursor: not-allowed;
-  opacity: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  background: var(--orange);
+  color: #140800;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.shop-amazon-link:hover {
+  background: #ff8424;
 }
 
 .shop-disclosure {

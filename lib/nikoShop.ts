@@ -24,10 +24,21 @@ export type ShopProduct = {
   asin_us: string;
 };
 
-export type ShopCard = Omit<ShopProduct, "asin_ca" | "asin_us">;
+export type ShopCard = Omit<ShopProduct, "asin_ca" | "asin_us"> & {
+  href: string;
+};
+
+export const amazonAssociateTag = "nikosoccer20-20";
 
 export const nikoShopCatalog = catalog as ShopProduct[];
 
-export const nikoShopCards: ShopCard[] = nikoShopCatalog.map(
-  ({ asin_ca: _asinCa, asin_us: _asinUs, ...card }) => card,
-);
+export function amazonCaHref(asinCa: string): string {
+  return `https://www.amazon.ca/dp/${asinCa}?tag=${amazonAssociateTag}`;
+}
+
+export const nikoShopCards: ShopCard[] = nikoShopCatalog.map(({ asin_ca, asin_us: _asinUs, ...card }) => {
+  if (!asin_ca) {
+    throw new Error(`Shop product is missing asin_ca: ${card.id}`);
+  }
+  return { ...card, href: amazonCaHref(asin_ca) };
+});

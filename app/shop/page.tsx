@@ -6,7 +6,7 @@ import { nikoShopCards } from "@/lib/nikoShop";
 import { pageMeta } from "@/lib/seo";
 
 const description =
-  "Catalog preview of goalkeeper gear on Niko Shop. Product cards are a live layout preview. Store links are not active yet.";
+  "Goalkeeper gear on Niko Shop, with Amazon.ca affiliate links. As an Amazon Associate, nikosoccer.football earns from qualifying purchases.";
 
 export const metadata: Metadata = pageMeta({
   title: "Niko Shop",
@@ -20,22 +20,13 @@ export default function ShopPage() {
       <PageHeader
         kicker="Gear"
         title="Niko Shop"
-        lede="Gloves, protection, grip care, training gear, boots, and bags for keepers. Browse the catalog preview below."
+        lede="Gloves, protection, grip care, training gear, boots, and bags for keepers. Each card opens the matching Amazon.ca listing."
       />
-      <aside className="shop-preview-banner">
-        <p className="kicker">Catalog Preview</p>
-        <p>
-          Catalog Preview — Affiliate store links are activating soon. Product cards below are a live
-          layout preview and store buttons are not yet active.
-        </p>
-      </aside>
       <ShopCatalog products={nikoShopCards} />
       <aside className="disclosure shop-disclosure">
         <p className="kicker">Affiliate disclosure</p>
         <p>
-          Niko Shop is a catalog preview. Store buttons are not active, and this page does not send you
-          to a merchant checkout. When a product link becomes an affiliate link, nikosoccer.football may
-          earn a commission if you buy through that link, at no extra cost to you. See the{" "}
+          As an Amazon Associate, we earn from qualifying purchases. See the{" "}
           <Link href="/terms">Terms &amp; Conditions</Link> and{" "}
           <Link href="/privacy">Privacy Policy</Link>.
         </p>

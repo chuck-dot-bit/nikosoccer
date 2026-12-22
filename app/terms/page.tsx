@@ -49,10 +49,9 @@ export default function TermsPage() {
 
         <h2>Niko Shop and affiliate links</h2>
         <p>
-          Niko Shop is a gear preview. When a product link is an affiliate link, nikosoccer.football may
-          earn a commission if you buy through that link, at no extra cost to you. Affiliate links will
-          be marked as such. Until a real merchant link is added, Niko Shop does not sell products and
-          does not send you to a checkout.
+          Niko Shop links to Amazon.ca. As an Amazon Associate, we earn from qualifying purchases.
+          Affiliate links are marked as such. nikosoccer.football does not sell products directly and
+          does not take payment on this site. Amazon handles checkout, pricing, and delivery.
         </p>
 
         <h2>The Sharp Keeper, Bets, and Laughs</h2>

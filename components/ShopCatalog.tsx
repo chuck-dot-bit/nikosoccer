@@ -111,9 +111,15 @@ export function ShopCatalog({ products }: { products: ShopCard[] }) {
               <h2>{product.name}</h2>
               <p className="price">Approx. {product.approx_price}</p>
               <p>{product.why_niko_recommends}</p>
-              <button className="shop-link-soon" type="button" disabled aria-disabled="true">
-                Link Activating Soon
-              </button>
+              <a
+                className="shop-amazon-link"
+                href={product.href}
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+              >
+                Shop on Amazon.ca
+                <span className="sr"> (opens in a new tab)</span>
+              </a>
             </div>
           </li>
         ))}
