@@ -1,15 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/barlow/latin-400.css";
-import "@fontsource/barlow/latin-500.css";
-import "@fontsource/barlow/latin-600.css";
-import "@fontsource/barlow-condensed/latin-600.css";
-import "@fontsource/barlow-condensed/latin-700.css";
-import "@fontsource/barlow-condensed/latin-800.css";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
+import { RootDocument } from "@/components/RootDocument";
 import { ogImage, siteName, siteUrl } from "@/lib/seo";
 import { siteDescription } from "@/lib/site";
-import "./globals.css";
 
 const title = "Niko | Goalkeeper";
 
@@ -63,17 +55,6 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <html lang="en-CA">
-      <body>
-        <a className="skip" href="#content">
-          Skip to content
-        </a>
-        <Header />
-        <main id="content">{children}</main>
-        <Footer />
-      </body>
-    </html>
-  );
+export default function EnglishLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <RootDocument locale="en">{children}</RootDocument>;
 }

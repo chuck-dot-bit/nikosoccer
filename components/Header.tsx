@@ -2,11 +2,19 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { getDictionary } from "@/lib/i18n";
+import { localizedHref, type Locale } from "@/lib/i18n/config";
 import { nav, tabNav, type NavIcon } from "@/lib/site";
 
 function current(pathname: string, href: string): boolean {
-  if (href === "/") return pathname === "/";
-  return pathname === href || pathname.startsWith(`${href}/`);
+  const path = pathname.endsWith("/") && pathname !== "/" ? pathname : `${pathname}/`;
+  const target = href.endsWith("/") ? href : `${href}/`;
+  if (target === "/") return pathname === "/" || pathname === "";
+  if (target === "/fr/" || target === "/de/" || target === "/es/" || target === "/it/" || target === "/nl/" || target === "/pl/" || target === "/sv/") {
+    return path === target;
+  }
+  return path === target || path.startsWith(target);
 }
 
 function Icon({ name }: { name: NavIcon }) {
@@ -82,46 +90,67 @@ function Icon({ name }: { name: NavIcon }) {
   }
 }
 
-export function Header() {
+const navKeys = {
+  "/": "home",
+  "/tips": "tips",
+  "/brief": "brief",
+  "/bets": "bets",
+  "/laughs": "laughs",
+  "/sports-management": "sports",
+  "/shop": "shop",
+  "/about": "about",
+} as const;
+
+export function Header({ locale }: { locale: Locale }) {
   const pathname = usePathname();
+  const dict = getDictionary(locale);
 
   return (
     <>
       <header className="site-header">
         <div className="wrap header-bar">
-          <Link href="/" className="brand">
+          <Link href={localizedHref(locale, "/")} className="brand">
             <span className="brand-mark" aria-hidden="true">
               1
             </span>
             <span className="brand-text">
               <span className="brand-name">Niko</span>
-              <span className="brand-role">Goalkeeper</span>
+              <span className="brand-role">{dict.brandRole}</span>
             </span>
           </Link>
-          <nav className="nav-desktop" aria-label="Primary">
-            {nav.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={current(pathname, item.href) ? "page" : undefined}
-              >
-                {item.label}
-              </Link>
-            ))}
+          <nav className="nav-desktop" aria-label={dict.primaryNav}>
+            {nav.map((item) => {
+              const href = localizedHref(locale, item.href);
+              const key = navKeys[item.href];
+              return (
+                <Link
+                  key={item.href}
+                  href={href}
+                  aria-current={current(pathname, href) ? "page" : undefined}
+                >
+                  {dict.nav[key]}
+                </Link>
+              );
+            })}
           </nav>
+          <LanguageSwitcher locale={locale} />
         </div>
       </header>
-      <nav className="tabbar" aria-label="Primary">
-        {tabNav.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            aria-current={current(pathname, item.href) ? "page" : undefined}
-          >
-            <Icon name={item.icon} />
-            {item.tab}
-          </Link>
-        ))}
+      <nav className="tabbar" aria-label={dict.primaryNav}>
+        {tabNav.map((item) => {
+          const href = localizedHref(locale, item.href);
+          const key = navKeys[item.href];
+          return (
+            <Link
+              key={item.href}
+              href={href}
+              aria-current={current(pathname, href) ? "page" : undefined}
+            >
+              <Icon name={item.icon} />
+              {dict.tab[key as keyof typeof dict.tab]}
+            </Link>
+          );
+        })}
       </nav>
     </>
   );

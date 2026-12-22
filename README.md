@@ -38,6 +38,10 @@ Soccer stories live in `data/briefStories.json` and publish at `/brief`. Bets st
 
 The catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop`. Each card builds an Amazon.ca link from `asin_ca` with the Associates tag `nikosoccer20-20`. Do not hotlink merchant product images.
 
+## Languages
+
+English stays at the root URLs. French, German, Spanish, Italian, Dutch, Polish, and Swedish home, about, and shop pages live under `/fr/`, `/de/`, `/es/`, `/it/`, `/nl/`, `/pl/`, and `/sv/`. Copy lives in `lib/i18n`. The header language switcher stores a manual choice in `localStorage` and does not redirect by IP.
+
 ## Contact
 
 Scholarship recruiting inquiries go to nikostef2025@gmail.com. The link is a mailto with a subject line, with Copy email and Open in Gmail beside it. Do not add a phone number, a home address, or a social handle.

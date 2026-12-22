@@ -1,6 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { getDictionary } from "@/lib/i18n";
+import type { Locale } from "@/lib/i18n/config";
 import { shopFilters, type ShopCard, type ShopCategory, type ShopFilter } from "@/lib/nikoShop";
 
 function CategoryIcon({ category }: { category: ShopCategory }) {
@@ -80,7 +82,15 @@ function ShopProductArt({ category, brand }: { category: ShopCategory; brand: st
   );
 }
 
-export function ShopCatalog({ products }: { products: ShopCard[] }) {
+export function ShopCatalog({
+  products,
+  locale = "en",
+}: {
+  products: ShopCard[];
+  locale?: Locale;
+}) {
+  const copy = getDictionary(locale).shop;
+  const dict = getDictionary(locale);
   const [filter, setFilter] = useState<ShopFilter>("All");
   const shown = useMemo(
     () => (filter === "All" ? products : products.filter((product) => product.category === filter)),
@@ -89,16 +99,15 @@ export function ShopCatalog({ products }: { products: ShopCard[] }) {
 
   return (
     <>
-      <div className="shop-filters" role="group" aria-label="Filter shop by category">
+      <div className="shop-filters" role="group" aria-label={copy.filterAria}>
         {shopFilters.map((item) => (
           <button key={item} type="button" aria-pressed={filter === item} onClick={() => setFilter(item)}>
-            {item}
+            {copy.filters[item]}
           </button>
         ))}
       </div>
       <p className="shop-count" aria-live="polite">
-        {shown.length} {shown.length === 1 ? "product" : "products"}
-        {filter === "All" ? "" : ` in ${filter}`}
+        {copy.count(shown.length, filter === "All" ? null : copy.filters[filter])}
       </p>
       <ul className="product-grid">
         {shown.map((product) => (
@@ -106,19 +115,21 @@ export function ShopCatalog({ products }: { products: ShopCard[] }) {
             <ShopProductArt category={product.category} brand={product.brand} />
             <div className="product-body">
               <p className="kicker">
-                {product.category} · {product.brand}
+                {copy.categories[product.category]} · {product.brand}
               </p>
               <h2>{product.name}</h2>
-              <p className="price">Approx. {product.approx_price}</p>
-              <p>{product.why_niko_recommends}</p>
+              <p className="price">
+                {copy.approx} {product.approx_price}
+              </p>
+              <p>{copy.notes[product.id] ?? product.why_niko_recommends}</p>
               <a
                 className="shop-amazon-link"
                 href={product.href}
                 target="_blank"
                 rel="noopener noreferrer sponsored"
               >
-                Shop on Amazon.ca
-                <span className="sr"> (opens in a new tab)</span>
+                {copy.cta}
+                <span className="sr">{dict.opensNewTab}</span>
               </a>
             </div>
           </li>

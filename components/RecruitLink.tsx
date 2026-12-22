@@ -1,9 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { recruitingEmail, recruitingGmail, recruitingLabel, recruitingMailto } from "@/lib/site";
+import { getDictionary } from "@/lib/i18n";
+import type { Locale } from "@/lib/i18n/config";
+import { recruitingEmail, recruitingGmail, recruitingMailto } from "@/lib/site";
 
-export function RecruitLink() {
+export function RecruitLink({ locale = "en" }: { locale?: Locale }) {
+  const dict = getDictionary(locale);
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
@@ -35,15 +38,15 @@ export function RecruitLink() {
   return (
     <span className="recruit">
       <a className="recruit-link" href={recruitingMailto}>
-        {recruitingLabel}
+        {dict.recruitLabel}
       </a>
       <span className="recruit-actions">
         <button type="button" className={copied ? "recruit-copy is-copied" : "recruit-copy"} onClick={copyEmail}>
-          {copied ? "Copied!" : "Copy email"}
+          {copied ? dict.copied : dict.copyEmail}
         </button>
         <a className="recruit-gmail" href={recruitingGmail} target="_blank" rel="noopener noreferrer">
-          Open in Gmail
-          <span className="sr"> (opens in a new tab)</span>
+          {dict.openGmail}
+          <span className="sr">{dict.opensNewTab}</span>
         </a>
       </span>
     </span>

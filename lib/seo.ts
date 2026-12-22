@@ -1,4 +1,11 @@
 import type { Metadata } from "next";
+import {
+  canonicalFor,
+  hreflangLanguages,
+  ogLocale,
+  type Locale,
+  type LocalizedCorePath,
+} from "@/lib/i18n/config";
 
 export const siteUrl = "https://nikosoccer.football";
 export const siteName = "nikosoccer";
@@ -14,23 +21,33 @@ export function pageMeta({
   description,
   path,
   type = "website",
+  locale = "en",
+  localizedPath,
 }: {
   title: string;
   description: string;
   path: string;
   type?: "website" | "article";
+  locale?: Locale;
+  localizedPath?: LocalizedCorePath;
 }): Metadata {
+  const canonical = localizedPath ? canonicalFor(locale, localizedPath) : path;
+  const languages = localizedPath ? hreflangLanguages(localizedPath) : undefined;
+
   return {
     title,
     description,
-    alternates: { canonical: path },
+    alternates: {
+      canonical,
+      ...(languages ? { languages } : {}),
+    },
     openGraph: {
       title,
       description,
-      url: path,
+      url: canonical,
       type,
       siteName,
-      locale: "en_CA",
+      locale: ogLocale[locale],
       images: [ogImage],
     },
     twitter: {

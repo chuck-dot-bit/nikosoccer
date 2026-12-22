@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getArticles } from "@/lib/articles";
 import { storiesIn } from "@/lib/brief";
+import { prefixedLocales } from "@/lib/i18n/config";
 import { siteUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -14,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const bets = storiesIn("Bets");
   const laughs = storiesIn("Laughs");
   const tips = getArticles();
-  const siteUpdated = "2026-12-21";
+  const siteUpdated = "2026-12-22";
 
   const pages: MetadataRoute.Sitemap = [
     { url: `${siteUrl}/`, lastModified: siteUpdated },
@@ -29,6 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/sports-management`, lastModified: siteUpdated },
   ];
 
+  const localized = prefixedLocales.flatMap((lang) => [
+    { url: `${siteUrl}/${lang}/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/about/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/shop/`, lastModified: siteUpdated },
+  ]);
+
   const stories = [...brief, ...bets, ...laughs].map((story) => ({
     url: `${siteUrl}${story.href}`,
     lastModified: story.date,
@@ -39,5 +46,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: article.date,
   }));
 
-  return [...pages, ...stories, ...tipPages];
+  return [...pages, ...localized, ...stories, ...tipPages];
 }
