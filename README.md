@@ -19,6 +19,10 @@ npm run build
 
 Links and images are root-relative, so the site works on any host. A custom domain can point at it later.
 
+## US Amazon.com inline links
+
+Selected `/tips` and `/brief` sentences carry text links to `https://www.amazon.com/dp/<ASIN>?tag=<US_NIKO_TAG>`. The tracking ID lives in `lib/amazonAffiliate.ts` as `US_NIKO_TAG`, currently the unconfirmed placeholder `<US_NIKO_TAG>`. Do not substitute the Canadian tag `nikosoccer20-20`. Replace the placeholder with the verified US Associates tag before publishing. Existing `/shop` Amazon.ca links are unchanged.
+
 ## Goalkeeper tips
 
 Add a Markdown file in `content/tips`. The filename becomes the URL. Front matter:
