@@ -49,7 +49,7 @@ export default function TermsPage() {
 
         <h2>Niko Shop and affiliate links</h2>
         <p>
-          Niko Shop links to Amazon.ca. As an Amazon Associate, we earn from qualifying purchases.
+          Niko Shop links to Amazon.ca. As an Amazon Associate I earn from qualifying purchases.
           Affiliate links are marked as such. nikosoccer.football does not sell products directly and
           does not take payment on this site. Amazon handles checkout, pricing, and delivery.
         </p>

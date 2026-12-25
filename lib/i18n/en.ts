@@ -30,7 +30,7 @@ export const en: Dictionary = {
     about: "About",
   },
   footerLine: "Niko — #1 Keeper · Class of 2027 · Vancouver, BC",
-  amazonDisclosure: "As an Amazon Associate, we earn from qualifying purchases.",
+  amazonDisclosure: "As an Amazon Associate I earn from qualifying purchases.",
   terms: "Terms & Conditions",
   privacy: "Privacy Policy",
   copyright: "© 2026 NikoSoccer / nikosoccer.football",
@@ -174,7 +174,7 @@ export const en: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Goalkeeper gear on Niko Shop, with Amazon.ca affiliate links. As an Amazon Associate, nikosoccer.football earns from qualifying purchases.",
+      "Goalkeeper gear on Niko Shop, with Amazon.ca affiliate links. As an Amazon Associate I earn from qualifying purchases.",
     kicker: "Gear",
     heading: "Niko Shop",
     lede: "Gloves, protection, grip care, training gear, boots, and bags for keepers. Each card opens the matching Amazon.ca listing.",
@@ -199,7 +199,7 @@ export const en: Dictionary = {
     approx: "Approx.",
     cta: "Shop on Amazon.ca",
     disclosureKicker: "Affiliate disclosure",
-    disclosureBefore: "As an Amazon Associate, we earn from qualifying purchases. See the ",
+    disclosureBefore: "As an Amazon Associate I earn from qualifying purchases. See the ",
     disclosureAnd: " and ",
     disclosureAfter: ".",
     notes: {

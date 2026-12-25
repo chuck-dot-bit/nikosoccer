@@ -166,6 +166,12 @@ button:hover {
   font-size: 0.95rem;
 }
 
+.affiliate-disclosure {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .idx {
   color: var(--orange);
   margin-right: 0.35rem;
@@ -1311,6 +1317,10 @@ button:hover {
 
 .brief-prose {
   max-width: 42rem;
+}
+
+.brief-prose a {
+  color: var(--orange);
 }
 
 .source-list {
