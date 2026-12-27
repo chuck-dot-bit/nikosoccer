@@ -15,6 +15,7 @@ export type BriefStory = {
   body: string;
   source_url?: string;
   additional_sources?: string[];
+  slug?: string;
 };
 
 export type PublishedStory = Omit<BriefStory, "section"> & {
@@ -101,7 +102,7 @@ export const briefStories: PublishedStory[] = indexed
   .sort((a, b) => b.story.date.localeCompare(a.story.date) || a.index - b.index)
   .map(({ story }) => {
     const section = sectionOf(story);
-    const slug = storySlug(story.title);
+    const slug = story.slug ?? storySlug(story.title);
     return { ...story, section, slug, href: hrefFor(section, slug) };
   });
 
