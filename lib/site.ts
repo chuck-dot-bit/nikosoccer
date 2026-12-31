@@ -2,7 +2,6 @@ export const nav = [
   { href: "/", label: "Home", tab: "Home", icon: "home" },
   { href: "/tips", label: "Tips", tab: "Tips", icon: "tips" },
   { href: "/brief", label: "Sharp Keeper", tab: "Keeper", icon: "news" },
-  { href: "/bets", label: "Bets", tab: "Bets", icon: "bets" },
   { href: "/laughs", label: "Laughs", tab: "Laughs", icon: "laughs" },
   { href: "/sports-management", label: "Sports Management", tab: "Sports", icon: "business" },
   { href: "/shop", label: "Niko Shop", tab: "Niko Shop", icon: "shop" },

@@ -6,7 +6,7 @@ import { formatBriefDate, storiesIn } from "@/lib/brief";
 import { pageMeta } from "@/lib/seo";
 
 const description =
-  "Sportsbook jingles, goalkeeper howlers, and the viral moments that made the week funnier, written by Niko.";
+  "Goalkeeper howlers and the viral moments that made the week funnier, written by Niko.";
 
 export const metadata: Metadata = pageMeta({
   title: "Laughs",

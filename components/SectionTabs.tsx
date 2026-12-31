@@ -2,11 +2,10 @@ import Link from "next/link";
 
 const tabs = [
   { href: "/brief", label: "Soccer" },
-  { href: "/bets", label: "Bets" },
   { href: "/laughs", label: "Laughs" },
 ] as const;
 
-export function SectionTabs({ current }: { current: "/brief" | "/bets" | "/laughs" }) {
+export function SectionTabs({ current }: { current: "/brief" | "/laughs" }) {
   return (
     <nav className="brief-filters" aria-label="The Sharp Keeper sections">
       {tabs.map((tab) => (

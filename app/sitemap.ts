@@ -12,7 +12,6 @@ function latest(dates: string[], fallback = "2026-12-21"): string {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const brief = storiesIn("soccer");
-  const bets = storiesIn("Bets");
   const laughs = storiesIn("Laughs");
   const tips = getArticles();
   const siteUpdated = "2026-12-22";
@@ -20,7 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages: MetadataRoute.Sitemap = [
     { url: `${siteUrl}/`, lastModified: siteUpdated },
     { url: `${siteUrl}/brief`, lastModified: latest(brief.map((story) => story.date)) },
-    { url: `${siteUrl}/bets`, lastModified: latest(bets.map((story) => story.date)) },
     { url: `${siteUrl}/laughs`, lastModified: latest(laughs.map((story) => story.date)) },
     { url: `${siteUrl}/terms`, lastModified: siteUpdated },
     { url: `${siteUrl}/privacy`, lastModified: siteUpdated },
@@ -36,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/${lang}/shop/`, lastModified: siteUpdated },
   ]);
 
-  const stories = [...brief, ...bets, ...laughs].map((story) => ({
+  const stories = [...brief, ...laughs].map((story) => ({
     url: `${siteUrl}${story.href}`,
     lastModified: story.date,
   }));

@@ -5,7 +5,6 @@ export type NavKey =
   | "home"
   | "tips"
   | "brief"
-  | "bets"
   | "laughs"
   | "sports"
   | "shop"

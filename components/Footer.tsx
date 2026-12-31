@@ -8,7 +8,6 @@ const navKeys = {
   "/": "home",
   "/tips": "tips",
   "/brief": "brief",
-  "/bets": "bets",
   "/laughs": "laughs",
   "/sports-management": "sports",
   "/shop": "shop",

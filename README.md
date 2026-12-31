@@ -15,7 +15,7 @@ npm run dev
 npm run build
 ```
 
-`npm run build` writes a static export to `dist/` for Cloudflare Pages. Each route is its own HTML file, so `/bets`, `/laughs`, and `/brief` load directly without a single-page fallback.
+`npm run build` writes a static export to `dist/` for Cloudflare Pages. Each route is its own HTML file, so `/laughs` and `/brief` load directly without a single-page fallback.
 
 Links and images are root-relative, so the site works on any host. A custom domain can point at it later.
 
@@ -36,7 +36,7 @@ order: 4
 
 ## The Sharp Keeper
 
-Soccer stories live in `data/briefStories.json` and publish at `/brief`. Bets stories live in `data/betsStories.json` and publish at `/bets`. Laughs stories live in `data/laughsStories.json` and publish at `/laughs`. Add a new object at the end of the matching array. Each page sorts by `date`, newest first. Each story is the full piece on this site. `source_url` and `additional_sources` are optional text-article links. Leave out video pages and any link that does not open in Canada. `/news` redirects to `/brief`.
+Soccer stories live in `data/briefStories.json` and publish at `/brief`. Laughs stories live in `data/laughsStories.json` and publish at `/laughs`. Add a new object at the end of the matching array. Each page sorts by `date`, newest first. Each story is the full piece on this site. `source_url` and `additional_sources` are optional text-article links. Leave out video pages and any link that does not open in Canada. `/news` redirects to `/brief`.
 
 ## Niko Shop
 

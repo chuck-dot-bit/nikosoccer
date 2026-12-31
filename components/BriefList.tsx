@@ -8,7 +8,7 @@ export type BriefCard = {
   href: string;
   date: string;
   dateLabel: string;
-  section: "Premier League" | "MLS" | "Bets" | "Laughs";
+  section: "Premier League" | "MLS" | "Laughs";
   title: string;
   summary: string;
   author: string;
@@ -18,7 +18,6 @@ const filters = ["All", "Premier League", "MLS"] as const;
 
 function badgeClass(section: BriefCard["section"]): string {
   if (section === "MLS") return "league-badge mls";
-  if (section === "Bets") return "league-badge bets";
   if (section === "Laughs") return "league-badge laughs";
   return "league-badge";
 }

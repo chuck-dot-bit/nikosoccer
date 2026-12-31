@@ -1,15 +1,14 @@
 import soccerStories from "@/data/briefStories.json";
-import betsStories from "@/data/betsStories.json";
 import laughsStories from "@/data/laughsStories.json";
 
 export type BriefLeague = "Premier League" | "MLS";
-export type BriefSection = BriefLeague | "Bets" | "Laughs";
+export type BriefSection = BriefLeague | "Laughs";
 
 export type BriefStory = {
   author: string;
   date: string;
   league?: BriefLeague;
-  section?: "Bets" | "Laughs";
+  section?: "Laughs";
   title: string;
   summary: string;
   body: string;
@@ -80,20 +79,18 @@ export function visibleSources(story: Pick<BriefStory, "source_url" | "additiona
 }
 
 function sectionOf(story: BriefStory): BriefSection {
-  if (story.section === "Bets" || story.section === "Laughs") return story.section;
+  if (story.section === "Laughs") return story.section;
   if (story.league === "Premier League" || story.league === "MLS") return story.league;
   throw new Error(`Story is missing a section: ${story.title}`);
 }
 
 function hrefFor(section: BriefSection, slug: string): string {
-  if (section === "Bets") return `/bets/${slug}`;
   if (section === "Laughs") return `/laughs/${slug}`;
   return `/brief/${slug}`;
 }
 
 const rawStories: BriefStory[] = [
   ...(soccerStories as BriefStory[]),
-  ...(betsStories as BriefStory[]),
   ...(laughsStories as BriefStory[]),
 ];
 const indexed = rawStories.map((story, index) => ({ story, index }));
@@ -114,7 +111,7 @@ for (const story of briefStories) {
   slugs.add(story.slug);
 }
 
-export function storiesIn(section: "soccer" | "Bets" | "Laughs"): PublishedStory[] {
+export function storiesIn(section: "soccer" | "Laughs"): PublishedStory[] {
   if (section === "soccer") {
     return briefStories.filter((story) => story.section === "Premier League" || story.section === "MLS");
   }
@@ -126,7 +123,6 @@ export function briefBySlug(slug: string): PublishedStory | undefined {
 }
 
 export function sectionHome(section: BriefSection): string {
-  if (section === "Bets") return "/bets";
   if (section === "Laughs") return "/laughs";
   return "/brief";
 }
