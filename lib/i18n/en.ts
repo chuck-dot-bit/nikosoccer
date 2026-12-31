@@ -175,10 +175,10 @@ export const en: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Goalkeeper gear on Niko Shop, with Amazon.ca affiliate links. As an Amazon Associate I earn from qualifying purchases.",
+      "Goalkeeper gear on Niko Shop, with Amazon affiliate links. As an Amazon Associate I earn from qualifying purchases.",
     kicker: "Gear",
     heading: "Niko Shop",
-    lede: "Gloves, protection, grip care, training gear, boots, and bags for keepers. Each card opens the matching Amazon.ca listing.",
+    lede: "Gloves, protection, grip care, training gear, boots, and bags for keepers. Choose a country, then open the matching Amazon listing.",
     filterAria: "Filter shop by category",
     filters: {
       All: "All",
@@ -199,6 +199,19 @@ export const en: Dictionary = {
       `${shown} ${shown === 1 ? "product" : "products"}${filterLabel ? ` in ${filterLabel}` : ""}`,
     approx: "Approx.",
     cta: "Shop on Amazon.ca",
+    ctaFor: (marketplaceHost) => `Shop on ${marketplaceHost}`,
+    ledeFor: (marketplaceHost) => `Each card opens the matching ${marketplaceHost} listing.`,
+    countryLabel: "Shop country",
+    countries: {
+      ca: "Canada",
+      us: "United States",
+      uk: "United Kingdom",
+      de: "Germany",
+      fr: "France",
+      es: "Spain",
+      it: "Italy",
+    },
+    youth: "Youth",
     disclosureKicker: "Affiliate disclosure",
     disclosureBefore: "As an Amazon Associate I earn from qualifying purchases. See the ",
     disclosureAnd: " and ",
@@ -233,6 +246,34 @@ export const en: Dictionary = {
         "A soft leather-touch Copa upper that suits keepers who want a clean strike on goal kicks and distribution.",
       "bag-adidas-stadium-glove-bag":
         "Keeps gloves, grip spray and tape together and lets wet gloves air out between sessions.",
+      "gk-gloves-adidas-tiro-pro":
+        "A Tiro Pro match glove with a grippy latex palm for keepers who want adidas handling without stepping up to Predator.",
+      "gk-gloves-adidas-tiro-league":
+        "A durable Tiro League glove for daily training, so match gloves stay reserved for game day.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Predator Pro latex with fingersave spines, useful when you want extra protection on punched crosses and hard shots.",
+      "gk-gloves-adidas-copa-gl-club":
+        "A Copa club glove with a comfortable cut for keepers who want a simple, reliable training pair.",
+      "gk-gloves-adidas-match-fingersave":
+        "Match-cut adidas gloves with fingersave protection for keepers who want support without a full spine glove.",
+      "protection-storelli-exoshield-pants":
+        "Padded hips, thighs and knees take the sting out of diving on turf or hard ground.",
+      "care-t1tan-turboclean":
+        "Cleans dirt and grass out of the latex so training gloves keep their grip between sessions.",
+      "gk-gloves-t1tan-classic":
+        "A black-out T1TAN glove with finger protection for keepers who want a clean match look and extra finger support.",
+      "gk-gloves-t1tan-rebel":
+        "A grippy T1TAN match glove for keepers who want a tacky palm on crosses and shots.",
+      "training-franklin-steel-goal":
+        "A steel-frame goal that sets up quickly for backyard finishing and keeper reaction work.",
+      "training-amazon-basics-pop-up-goal":
+        "A portable pop-up goal for solo reps, small-sided finishing, and travel sessions.",
+      "training-sklz-agility-ladder":
+        "Ladder footwork sharpens the first steps before a dive, a 1v1, or a recovery save.",
+      "training-adidas-predator-ball":
+        "A Predator training ball for shot-stopping reps and distribution work.",
+      "training-adidas-field-cones":
+        "Cones mark set position, recovery angles, and distribution targets in keeper sessions.",
     },
   },
   accomplishments: {

@@ -175,10 +175,10 @@ export const nl: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Keepersmateriaal op Niko Shop, met Amazon.ca-affiliatelinks. Als Amazon-partner verdient nikosoccer.football aan in aanmerking komende aankopen.",
+      "Keepersmateriaal op Niko Shop, met Amazon-affiliatelinks. Als Amazon-partner verdient nikosoccer.football aan in aanmerking komende aankopen.",
     kicker: "Materiaal",
     heading: "Niko Shop",
-    lede: "Handschoenen, bescherming, grip, trainingsmateriaal, schoenen en tassen voor keepers. Elke kaart opent de bijbehorende aanbieding op Amazon.ca.",
+    lede: "Handschoenen, bescherming, grip, trainingsmateriaal, schoenen en tassen voor keepers. Kies een land en open daarna de bijbehorende Amazon-aanbieding.",
     filterAria: "Winkel filteren op categorie",
     filters: {
       All: "Alles",
@@ -199,6 +199,19 @@ export const nl: Dictionary = {
       `${shown} ${shown === 1 ? "product" : "producten"}${filterLabel ? ` in ${filterLabel}` : ""}`,
     approx: "Ca.",
     cta: "Bekijk op Amazon",
+    ctaFor: (marketplaceHost) => `Bekijk op ${marketplaceHost}`,
+    ledeFor: (marketplaceHost) => `Elke kaart opent de bijbehorende aanbieding op ${marketplaceHost}.`,
+    countryLabel: "Winkelland",
+    countries: {
+      ca: "Canada",
+      us: "Verenigde Staten",
+      uk: "Verenigd Koninkrijk",
+      de: "Duitsland",
+      fr: "Frankrijk",
+      es: "Spanje",
+      it: "Italië",
+    },
+    youth: "Youth",
     disclosureKicker: "Affiliatevermelding",
     disclosureBefore:
       "Als Amazon-partner verdienen we aan in aanmerking komende aankopen. Zie de ",
@@ -235,6 +248,34 @@ export const nl: Dictionary = {
         "Een zachte Copa-bovenkant met leergevoel, geschikt voor keepers die een schone trap willen bij doeltrappen en opbouw.",
       "bag-adidas-stadium-glove-bag":
         "Houdt handschoenen, gripspray en tape bij elkaar en laat natte handschoenen drogen tussen sessies.",
+      "gk-gloves-adidas-tiro-pro":
+        "Een Tiro Pro-wedstrijdhandschoen met gripvaste latexpalm, voor keepers die adidas-handling willen zonder meteen naar Predator te gaan.",
+      "gk-gloves-adidas-tiro-league":
+        "Een duurzame Tiro League-handschoen voor dagelijkse training, zodat wedstrijdhandschoenen voor de wedstrijddag blijven.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Predator Pro-latex met fingersave-staven, nuttig als je extra bescherming wilt bij weggebokste voorzetten en harde schoten.",
+      "gk-gloves-adidas-copa-gl-club":
+        "Een Copa-clubhandschoen met een comfortabele snit, voor keepers die een eenvoudig, betrouwbaar trainingspaar willen.",
+      "gk-gloves-adidas-match-fingersave":
+        "adidas-handschoenen in wedstrijdsnit met fingersave-bescherming, voor steun zonder een volledige staafhandschoen.",
+      "protection-storelli-exoshield-pants":
+        "Gewatteerde heupen, dijen en knieën nemen de klap weg bij duiken op kunstgras of harde grond.",
+      "care-t1tan-turboclean":
+        "Haalt vuil en gras uit het latex, zodat trainingshandschoenen hun grip houden tussen sessies.",
+      "gk-gloves-t1tan-classic":
+        "Een zwarte T1TAN-handschoen met vingerbescherming, voor een strakke wedstrijdlook en extra steun.",
+      "gk-gloves-t1tan-rebel":
+        "Een gripvaste T1TAN-wedstrijdhandschoen voor keepers die een kleverige palm willen bij voorzetten en schoten.",
+      "training-franklin-steel-goal":
+        "Een doel met stalen frame dat snel klaarstaat voor afronden in de tuin en reactiewerk van de keeper.",
+      "training-amazon-basics-pop-up-goal":
+        "Een draagbaar pop-updoel voor soloherhalingen, afronden in kleine ruimtes en training onderweg.",
+      "training-sklz-agility-ladder":
+        "Ladderwerk scherpt de eerste stappen voor een duik, een één-tegen-één of een herstelredding.",
+      "training-adidas-predator-ball":
+        "Een Predator-trainingsbal voor reddingen en opbouwwerk.",
+      "training-adidas-field-cones":
+        "Pionnen markeren de uitgangspositie, herstelhoeken en opbouwdoelen in keeperstraining.",
     },
   },
   accomplishments: {

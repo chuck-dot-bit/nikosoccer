@@ -175,10 +175,10 @@ export const de: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Torwartausrüstung im Niko Shop mit Amazon.ca-Partnerlinks. Als Amazon-Partner verdient nikosoccer.football an qualifizierten Verkäufen.",
+      "Torwartausrüstung im Niko Shop mit Amazon-Partnerlinks. Als Amazon-Partner verdient nikosoccer.football an qualifizierten Verkäufen.",
     kicker: "Ausrüstung",
     heading: "Niko Shop",
-    lede: "Handschuhe, Schutz, Grip-Pflege, Trainingsgerät, Schuhe und Taschen für Keeper. Jede Karte öffnet das passende Angebot auf Amazon.ca.",
+    lede: "Handschuhe, Schutz, Grip-Pflege, Trainingsgerät, Schuhe und Taschen für Keeper. Wähle ein Land und öffne dann das passende Amazon-Angebot.",
     filterAria: "Shop nach Kategorie filtern",
     filters: {
       All: "Alle",
@@ -199,6 +199,19 @@ export const de: Dictionary = {
       `${shown} ${shown === 1 ? "Produkt" : "Produkte"}${filterLabel ? ` in ${filterLabel}` : ""}`,
     approx: "Ca.",
     cta: "Bei Amazon ansehen",
+    ctaFor: (marketplaceHost) => `Bei ${marketplaceHost} ansehen`,
+    ledeFor: (marketplaceHost) => `Jede Karte öffnet das passende Angebot auf ${marketplaceHost}.`,
+    countryLabel: "Shopland",
+    countries: {
+      ca: "Kanada",
+      us: "Vereinigte Staaten",
+      uk: "Vereinigtes Königreich",
+      de: "Deutschland",
+      fr: "Frankreich",
+      es: "Spanien",
+      it: "Italien",
+    },
+    youth: "Youth",
     disclosureKicker: "Partnerhinweis",
     disclosureBefore: "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen. Siehe die ",
     disclosureAnd: " und den ",
@@ -234,6 +247,34 @@ export const de: Dictionary = {
         "Ein weiches Copa-Obermaterial mit Ledergefühl für Keeper, die Abschläge und Aufbau sauber treffen wollen.",
       "bag-adidas-stadium-glove-bag":
         "Hält Handschuhe, Grip-Spray und Tape zusammen und lässt nasse Handschuhe zwischen den Einheiten trocknen.",
+      "gk-gloves-adidas-tiro-pro":
+        "Ein Tiro-Pro-Spielhandschuh mit griffiger Latex-Innenhand für Keeper, die adidas-Handling wollen, ohne gleich zum Predator zu greifen.",
+      "gk-gloves-adidas-tiro-league":
+        "Ein robuster Tiro-League-Handschuh fürs tägliche Training, damit die Spielhandschuhe für den Spieltag bleiben.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Predator-Pro-Latex mit Fingersave-Stäben, nützlich wenn du extra Schutz bei gefausteten Flanken und harten Schüssen willst.",
+      "gk-gloves-adidas-copa-gl-club":
+        "Ein Copa-Club-Handschuh mit bequemem Schnitt für Keeper, die ein einfaches, zuverlässiges Trainingspaar wollen.",
+      "gk-gloves-adidas-match-fingersave":
+        "adidas-Handschuhe im Match-Schnitt mit Fingersave-Schutz für Halt ohne vollen Stabhandschuh.",
+      "protection-storelli-exoshield-pants":
+        "Gepolsterte Hüften, Oberschenkel und Knie nehmen den Aufprall bei Hechtsprüngen auf Kunstrasen oder hartem Boden.",
+      "care-t1tan-turboclean":
+        "Reinigt Erde und Gras aus dem Latex, damit Trainingshandschuhe zwischen den Einheiten ihren Grip behalten.",
+      "gk-gloves-t1tan-classic":
+        "Ein schwarzer T1TAN-Handschuh mit Fingerschutz für einen klaren Match-Look und extra Halt.",
+      "gk-gloves-t1tan-rebel":
+        "Ein griffiger T1TAN-Spielhandschuh für Keeper, die eine klebrige Innenhand bei Flanken und Schüssen wollen.",
+      "training-franklin-steel-goal":
+        "Ein Tor mit Stahlrahmen, das sich schnell für Abschlüsse im Garten und Reaktionstraining aufbauen lässt.",
+      "training-amazon-basics-pop-up-goal":
+        "Ein tragbares Pop-up-Tor für Solo-Einheiten, Abschlüsse im Kleinfeld und Training unterwegs.",
+      "training-sklz-agility-ladder":
+        "Leiterarbeit schärft die ersten Schritte vor einem Hechtsprung, einem Eins-gegen-eins oder einer Nachparade.",
+      "training-adidas-predator-ball":
+        "Ein Predator-Trainingsball für Paradentraining und Aufbauspiel.",
+      "training-adidas-field-cones":
+        "Hütchen markieren Grundstellung, Rückzugswege und Anspielziele im Keepertraining.",
     },
   },
   accomplishments: {

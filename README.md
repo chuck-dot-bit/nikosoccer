@@ -40,7 +40,17 @@ Soccer stories live in `data/briefStories.json` and publish at `/brief`. Bets st
 
 ## Niko Shop
 
-The catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop`. Each card builds an Amazon.ca link from `asin_ca` with the Associates tag `nikosoccer20-20`. Do not hotlink merchant product images.
+The catalog lives in `data/nikoShopCatalog.json` and publishes at `/shop` and the language shop pages. Associates tags live in `lib/amazonShopConfig.ts`.
+
+Canada uses `AMAZON_CA_TAG` (`nikosoccer20-20`) on amazon.ca. The United States uses `AMAZON_US_TAG` (`nikosoccerusa-20`) on amazon.com. EU tags are empty until filled:
+
+- `AMAZON_UK_TAG` for amazon.co.uk
+- `AMAZON_DE_TAG` for amazon.de
+- `AMAZON_FR_TAG` for amazon.fr
+- `AMAZON_ES_TAG` for amazon.es
+- `AMAZON_IT_TAG` for amazon.it
+
+A marketplace stays hidden from the country picker until its tag is a non-empty string. Each card links only to that marketplace's listing. Products without a listing for the selected country are hidden. Do not hotlink merchant product images, and do not show prices, ratings, or stock claims.
 
 ## Languages
 

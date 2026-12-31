@@ -175,10 +175,10 @@ export const it: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Attrezzatura da portiere su Niko Shop, con link di affiliazione Amazon.ca. In qualità di Affiliato Amazon, nikosoccer.football riceve un guadagno dagli acquisti idonei.",
+      "Attrezzatura da portiere su Niko Shop, con link di affiliazione Amazon. In qualità di Affiliato Amazon, nikosoccer.football riceve un guadagno dagli acquisti idonei.",
     kicker: "Attrezzatura",
     heading: "Niko Shop",
-    lede: "Guanti, protezioni, grip, materiale da allenamento, scarpe e borse per portieri. Ogni scheda apre l'inserzione corrispondente su Amazon.ca.",
+    lede: "Guanti, protezioni, grip, materiale da allenamento, scarpe e borse per portieri. Scegli un paese e apri l'inserzione Amazon corrispondente.",
     filterAria: "Filtra il negozio per categoria",
     filters: {
       All: "Tutto",
@@ -199,6 +199,19 @@ export const it: Dictionary = {
       `${shown} ${shown === 1 ? "prodotto" : "prodotti"}${filterLabel ? ` in ${filterLabel}` : ""}`,
     approx: "Circa",
     cta: "Vedi su Amazon",
+    ctaFor: (marketplaceHost) => `Vedi su ${marketplaceHost}`,
+    ledeFor: (marketplaceHost) => `Ogni scheda apre l'inserzione corrispondente su ${marketplaceHost}.`,
+    countryLabel: "Paese del negozio",
+    countries: {
+      ca: "Canada",
+      us: "Stati Uniti",
+      uk: "Regno Unito",
+      de: "Germania",
+      fr: "Francia",
+      es: "Spagna",
+      it: "Italia",
+    },
+    youth: "Youth",
     disclosureKicker: "Informativa di affiliazione",
     disclosureBefore:
       "In qualità di Affiliato Amazon, riceviamo un guadagno dagli acquisti idonei. Consulta i ",
@@ -235,6 +248,34 @@ export const it: Dictionary = {
         "Una tomaia Copa dal tocco morbido, adatta ai portieri che vogliono un impatto pulito su rinvii e distribuzione.",
       "bag-adidas-stadium-glove-bag":
         "Tiene insieme guanti, spray per il grip e nastro, e lascia asciugare i guanti bagnati tra una seduta e l'altra.",
+      "gk-gloves-adidas-tiro-pro":
+        "Guanto da partita Tiro Pro con palmo in lattice aderente, per portieri che vogliono la presa adidas senza passare al Predator.",
+      "gk-gloves-adidas-tiro-league":
+        "Un guanto Tiro League resistente per l'allenamento quotidiano, così i guanti da partita restano per il giorno della gara.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Lattice Predator Pro con stecche fingersave, utile se vuoi più protezione su cross di pugno e tiri forti.",
+      "gk-gloves-adidas-copa-gl-club":
+        "Un guanto club Copa dal taglio comodo, per portieri che vogliono un paio da allenamento semplice e affidabile.",
+      "gk-gloves-adidas-match-fingersave":
+        "Guanti adidas da partita con protezione fingersave, per supporto senza un guanto a stecche complete.",
+      "protection-storelli-exoshield-pants":
+        "Fianchi, cosce e ginocchia imbottiti attenuano i tuffi sul sintetico o sul terreno duro.",
+      "care-t1tan-turboclean":
+        "Toglie terra ed erba dal lattice così i guanti da allenamento tengono la presa tra una seduta e l'altra.",
+      "gk-gloves-t1tan-classic":
+        "Un guanto T1TAN black-out con protezione delle dita, per un look da partita pulito e più supporto.",
+      "gk-gloves-t1tan-rebel":
+        "Un guanto da partita T1TAN aderente, per portieri che vogliono un palmo appiccicoso su cross e tiri.",
+      "training-franklin-steel-goal":
+        "Una porta con telaio in acciaio che si monta in fretta per le conclusioni in giardino e il lavoro di reazione.",
+      "training-amazon-basics-pop-up-goal":
+        "Una porta pop-up portatile per ripetizioni da soli, conclusioni in spazi stretti e sedute in trasferta.",
+      "training-sklz-agility-ladder":
+        "Il lavoro con la scala affina i primi passi prima di un tuffo, un uno contro uno o una parata di recupero.",
+      "training-adidas-predator-ball":
+        "Un pallone da allenamento Predator per parate e lavoro di distribuzione.",
+      "training-adidas-field-cones":
+        "I coni segnano la posizione di attesa, gli angoli di recupero e i bersagli di distribuzione.",
     },
   },
   accomplishments: {

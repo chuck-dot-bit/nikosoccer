@@ -1,4 +1,4 @@
-import type { ShopCategory, ShopFilter } from "@/lib/nikoShop";
+import type { ShopCategory, ShopFilter, ShopMarketplaceId } from "@/lib/nikoShop";
 import type { Locale } from "@/lib/i18n/config";
 
 export type NavKey =
@@ -101,6 +101,11 @@ export type Dictionary = {
     count: (shown: number, filterLabel: string | null) => string;
     approx: string;
     cta: string;
+    ctaFor: (marketplaceHost: string) => string;
+    ledeFor: (marketplaceHost: string) => string;
+    countryLabel: string;
+    countries: Record<ShopMarketplaceId, string>;
+    youth: string;
     disclosureKicker: string;
     disclosureBefore: string;
     disclosureAnd: string;

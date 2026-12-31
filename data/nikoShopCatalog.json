@@ -5,10 +5,16 @@
     "subCategory": "Match Goalkeeper Gloves",
     "brand": "Reusch",
     "name": "Reusch Attrakt Infinity Finger Support Goalie Gloves",
-    "approx_price": "CAD $79.35",
     "why_niko_recommends": "Match-day glove with a grippy Infinity latex palm and built-in finger support, so you can attack crosses without worrying about bent-back fingers.",
-    "asin_ca": "B0GPQBYQQH",
-    "asin_us": "B0GPQBYQQH"
+    "listings": {
+      "ca": { "asin": "B0GPQBYQQH" },
+      "us": { "asin": "B0GPQBYQQH" },
+      "uk": { "asin": "B0HT1M73YK" },
+      "de": { "asin": "B0G52ZY6V9" },
+      "fr": { "asin": "B0FD1YKC18" },
+      "es": { "asin": "B0HSXPHDYD" },
+      "it": { "asin": "B0G52CKCB7" }
+    }
   },
   {
     "id": "gk-gloves-reusch-attrakt-resist",
@@ -16,10 +22,16 @@
     "subCategory": "Training Goalkeeper Gloves",
     "brand": "Reusch",
     "name": "Reusch Attrakt Resist Goalkeeper Gloves",
-    "approx_price": "CAD $50.19",
     "why_niko_recommends": "A tougher, longer-lasting palm for daily training reps on turf, so your match gloves stay fresh for game day.",
-    "asin_ca": "B0H9ZPKDCL",
-    "asin_us": "B0H9ZPKDCL"
+    "listings": {
+      "ca": { "asin": "B0H9ZPKDCL", "youth": true },
+      "us": { "asin": "B0H9ZPKDCL", "youth": true },
+      "uk": { "asin": "B0G5JR2P1J", "youth": true },
+      "de": { "asin": "B0G5315MXQ", "youth": true },
+      "fr": { "asin": "B0G561JZQJ", "youth": true },
+      "es": { "asin": "B0G52B7F7Y", "youth": true },
+      "it": { "asin": "B0G52BGVTR", "youth": true }
+    }
   },
   {
     "id": "gk-gloves-uhlsport-absolutgrip",
@@ -27,10 +39,16 @@
     "subCategory": "Match Goalkeeper Gloves",
     "brand": "uhlsport",
     "name": "Uhlsport Comfort Absolutgrip HN Goalkeeper Gloves",
-    "approx_price": "CAD $77.15",
     "why_niko_recommends": "uhlsport's Absolutgrip latex is a keeper favourite for tacky grip, and the Comfort cut gives a snug, natural fit.",
-    "asin_ca": "B0CSFWKDGY",
-    "asin_us": "B0CSFWKDGY"
+    "listings": {
+      "ca": { "asin": "B0CSFWKDGY" },
+      "us": { "asin": "B0CSFWKDGY" },
+      "uk": { "asin": "B0CSFWKDGY" },
+      "de": { "asin": "B0CT93YFMV" },
+      "fr": { "asin": "B0CSP1FTJR" },
+      "es": { "asin": "B0CSFTCZ3B" },
+      "it": { "asin": "B0CSFWKDGY" }
+    }
   },
   {
     "id": "gk-gloves-adidas-predator-pro",
@@ -38,10 +56,10 @@
     "subCategory": "Match Goalkeeper Gloves",
     "brand": "adidas",
     "name": "adidas Predator GL Pro Hybrid Goalkeeper Gloves",
-    "approx_price": "CAD $159.99",
     "why_niko_recommends": "adidas' top Predator glove: a pro-level URG latex palm with the Hybrid cut many elite keepers wear.",
-    "asin_ca": "B0HCX4ZVRM",
-    "asin_us": "B0GKN52HN5"
+    "listings": {
+      "ca": { "asin": "B0HCX4ZVRM" }
+    }
   },
   {
     "id": "gk-gloves-storelli-gladiator",
@@ -49,10 +67,16 @@
     "subCategory": "Match Goalkeeper Gloves",
     "brand": "Storelli",
     "name": "Storelli Gladiator Elite 3.0 Goalkeeper Gloves",
-    "approx_price": "CAD $112.10",
     "why_niko_recommends": "Removable finger spines protect against impacts and hyperextension, ideal for keepers coming back from finger knocks.",
-    "asin_ca": "B08FWHRCKX",
-    "asin_us": "B08FWHRCKX"
+    "listings": {
+      "ca": { "asin": "B08FWHRCKX" },
+      "us": { "asin": "B08FWHRCKX" },
+      "uk": { "asin": "B0DJV9LY1Q" },
+      "de": { "asin": "B0D5XGNHNG" },
+      "fr": { "asin": "B08WCB5JPS" },
+      "es": { "asin": "B08FWHRCKX" },
+      "it": { "asin": "B08FWHRCKX" }
+    }
   },
   {
     "id": "protection-storelli-bodyshield-undershirt",
@@ -60,10 +84,15 @@
     "subCategory": "Keeper Protection & Base Layers",
     "brand": "Storelli",
     "name": "Storelli BodyShield Goalkeeper 3/4 Undershirt",
-    "approx_price": "CAD $110.88",
     "why_niko_recommends": "Padded elbows, ribs and chest take the sting out of landing on turf or hard ground after a dive.",
-    "asin_ca": "B07R631MJV",
-    "asin_us": "B07R631MJV"
+    "listings": {
+      "ca": { "asin": "B07R631MJV" },
+      "us": { "asin": "B07R631MJV", "youth": true },
+      "uk": { "asin": "B0GJC541DD", "youth": true },
+      "fr": { "asin": "B00J2XNUEY", "youth": true },
+      "es": { "asin": "B07R631MJV" },
+      "it": { "asin": "B088PC5JFM", "youth": true }
+    }
   },
   {
     "id": "protection-storelli-bodyshield-sliders",
@@ -71,10 +100,16 @@
     "subCategory": "Keeper Protection & Base Layers",
     "brand": "Storelli",
     "name": "Storelli BodyShield Goalkeeper Sliders 2.0",
-    "approx_price": "CAD $114.60",
     "why_niko_recommends": "Padded sliding shorts with a cup pocket; hip protection without the bulk of full leggings, good for matches.",
-    "asin_ca": "B07R43SDQR",
-    "asin_us": "B07R43SDQR"
+    "listings": {
+      "ca": { "asin": "B07R43SDQR" },
+      "us": { "asin": "B07R43SDQR" },
+      "uk": { "asin": "B0B963L7VD" },
+      "de": { "asin": "B0G2MZBGFS" },
+      "fr": { "asin": "B0G2N3YW1Q" },
+      "es": { "asin": "B07RP47SHB" },
+      "it": { "asin": "B09SBXPJHZ" }
+    }
   },
   {
     "id": "grip-trusox-3",
@@ -82,10 +117,16 @@
     "subCategory": "Grip Socks",
     "brand": "TruSox",
     "name": "TruSox 3.0 Mid-Calf Cushioned Grip Socks",
-    "approx_price": "CAD $64.53",
     "why_niko_recommends": "Grip pads stop your foot sliding inside the boot, which helps with quick set position and explosive push-offs.",
-    "asin_ca": "B08JPLF8PD",
-    "asin_us": "B08JPLF8PD"
+    "listings": {
+      "ca": { "asin": "B08JPLF8PD" },
+      "us": { "asin": "B08JPLF8PD" },
+      "uk": { "asin": "B0CLYFJDHV" },
+      "de": { "asin": "B07PFXJ8KW" },
+      "fr": { "asin": "B00IK2VUKE" },
+      "es": { "asin": "B084MN1RMS" },
+      "it": { "asin": "B0DV46F963" }
+    }
   },
   {
     "id": "care-gloveglu-megagrip",
@@ -93,10 +134,16 @@
     "subCategory": "Glove Care",
     "brand": "GloveGlu",
     "name": "gloveglu MEGAgrip Glove Grip Spray (120 ml)",
-    "approx_price": "CAD $37.43",
     "why_niko_recommends": "A quick spray before kickoff brings back palm tackiness, especially handy on wet Vancouver nights.",
-    "asin_ca": "B01D1SB6MS",
-    "asin_us": "B01D1SB6MS"
+    "listings": {
+      "ca": { "asin": "B01D1SB6MS" },
+      "us": { "asin": "B01D1SB6MS" },
+      "uk": { "asin": "B0D3VKTZKJ" },
+      "de": { "asin": "B0BVKYXNLC" },
+      "fr": { "asin": "B078Q3SWL1" },
+      "es": { "asin": "B01D1SB6MS" },
+      "it": { "asin": "B01D1SB6MS" }
+    }
   },
   {
     "id": "care-gloveglu-wash",
@@ -104,10 +151,16 @@
     "subCategory": "Glove Care",
     "brand": "GloveGlu",
     "name": "gloveglu 250 ml Wash & Prepare Glove Cleaner",
-    "approx_price": "CAD $63.70",
     "why_niko_recommends": "Cleans dirt and grass out of the latex so gloves grip better and last longer. Pairs with the MEGAgrip spray.",
-    "asin_ca": "B00F4F3TLI",
-    "asin_us": "B00F4F3TLI"
+    "listings": {
+      "ca": { "asin": "B00F4F3TLI" },
+      "us": { "asin": "B00F4F3TLI" },
+      "uk": { "asin": "B08KGCPLPN" },
+      "de": { "asin": "B00F4F3TLI" },
+      "fr": { "asin": "B0DBRHFGG4" },
+      "es": { "asin": "B00F4F3TLI" },
+      "it": { "asin": "B00F4F3TLI" }
+    }
   },
   {
     "id": "training-sklz-quickster",
@@ -115,10 +168,16 @@
     "subCategory": "Training Gear",
     "brand": "SKLZ",
     "name": "SKLZ Quickster Portable Soccer Goal and Net",
-    "approx_price": "CAD $134.99",
     "why_niko_recommends": "A portable pop-up goal for backyard finishing, reaction drills, and solo keeper reps.",
-    "asin_ca": "B07HHWVG7Q",
-    "asin_us": "B07HHWVG7Q"
+    "listings": {
+      "ca": { "asin": "B07HHWVG7Q" },
+      "us": { "asin": "B07HHWVG7Q" },
+      "uk": { "asin": "B0GJFP5PFN" },
+      "de": { "asin": "B07HNTCDYX" },
+      "fr": { "asin": "B07HNTCDYX" },
+      "es": { "asin": "B07HHWVG7Q" },
+      "it": { "asin": "B07HHWVG7Q" }
+    }
   },
   {
     "id": "training-agility-ladder-cones",
@@ -126,10 +185,11 @@
     "subCategory": "Training Gear",
     "brand": "Training Kit",
     "name": "Agility Ladder & Speed Training Set (20 ft Ladder, Cones & Hurdles)",
-    "approx_price": "CAD $53.99",
     "why_niko_recommends": "Ladder and cone footwork drills sharpen the first steps before a dive or a 1v1.",
-    "asin_ca": "B08SKBH8DM",
-    "asin_us": "B08SKBH8DM"
+    "listings": {
+      "ca": { "asin": "B08SKBH8DM" },
+      "us": { "asin": "B08SKBH8DM" }
+    }
   },
   {
     "id": "training-adidas-tiro-ball",
@@ -137,10 +197,16 @@
     "subCategory": "Training Gear",
     "brand": "adidas",
     "name": "adidas Tiro League Training Ball",
-    "approx_price": "CAD $44.32",
     "why_niko_recommends": "A durable adidas training ball for shot-stopping and distribution work.",
-    "asin_ca": "B0F6GXVC6T",
-    "asin_us": "B0F6GXVC6T"
+    "listings": {
+      "ca": { "asin": "B0F6GXVC6T" },
+      "us": { "asin": "B0F6GXVC6T" },
+      "uk": { "asin": "B0F6LKWTSZ" },
+      "de": { "asin": "B0F6GXVC6T" },
+      "fr": { "asin": "B0F6LKWTSZ" },
+      "es": { "asin": "B0F6GV8PZ3" },
+      "it": { "asin": "B0F6GWQ3WH" }
+    }
   },
   {
     "id": "boots-adidas-copa-pure-iv-league",
@@ -148,10 +214,16 @@
     "subCategory": "Boots",
     "brand": "adidas",
     "name": "adidas Copa Pure IV League Firm Ground Cleats",
-    "approx_price": "CAD $103.61",
     "why_niko_recommends": "A soft leather-touch Copa upper that suits keepers who want a clean strike on goal kicks and distribution.",
-    "asin_ca": "B0FWWG72F8",
-    "asin_us": "B0FWWG72F8"
+    "listings": {
+      "ca": { "asin": "B0FWWG72F8" },
+      "us": { "asin": "B0F4X4ZSQ8" },
+      "uk": { "asin": "B0HHM7KPSV" },
+      "de": { "asin": "B0HHQZB2WF" },
+      "fr": { "asin": "B0HHX9M1Z7" },
+      "es": { "asin": "B0HHR9F9CR" },
+      "it": { "asin": "B0HHMDWFMF" }
+    }
   },
   {
     "id": "bag-adidas-stadium-glove-bag",
@@ -159,9 +231,169 @@
     "subCategory": "Bags",
     "brand": "adidas",
     "name": "adidas Stadium Team Soccer Glove Bag",
-    "approx_price": "CAD $79.76",
     "why_niko_recommends": "Keeps gloves, grip spray and tape together and lets wet gloves air out between sessions.",
-    "asin_ca": "B0CYTKLXLP",
-    "asin_us": "B0CYTKLXLP"
+    "listings": {
+      "ca": { "asin": "B0CYTKLXLP" },
+      "us": { "asin": "B0CYTKLXLP" },
+      "uk": { "asin": "B076P5RXXV" },
+      "de": { "asin": "B0CYTKLXLP" },
+      "fr": { "asin": "B0CYTKLXLP" },
+      "es": { "asin": "B0CYTKLXLP" },
+      "it": { "asin": "B0CYTKLXLP" }
+    }
+  },
+  {
+    "id": "gk-gloves-adidas-tiro-pro",
+    "category": "Gloves",
+    "subCategory": "Match Goalkeeper Gloves",
+    "brand": "adidas",
+    "name": "adidas Tiro Pro Goalkeeper Gloves",
+    "why_niko_recommends": "A Tiro Pro match glove with a grippy latex palm for keepers who want adidas handling without stepping up to Predator.",
+    "listings": {
+      "us": { "asin": "B098B54748" }
+    }
+  },
+  {
+    "id": "gk-gloves-adidas-tiro-league",
+    "category": "Gloves",
+    "subCategory": "Training Goalkeeper Gloves",
+    "brand": "adidas",
+    "name": "adidas Tiro League Goalkeeper Gloves",
+    "why_niko_recommends": "A durable Tiro League glove for daily training, so match gloves stay reserved for game day.",
+    "listings": {
+      "us": { "asin": "B08L64FJGM" }
+    }
+  },
+  {
+    "id": "gk-gloves-adidas-predator-fingersave",
+    "category": "Gloves",
+    "subCategory": "Match Goalkeeper Gloves",
+    "brand": "adidas",
+    "name": "adidas Predator Pro Fingersave Goalkeeper Gloves",
+    "why_niko_recommends": "Predator Pro latex with fingersave spines, useful when you want extra protection on punched crosses and hard shots.",
+    "listings": {
+      "us": { "asin": "B0CQ34ZRWB" }
+    }
+  },
+  {
+    "id": "gk-gloves-adidas-copa-gl-club",
+    "category": "Gloves",
+    "subCategory": "Training Goalkeeper Gloves",
+    "brand": "adidas",
+    "name": "adidas Copa Goalie Goalkeeper Gloves",
+    "why_niko_recommends": "A Copa club glove with a comfortable cut for keepers who want a simple, reliable training pair.",
+    "listings": {
+      "us": { "asin": "B0CWH4V9DJ" }
+    }
+  },
+  {
+    "id": "gk-gloves-adidas-match-fingersave",
+    "category": "Gloves",
+    "subCategory": "Match Goalkeeper Gloves",
+    "brand": "adidas",
+    "name": "adidas Match Fingersave Goalkeeper Gloves",
+    "why_niko_recommends": "Match-cut adidas gloves with fingersave protection for keepers who want support without a full spine glove.",
+    "listings": {
+      "us": { "asin": "B0CCQQL331" }
+    }
+  },
+  {
+    "id": "protection-storelli-exoshield-pants",
+    "category": "Protection",
+    "subCategory": "Keeper Protection & Base Layers",
+    "brand": "Storelli",
+    "name": "Storelli ExoShield Padded Goalkeeper Pants",
+    "why_niko_recommends": "Padded hips, thighs and knees take the sting out of diving on turf or hard ground.",
+    "listings": {
+      "us": { "asin": "B00YC5IJW0" }
+    }
+  },
+  {
+    "id": "care-t1tan-turboclean",
+    "category": "Grip & Care",
+    "subCategory": "Glove Care",
+    "brand": "T1TAN",
+    "name": "T1TAN TurboClean Goalkeeper Glove Cleaner (200 ml)",
+    "why_niko_recommends": "Cleans dirt and grass out of the latex so training gloves keep their grip between sessions.",
+    "listings": {
+      "us": { "asin": "B07QMMDPKH" }
+    }
+  },
+  {
+    "id": "gk-gloves-t1tan-classic",
+    "category": "Gloves",
+    "subCategory": "Match Goalkeeper Gloves",
+    "brand": "T1TAN",
+    "name": "T1TAN Classic 1.0 Black-Out Goalkeeper Gloves",
+    "why_niko_recommends": "A black-out T1TAN glove with finger protection for keepers who want a clean match look and extra finger support.",
+    "listings": {
+      "us": { "asin": "B0CSDK3KX9" }
+    }
+  },
+  {
+    "id": "gk-gloves-t1tan-rebel",
+    "category": "Gloves",
+    "subCategory": "Match Goalkeeper Gloves",
+    "brand": "T1TAN",
+    "name": "T1TAN Rebel 2.0 Goalkeeper Gloves",
+    "why_niko_recommends": "A grippy T1TAN match glove for keepers who want a tacky palm on crosses and shots.",
+    "listings": {
+      "us": { "asin": "B0D6L69B6X" }
+    }
+  },
+  {
+    "id": "training-franklin-steel-goal",
+    "category": "Training Gear",
+    "subCategory": "Training Gear",
+    "brand": "Franklin",
+    "name": "Franklin Sports Quick-Setup Steel Soccer Goal",
+    "why_niko_recommends": "A steel-frame goal that sets up quickly for backyard finishing and keeper reaction work.",
+    "listings": {
+      "us": { "asin": "B0CMD551R4" }
+    }
+  },
+  {
+    "id": "training-amazon-basics-pop-up-goal",
+    "category": "Training Gear",
+    "subCategory": "Training Gear",
+    "brand": "Amazon Basics",
+    "name": "Amazon Basics Portable Pop Up Soccer Goal",
+    "why_niko_recommends": "A portable pop-up goal for solo reps, small-sided finishing, and travel sessions.",
+    "listings": {
+      "us": { "asin": "B0DPQK5SWJ" }
+    }
+  },
+  {
+    "id": "training-sklz-agility-ladder",
+    "category": "Training Gear",
+    "subCategory": "Training Gear",
+    "brand": "SKLZ",
+    "name": "SKLZ Speed and Agility Ladder",
+    "why_niko_recommends": "Ladder footwork sharpens the first steps before a dive, a 1v1, or a recovery save.",
+    "listings": {
+      "us": { "asin": "B00SYYOKU0" }
+    }
+  },
+  {
+    "id": "training-adidas-predator-ball",
+    "category": "Training Gear",
+    "subCategory": "Training Gear",
+    "brand": "adidas",
+    "name": "adidas Predator Training Ball",
+    "why_niko_recommends": "A Predator training ball for shot-stopping reps and distribution work.",
+    "listings": {
+      "us": { "asin": "B0C21NMTLR" }
+    }
+  },
+  {
+    "id": "training-adidas-field-cones",
+    "category": "Training Gear",
+    "subCategory": "Training Gear",
+    "brand": "adidas",
+    "name": "adidas Soccer Field Cones",
+    "why_niko_recommends": "Cones mark set position, recovery angles, and distribution targets in keeper sessions.",
+    "listings": {
+      "us": { "asin": "B07FDGZT6V" }
+    }
   }
 ]
