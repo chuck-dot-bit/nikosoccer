@@ -54,16 +54,10 @@ export default function TermsPage() {
           does not take payment on this site. Amazon handles checkout, pricing, and delivery.
         </p>
 
-        <h2>The Sharp Keeper, Bets, and Laughs</h2>
+        <h2>The Sharp Keeper and Laughs</h2>
         <p>
-          The Sharp Keeper, Bets, and Laughs are entertainment and editorial writing. They are not
-          financial advice, gambling advice, or a recommendation to place a bet. Odds, payouts, and
-          sportsbook details can change, and a story is not a prediction you should rely on with money.
-        </p>
-        <p>
-          Sports betting is for adults of legal age where it is allowed. In British Columbia and much of
-          Canada that age is 19+. If you are under the legal age where you live, do not use betting
-          products. If gambling is causing harm, seek local help.
+          The Sharp Keeper and Laughs are entertainment and editorial writing about soccer. They are
+          not coaching advice for a specific match, and they are not a recruiting evaluation.
         </p>
 
         <h2>Contact</h2>

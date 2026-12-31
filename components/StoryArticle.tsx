@@ -13,7 +13,6 @@ import {
 
 function badgeClass(section: PublishedStory["section"]): string {
   if (section === "MLS") return "league-badge mls";
-  if (section === "Bets") return "league-badge bets";
   if (section === "Laughs") return "league-badge laughs";
   return "league-badge";
 }
@@ -22,7 +21,7 @@ export function StoryArticle({ story }: { story: PublishedStory }) {
   const paragraphs = storyParagraphs(story.body);
   const sources = visibleSources(story);
   const home = sectionHome(story.section);
-  const homeLabel = story.section === "Bets" || story.section === "Laughs" ? story.section : "The Sharp Keeper";
+  const homeLabel = story.section === "Laughs" ? story.section : "The Sharp Keeper";
   const isSoccerBrief = story.section === "Premier League" || story.section === "MLS";
   const articlePath = isSoccerBrief ? `/brief/${story.slug}` : story.href;
   const hasAffiliateLinks = isSoccerBrief && articleHasAffiliateLinks(articlePath);

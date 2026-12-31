@@ -72,13 +72,6 @@ function Icon({ name }: { name: NavIcon }) {
           <path d="M4 19V11M9.5 19V6M15 19v-8M20.5 19H3.5" />
         </svg>
       );
-    case "bets":
-      return (
-        <svg {...props}>
-          <path d="M5 7h14v10H5Z" />
-          <path d="M8 12h3M13 12h3" />
-        </svg>
-      );
     case "laughs":
       return (
         <svg {...props}>
@@ -94,7 +87,6 @@ const navKeys = {
   "/": "home",
   "/tips": "tips",
   "/brief": "brief",
-  "/bets": "bets",
   "/laughs": "laughs",
   "/sports-management": "sports",
   "/shop": "shop",

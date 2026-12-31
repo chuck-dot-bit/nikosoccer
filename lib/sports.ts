@@ -8,10 +8,6 @@ export const revenueStreams = [
     text: "Jerseys, apparel, collectibles, and e-commerce platforms like Fanatics, with vertical manufacturing and official league stores.",
   },
   {
-    title: "Sports betting & official data rights",
-    text: "Sportsbook sponsorships, in-stadium lounges, and leagues selling real-time official tracking data to oddsmakers.",
-  },
-  {
     title: "Corporate & kit sponsorships",
     text: "Front-of-shirt, sleeve, training-kit, and official-partner deals across global brands.",
   },

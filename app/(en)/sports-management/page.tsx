@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { revenueStreams } from "@/lib/sports";
 
 const description =
-  "How the sporting world makes money: a 16-point look at media rights, sponsorship, matchday, transfers, and the rest of the business, from Niko.";
+  "How the sporting world makes money: a 15-point look at media rights, sponsorship, matchday, transfers, and the rest of the business, from Niko.";
 
 export const metadata: Metadata = pageMeta({
   title: "Sports Management",
@@ -18,7 +18,7 @@ export default function SportsManagementPage() {
       <PageHeader
         kicker="The business of the game"
         title="Sports Management"
-        lede="Niko is interested in sports management, the business side of the game. These are sixteen ways the sporting world makes its money."
+        lede="Niko is interested in sports management, the business side of the game. These are fifteen ways the sporting world makes its money."
       />
       <ol className="money-grid">
         {revenueStreams.map((item, index) => (

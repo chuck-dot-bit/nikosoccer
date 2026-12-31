@@ -1277,12 +1277,6 @@ button:hover {
   border-color: var(--line);
 }
 
-.league-badge.bets {
-  color: #140800;
-  background: var(--orange);
-  border-color: var(--orange);
-}
-
 .brief-card h2,
 .brief-article h1 {
   font-family: var(--font-display);

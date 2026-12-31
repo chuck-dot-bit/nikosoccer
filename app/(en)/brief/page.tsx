@@ -6,7 +6,7 @@ import { formatBriefDate, storiesIn } from "@/lib/brief";
 import { pageMeta } from "@/lib/seo";
 
 const description =
-  "Premier League and MLS coverage from a goalkeeper's lens, plus Bets and Laughs, written by Niko.";
+  "Premier League and MLS coverage from a goalkeeper's lens, plus Laughs, written by Niko.";
 
 export const metadata: Metadata = pageMeta({
   title: "The Sharp Keeper",
