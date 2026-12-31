@@ -48,10 +48,6 @@ export const revenueStreams = [
     text: "Concerts, international friendlies, corporate conferences, and stadium tours that earn money on non-match days.",
   },
   {
-    title: "Fantasy, gaming & trading cards",
-    text: "EA Sports FC, daily fantasy platforms, collectibles, and licensed digital assets.",
-  },
-  {
     title: "Memberships & fan clubs",
     text: "Paid club memberships, supporter tiers, exclusive apps, and behind-the-scenes content sold direct to fans.",
   },
