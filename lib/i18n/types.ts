@@ -19,6 +19,7 @@ export type Dictionary = {
   brandRole: string;
   primaryNav: string;
   footerNav: string;
+  familySites: string;
   legalNav: string;
   language: string;
   languageMenu: string;

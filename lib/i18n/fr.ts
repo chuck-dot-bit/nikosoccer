@@ -8,6 +8,7 @@ export const fr: Dictionary = {
   brandRole: "Gardien",
   primaryNav: "Navigation principale",
   footerNav: "Pied de page",
+  familySites: "Nos sites",
   legalNav: "Mentions légales",
   language: "Langue",
   languageMenu: "Choisir une langue",
