@@ -8,7 +8,7 @@ export const nl: Dictionary = {
   brandRole: "Keeper",
   primaryNav: "Hoofdnavigatie",
   footerNav: "Voettekst",
-  familySites: "Onze sites",
+  familySites: "Partners",
   legalNav: "Juridisch",
   language: "Taal",
   languageMenu: "Kies een taal",

@@ -8,7 +8,7 @@ export const en: Dictionary = {
   brandRole: "Goalkeeper",
   primaryNav: "Primary",
   footerNav: "Footer",
-  familySites: "Our sites",
+  familySites: "Partners",
   legalNav: "Legal",
   language: "Language",
   languageMenu: "Choose a language",

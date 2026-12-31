@@ -8,7 +8,7 @@ export const pl: Dictionary = {
   brandRole: "Bramkarz",
   primaryNav: "Nawigacja główna",
   footerNav: "Stopka",
-  familySites: "Nasze strony",
+  familySites: "Partnerzy",
   legalNav: "Informacje prawne",
   language: "Język",
   languageMenu: "Wybierz język",
