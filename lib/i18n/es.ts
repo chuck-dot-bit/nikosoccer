@@ -175,10 +175,10 @@ export const es: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Material de portero en Niko Shop, con enlaces de afiliado de Amazon.ca. Como Asociado de Amazon, nikosoccer.football obtiene ingresos por las compras que cumplen los requisitos aplicables.",
+      "Material de portero en Niko Shop, con enlaces de afiliado de Amazon. Como Asociado de Amazon, nikosoccer.football obtiene ingresos por las compras que cumplen los requisitos aplicables.",
     kicker: "Material",
     heading: "Niko Shop",
-    lede: "Guantes, protección, agarre, material de entrenamiento, botas y bolsas para porteros. Cada ficha abre el anuncio correspondiente en Amazon.ca.",
+    lede: "Guantes, protección, agarre, material de entrenamiento, botas y bolsas para porteros. Elige un país y abre el anuncio de Amazon correspondiente.",
     filterAria: "Filtrar la tienda por categoría",
     filters: {
       All: "Todo",
@@ -199,6 +199,19 @@ export const es: Dictionary = {
       `${shown} ${shown === 1 ? "producto" : "productos"}${filterLabel ? ` en ${filterLabel}` : ""}`,
     approx: "Aprox.",
     cta: "Ver en Amazon",
+    ctaFor: (marketplaceHost) => `Ver en ${marketplaceHost}`,
+    ledeFor: (marketplaceHost) => `Cada ficha abre el anuncio correspondiente en ${marketplaceHost}.`,
+    countryLabel: "País de la tienda",
+    countries: {
+      ca: "Canadá",
+      us: "Estados Unidos",
+      uk: "Reino Unido",
+      de: "Alemania",
+      fr: "Francia",
+      es: "España",
+      it: "Italia",
+    },
+    youth: "Youth",
     disclosureKicker: "Aviso de afiliación",
     disclosureBefore:
       "Como Asociado de Amazon, obtenemos ingresos por las compras que cumplen los requisitos aplicables. Consulta los ",
@@ -235,6 +248,34 @@ export const es: Dictionary = {
         "Un empeine Copa de tacto suave, pensado para porteros que quieren un golpeo limpio en saques de puerta y distribución.",
       "bag-adidas-stadium-glove-bag":
         "Guarda juntos guantes, spray de agarre y cinta, y deja secar los guantes mojados entre sesiones.",
+      "gk-gloves-adidas-tiro-pro":
+        "Guante de partido Tiro Pro con palma de látex adherente, para porteros que quieren el tacto adidas sin subir al Predator.",
+      "gk-gloves-adidas-tiro-league":
+        "Un guante Tiro League resistente para el entrenamiento diario, para reservar los de partido al día de juego.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Látex Predator Pro con varillas fingersave, útil si quieres más protección en centros despejados y disparos fuertes.",
+      "gk-gloves-adidas-copa-gl-club":
+        "Un guante club Copa de corte cómodo, para porteros que quieren un par de entrenamiento simple y fiable.",
+      "gk-gloves-adidas-match-fingersave":
+        "Guantes adidas de corte de partido con protección fingersave, para sujeción sin un guante de varillas completas.",
+      "protection-storelli-exoshield-pants":
+        "Caderas, muslos y rodillas acolchados amortiguan las estiradas sobre césped artificial o suelo duro.",
+      "care-t1tan-turboclean":
+        "Limpia tierra y hierba del látex para que los guantes de entrenamiento mantengan el agarre entre sesiones.",
+      "gk-gloves-t1tan-classic":
+        "Un guante T1TAN black-out con protección de dedos, para un aspecto de partido limpio y más sujeción.",
+      "gk-gloves-t1tan-rebel":
+        "Un guante de partido T1TAN adherente, para porteros que quieren una palma pegajosa en centros y disparos.",
+      "training-franklin-steel-goal":
+        "Una portería de acero que se monta rápido para definir en el jardín y trabajar la reacción del portero.",
+      "training-amazon-basics-pop-up-goal":
+        "Una portería pop-up portátil para repeticiones en solitario, definición en espacios reducidos y sesiones de viaje.",
+      "training-sklz-agility-ladder":
+        "El trabajo de escalera afila los primeros pasos antes de una estirada, un uno contra uno o una parada de recuperación.",
+      "training-adidas-predator-ball":
+        "Un balón de entrenamiento Predator para paradas y trabajo de distribución.",
+      "training-adidas-field-cones":
+        "Los conos marcan la posición de espera, los ángulos de recuperación y los objetivos de distribución.",
     },
   },
   accomplishments: {

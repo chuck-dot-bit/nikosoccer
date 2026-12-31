@@ -1,4 +1,5 @@
 import catalog from "@/data/nikoShopCatalog.json";
+import { AMAZON_SHOP_TAGS } from "@/lib/amazonShopConfig";
 
 export const shopFilters = [
   "All",
@@ -12,33 +13,268 @@ export const shopFilters = [
 export type ShopFilter = (typeof shopFilters)[number];
 export type ShopCategory = Exclude<ShopFilter, "All">;
 
+export const shopMarketplaceIds = ["ca", "us", "uk", "de", "fr", "es", "it"] as const;
+export type ShopMarketplaceId = (typeof shopMarketplaceIds)[number];
+
+export const shopMarketplaceStorageKey = "niko-shop-marketplace";
+
+export type ShopMarketplace = {
+  id: ShopMarketplaceId;
+  host: string;
+  tag: string;
+  countryCode: string;
+};
+
+export type ShopListing = {
+  asin: string;
+  youth?: boolean;
+};
+
 export type ShopProduct = {
   id: string;
   category: ShopCategory;
   subCategory: string;
   brand: string;
   name: string;
-  approx_price: string;
   why_niko_recommends: string;
-  asin_ca: string;
-  asin_us: string;
+  listings: Partial<Record<ShopMarketplaceId, ShopListing>>;
 };
 
-export type ShopCard = Omit<ShopProduct, "asin_ca" | "asin_us"> & {
+export type ShopCard = {
+  id: string;
+  category: ShopCategory;
+  subCategory: string;
+  brand: string;
+  name: string;
+  why_niko_recommends: string;
   href: string;
+  youth: boolean;
 };
 
-export const amazonAssociateTag = "nikosoccer20-20";
+const marketplaceHosts: Record<ShopMarketplaceId, string> = {
+  ca: "www.amazon.ca",
+  us: "www.amazon.com",
+  uk: "www.amazon.co.uk",
+  de: "www.amazon.de",
+  fr: "www.amazon.fr",
+  es: "www.amazon.es",
+  it: "www.amazon.it",
+};
+
+const marketplaceCountryCodes: Record<ShopMarketplaceId, string> = {
+  ca: "CA",
+  us: "US",
+  uk: "GB",
+  de: "DE",
+  fr: "FR",
+  es: "ES",
+  it: "IT",
+};
 
 export const nikoShopCatalog = catalog as ShopProduct[];
 
-export function amazonCaHref(asinCa: string): string {
-  return `https://www.amazon.ca/dp/${asinCa}?tag=${amazonAssociateTag}`;
+export const shopMarketplaces: ShopMarketplace[] = shopMarketplaceIds.map((id) => ({
+  id,
+  host: marketplaceHosts[id],
+  tag: AMAZON_SHOP_TAGS[id].trim(),
+  countryCode: marketplaceCountryCodes[id],
+}));
+
+export function isShopMarketplaceId(value: string): value is ShopMarketplaceId {
+  return (shopMarketplaceIds as readonly string[]).includes(value);
 }
 
-export const nikoShopCards: ShopCard[] = nikoShopCatalog.map(({ asin_ca, asin_us: _asinUs, ...card }) => {
-  if (!asin_ca) {
-    throw new Error(`Shop product is missing asin_ca: ${card.id}`);
+export function marketplaceDisplayHost(id: ShopMarketplaceId): string {
+  return marketplaceById(id).host.replace(/^www\./, "").replace(/^amazon/, "Amazon");
+}
+
+export function marketplaceById(id: ShopMarketplaceId): ShopMarketplace {
+  const marketplace = shopMarketplaces.find((item) => item.id === id);
+  if (!marketplace) {
+    throw new Error(`Unknown shop marketplace: ${id}`);
   }
-  return { ...card, href: amazonCaHref(asin_ca) };
-});
+  return marketplace;
+}
+
+export function enabledShopMarketplaces(): ShopMarketplace[] {
+  return shopMarketplaces.filter((marketplace) => marketplace.tag.length > 0);
+}
+
+export function isShopMarketplaceEnabled(id: ShopMarketplaceId): boolean {
+  return marketplaceById(id).tag.length > 0;
+}
+
+export function amazonShopHref(marketplaceId: ShopMarketplaceId, asin: string): string {
+  const marketplace = marketplaceById(marketplaceId);
+  if (!marketplace.tag) {
+    throw new Error(`Shop marketplace ${marketplaceId} has no Associates tag`);
+  }
+  return `https://${marketplace.host}/dp/${asin}?tag=${marketplace.tag}`;
+}
+
+export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
+  if (!isShopMarketplaceEnabled(marketplaceId)) return [];
+
+  const cards: ShopCard[] = [];
+  for (const product of nikoShopCatalog) {
+    const listing = product.listings[marketplaceId];
+    if (!listing?.asin) continue;
+    cards.push({
+      id: product.id,
+      category: product.category,
+      subCategory: product.subCategory,
+      brand: product.brand,
+      name: product.name,
+      why_niko_recommends: product.why_niko_recommends,
+      href: amazonShopHref(marketplaceId, listing.asin),
+      youth: Boolean(listing.youth),
+    });
+  }
+  return cards;
+}
+
+const canadaTimeZones = new Set([
+  "America/St_Johns",
+  "America/Halifax",
+  "America/Glace_Bay",
+  "America/Moncton",
+  "America/Goose_Bay",
+  "America/Blanc-Sablon",
+  "America/Toronto",
+  "America/Nipigon",
+  "America/Thunder_Bay",
+  "America/Iqaluit",
+  "America/Pangnirtung",
+  "America/Atikokan",
+  "America/Winnipeg",
+  "America/Rainy_River",
+  "America/Resolute",
+  "America/Rankin_Inlet",
+  "America/Regina",
+  "America/Swift_Current",
+  "America/Edmonton",
+  "America/Cambridge_Bay",
+  "America/Yellowknife",
+  "America/Inuvik",
+  "America/Creston",
+  "America/Dawson_Creek",
+  "America/Fort_Nelson",
+  "America/Vancouver",
+  "America/Whitehorse",
+  "America/Dawson",
+]);
+
+const unitedStatesTimeZones = new Set([
+  "America/New_York",
+  "America/Detroit",
+  "America/Kentucky/Louisville",
+  "America/Kentucky/Monticello",
+  "America/Indiana/Indianapolis",
+  "America/Indiana/Vincennes",
+  "America/Indiana/Winamac",
+  "America/Indiana/Marengo",
+  "America/Indiana/Petersburg",
+  "America/Indiana/Vevay",
+  "America/Chicago",
+  "America/Indiana/Tell_City",
+  "America/Indiana/Knox",
+  "America/Menominee",
+  "America/North_Dakota/Center",
+  "America/North_Dakota/New_Salem",
+  "America/North_Dakota/Beulah",
+  "America/Denver",
+  "America/Boise",
+  "America/Phoenix",
+  "America/Los_Angeles",
+  "America/Anchorage",
+  "America/Juneau",
+  "America/Sitka",
+  "America/Metlakatla",
+  "America/Yakutat",
+  "America/Nome",
+  "America/Adak",
+  "Pacific/Honolulu",
+  "America/Puerto_Rico",
+]);
+
+const europeTimeZones: Partial<Record<string, ShopMarketplaceId>> = {
+  "Europe/London": "uk",
+  "Europe/Belfast": "uk",
+  "Europe/Berlin": "de",
+  "Europe/Busingen": "de",
+  "Europe/Paris": "fr",
+  "Europe/Madrid": "es",
+  "Africa/Ceuta": "es",
+  "Atlantic/Canary": "es",
+  "Europe/Rome": "it",
+};
+
+function localeRegion(locale: string): string | null {
+  const normalized = locale.trim().replace("_", "-");
+  const parts = normalized.split("-");
+  if (parts.length < 2) return null;
+  const region = parts[parts.length - 1]?.toUpperCase();
+  return region && region.length === 2 ? region : null;
+}
+
+function marketplaceFromCountryCode(code: string): ShopMarketplaceId | null {
+  const match = shopMarketplaces.find((marketplace) => marketplace.countryCode === code);
+  return match?.id ?? null;
+}
+
+export function detectShopMarketplace(input?: {
+  timeZone?: string;
+  locales?: readonly string[];
+}): ShopMarketplaceId {
+  const enabled = new Set(enabledShopMarketplaces().map((marketplace) => marketplace.id));
+  const fallback: ShopMarketplaceId = enabled.has("ca") ? "ca" : (enabledShopMarketplaces()[0]?.id ?? "ca");
+
+  const timeZone = input?.timeZone ?? "";
+  if (canadaTimeZones.has(timeZone) && enabled.has("ca")) return "ca";
+  if (unitedStatesTimeZones.has(timeZone) && enabled.has("us")) return "us";
+  const europeMatch = europeTimeZones[timeZone];
+  if (europeMatch && enabled.has(europeMatch)) return europeMatch;
+
+  for (const locale of input?.locales ?? []) {
+    const region = localeRegion(locale);
+    if (!region) continue;
+    const marketplaceId = marketplaceFromCountryCode(region);
+    if (marketplaceId && enabled.has(marketplaceId)) return marketplaceId;
+  }
+
+  return fallback;
+}
+
+export function resolveShopMarketplace(stored: string | null, detected: ShopMarketplaceId): ShopMarketplaceId {
+  if (stored && isShopMarketplaceId(stored) && isShopMarketplaceEnabled(stored)) {
+    return stored;
+  }
+  if (isShopMarketplaceEnabled(detected)) return detected;
+  return enabledShopMarketplaces()[0]?.id ?? "ca";
+}
+
+export function readBrowserShopMarketplace(): ShopMarketplaceId {
+  let stored: string | null = null;
+  try {
+    stored = window.localStorage.getItem(shopMarketplaceStorageKey);
+  } catch {
+    stored = null;
+  }
+
+  const detected = detectShopMarketplace({
+    timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+    locales: navigator.languages?.length ? navigator.languages : [navigator.language],
+  });
+
+  return resolveShopMarketplace(stored, detected);
+}
+
+export function rememberShopMarketplace(id: ShopMarketplaceId): void {
+  try {
+    window.localStorage.setItem(shopMarketplaceStorageKey, id);
+  } catch {
+    // Ignore private-mode storage failures; the in-page choice still applies.
+  }
+}
+
+export const nikoShopCards: ShopCard[] = shopCardsFor("ca");

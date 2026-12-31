@@ -1354,6 +1354,40 @@ button:hover {
   color: var(--muted);
 }
 
+.shop-associate-disclosure {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+}
+
+.shop-country {
+  margin: 0 0 0.9rem;
+}
+
+.shop-country-label {
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-family: var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.shop-marketplace-lede {
+  margin: 0 0 1rem;
+}
+
+.shop-youth {
+  justify-self: start;
+  margin: 0;
+  border: 1px solid var(--orange);
+  color: var(--orange);
+  font-family: var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  padding: 0.22rem 0.48rem;
+}
+
 .shop-filters {
   display: flex;
   flex-wrap: wrap;

@@ -175,10 +175,10 @@ export const fr: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Équipement de gardien sur Niko Shop, avec des liens d'affiliation Amazon.ca. En tant que Partenaire Amazon, nikosoccer.football perçoit une commission sur les achats éligibles.",
+      "Équipement de gardien sur Niko Shop, avec des liens d'affiliation Amazon. En tant que Partenaire Amazon, nikosoccer.football perçoit une commission sur les achats éligibles.",
     kicker: "Équipement",
     heading: "Niko Shop",
-    lede: "Gants, protection, adhérence, matériel d'entraînement, crampons et sacs pour gardiens. Chaque fiche ouvre l'annonce Amazon.ca correspondante.",
+    lede: "Gants, protection, adhérence, matériel d'entraînement, crampons et sacs pour gardiens. Choisissez un pays, puis ouvrez l'annonce Amazon correspondante.",
     filterAria: "Filtrer la boutique par catégorie",
     filters: {
       All: "Tout",
@@ -199,6 +199,19 @@ export const fr: Dictionary = {
       `${shown} ${shown === 1 ? "produit" : "produits"}${filterLabel ? ` dans ${filterLabel}` : ""}`,
     approx: "Env.",
     cta: "Voir sur Amazon",
+    ctaFor: (marketplaceHost) => `Voir sur ${marketplaceHost}`,
+    ledeFor: (marketplaceHost) => `Chaque fiche ouvre l'annonce correspondante sur ${marketplaceHost}.`,
+    countryLabel: "Pays de la boutique",
+    countries: {
+      ca: "Canada",
+      us: "États-Unis",
+      uk: "Royaume-Uni",
+      de: "Allemagne",
+      fr: "France",
+      es: "Espagne",
+      it: "Italie",
+    },
+    youth: "Youth",
     disclosureKicker: "Divulgation d'affiliation",
     disclosureBefore:
       "En tant que Partenaire Amazon, nous percevons une commission sur les achats éligibles. Voir les ",
@@ -235,6 +248,34 @@ export const fr: Dictionary = {
         "Une tige Copa au toucher cuir souple, adaptée aux gardiens qui veulent une frappe nette sur les dégagements et la relance.",
       "bag-adidas-stadium-glove-bag":
         "Garde gants, spray d'adhérence et ruban ensemble, et laisse sécher les gants mouillés entre les séances.",
+      "gk-gloves-adidas-tiro-pro":
+        "Gant de match Tiro Pro avec une paume en latex agrippante, pour les gardiens qui veulent la prise adidas sans passer au Predator.",
+      "gk-gloves-adidas-tiro-league":
+        "Un gant Tiro League durable pour l'entraînement quotidien, afin de garder les gants de match pour le jour J.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Latex Predator Pro avec tiges fingersave, utile pour plus de protection sur les centres boxés et les frappes appuyées.",
+      "gk-gloves-adidas-copa-gl-club":
+        "Un gant club Copa à la coupe confortable, pour les gardiens qui veulent une paire d'entraînement simple et fiable.",
+      "gk-gloves-adidas-match-fingersave":
+        "Gants adidas de coupe match avec protection fingersave, pour un maintien sans gant à tiges complètes.",
+      "protection-storelli-exoshield-pants":
+        "Hanches, cuisses et genoux rembourrés amortissent les plongeons sur synthétique ou sol dur.",
+      "care-t1tan-turboclean":
+        "Nettoie la terre et l'herbe du latex pour que les gants d'entraînement gardent leur adhérence entre les séances.",
+      "gk-gloves-t1tan-classic":
+        "Un gant T1TAN black-out avec protection des doigts, pour un look de match net et un maintien supplémentaire.",
+      "gk-gloves-t1tan-rebel":
+        "Un gant de match T1TAN agrippant, pour les gardiens qui veulent une paume collante sur les centres et les frappes.",
+      "training-franklin-steel-goal":
+        "Un but à cadre en acier qui se monte vite pour la finition dans la cour et le travail de réaction du gardien.",
+      "training-amazon-basics-pop-up-goal":
+        "Un but pop-up portable pour les répétitions solo, la finition en petit comité et les séances en déplacement.",
+      "training-sklz-agility-ladder":
+        "Le travail d'échelle affûte les premiers appuis avant un plongeon, un un contre un ou un arrêt de récupération.",
+      "training-adidas-predator-ball":
+        "Un ballon d'entraînement Predator pour les arrêts et le travail de relance.",
+      "training-adidas-field-cones":
+        "Les cônes marquent la position d'attente, les angles de replacement et les cibles de relance.",
     },
   },
   accomplishments: {

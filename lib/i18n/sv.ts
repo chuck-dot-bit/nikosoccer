@@ -175,10 +175,10 @@ export const sv: Dictionary = {
   shop: {
     title: "Niko Shop",
     description:
-      "Målvaktsutrustning på Niko Shop, med Amazon.ca-affiliatelänkar. Som Amazon-partner tjänar nikosoccer.football pengar på kvalificerade köp.",
+      "Målvaktsutrustning på Niko Shop, med Amazon-affiliatelänkar. Som Amazon-partner tjänar nikosoccer.football pengar på kvalificerade köp.",
     kicker: "Utrustning",
     heading: "Niko Shop",
-    lede: "Handskar, skydd, grepp, träningsutrustning, skor och väskor för målvakter. Varje kort öppnar motsvarande annons på Amazon.ca.",
+    lede: "Handskar, skydd, grepp, träningsutrustning, skor och väskor för målvakter. Välj ett land och öppna sedan motsvarande Amazon-annons.",
     filterAria: "Filtrera butiken efter kategori",
     filters: {
       All: "Alla",
@@ -199,6 +199,19 @@ export const sv: Dictionary = {
       `${shown} ${shown === 1 ? "produkt" : "produkter"}${filterLabel ? ` i ${filterLabel}` : ""}`,
     approx: "Ca",
     cta: "Handla på Amazon",
+    ctaFor: (marketplaceHost) => `Handla på ${marketplaceHost}`,
+    ledeFor: (marketplaceHost) => `Varje kort öppnar motsvarande annons på ${marketplaceHost}.`,
+    countryLabel: "Butiksland",
+    countries: {
+      ca: "Kanada",
+      us: "USA",
+      uk: "Storbritannien",
+      de: "Tyskland",
+      fr: "Frankrike",
+      es: "Spanien",
+      it: "Italien",
+    },
+    youth: "Youth",
     disclosureKicker: "Affiliateinformation",
     disclosureBefore: "Som Amazon-partner tjänar vi pengar på kvalificerade köp. Se ",
     disclosureAnd: " och ",
@@ -234,6 +247,34 @@ export const sv: Dictionary = {
         "En mjuk Copa-ovandel med läderkänsla som passar målvakter som vill träffa rent på insparkar och uppspel.",
       "bag-adidas-stadium-glove-bag":
         "Håller handskar, grepp-spray och tejp samlade och låter blöta handskar torka mellan passen.",
+      "gk-gloves-adidas-tiro-pro":
+        "En Tiro Pro-matchhandske med greppvänlig latex i handflatan, för målvakter som vill ha adidas-känsla utan att gå upp till Predator.",
+      "gk-gloves-adidas-tiro-league":
+        "En tålig Tiro League-handske för daglig träning, så att matchhandskarna sparas till matchdagen.",
+      "gk-gloves-adidas-predator-fingersave":
+        "Predator Pro-latex med fingersave-skenor, användbart när du vill ha extra skydd vid boxade inlägg och hårda skott.",
+      "gk-gloves-adidas-copa-gl-club":
+        "En Copa-klubbhandske med bekväm passform, för målvakter som vill ha ett enkelt och pålitligt träningspar.",
+      "gk-gloves-adidas-match-fingersave":
+        "adidas-handskar i matchsnitt med fingersave-skydd, för stöd utan en full skenhandske.",
+      "protection-storelli-exoshield-pants":
+        "Vadderade höfter, lår och knän tar udden av dykningar på konstgräs eller hårt underlag.",
+      "care-t1tan-turboclean":
+        "Tvättar bort jord och gräs ur latexen så att träningshandskarna behåller greppet mellan passen.",
+      "gk-gloves-t1tan-classic":
+        "En svart T1TAN-handske med fingerskydd, för en ren matchlook och extra stöd.",
+      "gk-gloves-t1tan-rebel":
+        "En greppvänlig T1TAN-matchhandske för målvakter som vill ha en klibbig handflata på inlägg och skott.",
+      "training-franklin-steel-goal":
+        "Ett mål med stålram som snabbt är redo för avslut i trädgården och målvaktens reaktionsarbete.",
+      "training-amazon-basics-pop-up-goal":
+        "Ett bärbart popup-mål för egna repetitioner, avslut på liten yta och träning på resande fot.",
+      "training-sklz-agility-ladder":
+        "Stegarbete vässar de första stegen före en dykning, en en-mot-en eller en räddning efter retur.",
+      "training-adidas-predator-ball":
+        "En Predator-träningsboll för räddningar och uppspel.",
+      "training-adidas-field-cones":
+        "Koner markerar utgångsställning, återhämtningsvinklar och uppspelspunkter i målvaktsträning.",
     },
   },
   accomplishments: {

@@ -1,9 +1,21 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { getDictionary } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/config";
-import { shopFilters, type ShopCard, type ShopCategory, type ShopFilter } from "@/lib/nikoShop";
+import {
+  enabledShopMarketplaces,
+  marketplaceById,
+  marketplaceDisplayHost,
+  readBrowserShopMarketplace,
+  rememberShopMarketplace,
+  shopCardsFor,
+  shopFilters,
+  type ShopCard,
+  type ShopCategory,
+  type ShopFilter,
+  type ShopMarketplaceId,
+} from "@/lib/nikoShop";
 
 function CategoryIcon({ category }: { category: ShopCategory }) {
   const props = {
@@ -82,23 +94,50 @@ function ShopProductArt({ category, brand }: { category: ShopCategory; brand: st
   );
 }
 
-export function ShopCatalog({
-  products,
-  locale = "en",
-}: {
-  products: ShopCard[];
-  locale?: Locale;
-}) {
+export function ShopCatalog({ locale = "en" }: { locale?: Locale }) {
   const copy = getDictionary(locale).shop;
   const dict = getDictionary(locale);
+  const marketplaces = enabledShopMarketplaces();
+  const [marketplaceId, setMarketplaceId] = useState<ShopMarketplaceId>("ca");
   const [filter, setFilter] = useState<ShopFilter>("All");
+
+  useEffect(() => {
+    setMarketplaceId(readBrowserShopMarketplace());
+  }, []);
+
+  const marketplace = marketplaceById(marketplaceId);
+  const products = useMemo(() => shopCardsFor(marketplaceId), [marketplaceId]);
   const shown = useMemo(
     () => (filter === "All" ? products : products.filter((product) => product.category === filter)),
     [filter, products],
   );
 
+  function chooseMarketplace(next: ShopMarketplaceId) {
+    rememberShopMarketplace(next);
+    setMarketplaceId(next);
+    setFilter("All");
+  }
+
   return (
     <>
+      <div className="shop-country">
+        <p className="shop-country-label" id="shop-country-label">
+          {copy.countryLabel}
+        </p>
+        <div className="shop-filters" role="group" aria-labelledby="shop-country-label">
+          {marketplaces.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              aria-pressed={marketplaceId === item.id}
+              onClick={() => chooseMarketplace(item.id)}
+            >
+              {copy.countries[item.id]}
+            </button>
+          ))}
+        </div>
+      </div>
+      <p className="lede shop-marketplace-lede">{copy.ledeFor(marketplaceDisplayHost(marketplace.id))}</p>
       <div className="shop-filters" role="group" aria-label={copy.filterAria}>
         {shopFilters.map((item) => (
           <button key={item} type="button" aria-pressed={filter === item} onClick={() => setFilter(item)}>
@@ -110,7 +149,7 @@ export function ShopCatalog({
         {copy.count(shown.length, filter === "All" ? null : copy.filters[filter])}
       </p>
       <ul className="product-grid">
-        {shown.map((product) => (
+        {shown.map((product: ShopCard) => (
           <li key={product.id} className="product">
             <ShopProductArt category={product.category} brand={product.brand} />
             <div className="product-body">
@@ -118,17 +157,15 @@ export function ShopCatalog({
                 {copy.categories[product.category]} · {product.brand}
               </p>
               <h2>{product.name}</h2>
-              <p className="price">
-                {copy.approx} {product.approx_price}
-              </p>
+              {product.youth ? <p className="shop-youth">{copy.youth}</p> : null}
               <p>{copy.notes[product.id] ?? product.why_niko_recommends}</p>
               <a
                 className="shop-amazon-link"
                 href={product.href}
                 target="_blank"
-                rel="noopener noreferrer sponsored"
+                rel="sponsored nofollow noopener"
               >
-                {copy.cta}
+                {copy.ctaFor(marketplaceDisplayHost(marketplace.id))}
                 <span className="sr">{dict.opensNewTab}</span>
               </a>
             </div>
