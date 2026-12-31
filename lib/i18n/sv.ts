@@ -8,6 +8,7 @@ export const sv: Dictionary = {
   brandRole: "Målvakt",
   primaryNav: "Huvudnavigering",
   footerNav: "Sidfot",
+  familySites: "Partner",
   legalNav: "Juridik",
   language: "Språk",
   languageMenu: "Välj språk",

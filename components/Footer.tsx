@@ -15,6 +15,14 @@ const navKeys = {
   "/about": "about",
 } as const;
 
+const familySites = [
+  { name: "SamchuckRisk", href: "https://samchuckrisk.com" },
+  { name: "Moonbank", href: "https://moonbank.capital" },
+  { name: "BreachStance", href: "https://breachstance.com" },
+  { name: "Exhibit Cre8ive", href: "https://exhibitcre8ive.com" },
+  { name: "NikoSoccer", href: "https://nikosoccer.football" },
+] as const;
+
 export function Footer({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
 
@@ -38,6 +46,16 @@ export function Footer({ locale }: { locale: Locale }) {
           <RecruitLink locale={locale} />
           <p>{dict.amazonDisclosure}</p>
         </div>
+      </div>
+      <div className="wrap footer-sites">
+        <p className="footer-sites-label">{dict.familySites}</p>
+        <nav className="footer-sites-nav" aria-label={dict.familySites}>
+          {familySites.map((site) => (
+            <a key={site.href} href={site.href}>
+              {site.name}
+            </a>
+          ))}
+        </nav>
       </div>
       <div className="wrap footer-base">
         <p>{dict.copyright}</p>
