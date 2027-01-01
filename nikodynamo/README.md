@@ -35,19 +35,19 @@ The recruiting site at the repo root excludes this folder from its TypeScript pr
 
 Tracking IDs live in one file: `lib/amazonShopConfig.ts`.
 
-Replace the placeholders when the nikodynamo.com Associates IDs exist:
+Current values:
 
-- `NIKODYNAMO_CA_TAG` for amazon.ca
-- `NIKODYNAMO_US_TAG` for amazon.com
+- `NIKODYNAMO_CA_TAG` = `nikosoccer20-20` for amazon.ca
+- `NIKODYNAMO_US_TAG` = `nikosoccerusa-20` for amazon.com
 - `NIKODYNAMO_UK_TAG` for amazon.co.uk
 - `NIKODYNAMO_DE_TAG` for amazon.de
 - `NIKODYNAMO_FR_TAG` for amazon.fr
 - `NIKODYNAMO_ES_TAG` for amazon.es
 - `NIKODYNAMO_IT_TAG` for amazon.it
 
-Canada and the United States currently use those placeholder strings so shop and article links stay config-driven. EU tags are empty, so those marketplaces stay hidden until a tag is filled.
+EU tags stay empty, so those marketplaces stay hidden until a tag is filled. Link builders never emit a placeholder or an empty `tag=` value: if a marketplace tag is missing, they fall back to the Canada or United States tag.
 
-Inline article links read `NIKODYNAMO_US_TAG`. Do not hardcode prices, and do not hotlink merchant product photos.
+Inline article links use the resolved US tag. Do not hardcode prices, and do not hotlink merchant product photos.
 
 ## Content
 

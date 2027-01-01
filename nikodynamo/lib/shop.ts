@@ -1,5 +1,5 @@
 import catalog from "@/data/shopCatalog.json";
-import { AMAZON_SHOP_TAGS } from "@/lib/amazonShopConfig";
+import { marketplaceHasOwnTag, resolvedAmazonTag } from "@/lib/amazonShopConfig";
 
 export const shopFilters = [
   "All",
@@ -79,7 +79,7 @@ export const shopCatalog = catalog as ShopProduct[];
 export const shopMarketplaces: ShopMarketplace[] = shopMarketplaceIds.map((id) => ({
   id,
   host: marketplaceHosts[id],
-  tag: AMAZON_SHOP_TAGS[id].trim(),
+  tag: marketplaceHasOwnTag(id) ? resolvedAmazonTag(id) : "",
   countryCode: marketplaceCountryCodes[id],
 }));
 
@@ -109,10 +109,8 @@ export function isShopMarketplaceEnabled(id: ShopMarketplaceId): boolean {
 
 export function amazonShopHref(marketplaceId: ShopMarketplaceId, asin: string): string {
   const marketplace = marketplaceById(marketplaceId);
-  if (!marketplace.tag) {
-    throw new Error(`Shop marketplace ${marketplaceId} has no Associates tag`);
-  }
-  return `https://${marketplace.host}/dp/${asin}?tag=${marketplace.tag}`;
+  const tag = marketplace.tag || resolvedAmazonTag(marketplaceId);
+  return `https://${marketplace.host}/dp/${asin}?tag=${tag}`;
 }
 
 export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
