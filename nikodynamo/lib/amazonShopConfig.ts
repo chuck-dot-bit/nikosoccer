@@ -16,7 +16,7 @@
  * Empty or placeholder values fall back to the Canada / US tags below.
  */
 export const NIKODYNAMO_CA_TAG = "nikosoccer20-20";
-export const NIKODYNAMO_US_TAG = "nikosoccerusa-20";
+export const NIKODYNAMO_US_TAG = "nikodynamo-20";
 export const NIKODYNAMO_UK_TAG = "";
 export const NIKODYNAMO_DE_TAG = "";
 export const NIKODYNAMO_FR_TAG = "";
