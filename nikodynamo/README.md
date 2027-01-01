@@ -38,7 +38,7 @@ Tracking IDs live in one file: `lib/amazonShopConfig.ts`.
 Current values:
 
 - `NIKODYNAMO_CA_TAG` = `nikosoccer20-20` for amazon.ca
-- `NIKODYNAMO_US_TAG` = `nikosoccerusa-20` for amazon.com
+- `NIKODYNAMO_US_TAG` = `nikodynamo-20` for amazon.com
 - `NIKODYNAMO_UK_TAG` for amazon.co.uk
 - `NIKODYNAMO_DE_TAG` for amazon.de
 - `NIKODYNAMO_FR_TAG` for amazon.fr
