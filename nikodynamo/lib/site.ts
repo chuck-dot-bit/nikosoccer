@@ -3,6 +3,7 @@ export const nav = [
   { href: "/hockey", label: "Hockey", tab: "Hockey", icon: "shop" },
   { href: "/cfl", label: "CFL", tab: "CFL", icon: "shop" },
   { href: "/nfl", label: "NFL", tab: "NFL", icon: "shop" },
+  { href: "/lacrosse", label: "Lacrosse", tab: "Lacrosse", icon: "shop" },
   { href: "/video", label: "Video", tab: "Video", icon: "video" },
   { href: "/tips", label: "Tips", tab: "Tips", icon: "tips" },
   { href: "/brief", label: "Sharp Keeper", tab: "Keeper", icon: "news" },
@@ -26,6 +27,7 @@ export const sportsNav = [
   { href: "/hockey", label: "Hockey" },
   { href: "/cfl", label: "CFL" },
   { href: "/nfl", label: "NFL" },
+  { href: "/lacrosse", label: "Lacrosse" },
   { href: "/fantasy", label: "Fantasy" },
 ] as const;
 
@@ -33,6 +35,7 @@ export const aleksSportsNav = [
   { href: "/aleks/hockey", label: "Hockey" },
   { href: "/aleks/cfl", label: "CFL" },
   { href: "/aleks/nfl", label: "NFL" },
+  { href: "/aleks/lacrosse", label: "Lacrosse" },
 ] as const;
 
 export const familySites = [

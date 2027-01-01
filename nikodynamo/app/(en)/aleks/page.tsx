@@ -49,6 +49,11 @@ export default function AleksPage() {
           <h2>Women&apos;s NFL football</h2>
           <p>Women&apos;s-fit gloves, training gear, and women&apos;s football apparel.</p>
         </Link>
+        <Link className="sport-card" href="/aleks/lacrosse/">
+          <p className="kicker">Lacrosse</p>
+          <h2>Women&apos;s lacrosse</h2>
+          <p>Women&apos;s sticks, lacrosse headgear, goggles, and training gear.</p>
+        </Link>
       </div>
     </div>
   );

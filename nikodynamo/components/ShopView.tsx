@@ -25,6 +25,12 @@ const sportCopy: Record<SportShopId, { title: string; lede: string; aleksTitle: 
     aleksTitle: "AleksDynamo NFL Football",
     aleksLede: "Women's-fit football gloves, training gear, protective gear, and women's football apparel. Choose a country, then open the matching Amazon listing.",
   },
+  lacrosse: {
+    title: "Lacrosse Shop",
+    lede: "Field and box lacrosse sticks, gloves, arm guards, pads, goalie gear, balls, bags, and training aids. Helmets appear only when the listing states NOCSAE certification. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Lacrosse",
+    aleksLede: "Women's lacrosse sticks, goalie gloves, balls, bags, and training aids, plus women's lacrosse headgear and goggles. Choose a country, then open the matching Amazon listing.",
+  },
 };
 
 export function ShopView({

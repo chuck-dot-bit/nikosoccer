@@ -30,6 +30,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/cfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/nfl/`, lastModified: siteUpdated },
     { url: `${siteUrl}/nfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/lacrosse/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/lacrosse/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/fantasy/`, lastModified: siteUpdated },
     { url: `${siteUrl}/aleks/`, lastModified: siteUpdated },
     { url: `${siteUrl}/aleks/shop/`, lastModified: siteUpdated },
@@ -39,6 +41,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/aleks/cfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/aleks/nfl/`, lastModified: siteUpdated },
     { url: `${siteUrl}/aleks/nfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/lacrosse/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/lacrosse/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/about/`, lastModified: siteUpdated },
     { url: `${siteUrl}/terms/`, lastModified: siteUpdated },
     { url: `${siteUrl}/privacy/`, lastModified: siteUpdated },
@@ -54,6 +58,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/${lang}/aleks/hockey/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/aleks/cfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/aleks/nfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/lacrosse/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/aleks/lacrosse/shop/`, lastModified: siteUpdated },
   ]);
 
   const stories = [...brief, ...laughs].map((story) => ({
