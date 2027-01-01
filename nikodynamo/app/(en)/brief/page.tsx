@@ -1,0 +1,37 @@
+import type { Metadata } from "next";
+import { BriefList } from "@/components/BriefList";
+import { PageHeader } from "@/components/PageHeader";
+import { SectionTabs } from "@/components/SectionTabs";
+import { formatBriefDate, storiesIn } from "@/lib/brief";
+import { pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({
+  title: "The Sharp Keeper",
+  description: "Premier League and MLS coverage from a goalkeeper's lens, plus Laughs.",
+  path: "/brief",
+});
+
+export default function BriefPage() {
+  const stories = storiesIn("soccer").map((story) => ({
+    slug: story.slug,
+    href: story.href,
+    date: story.date,
+    dateLabel: formatBriefDate(story.date),
+    section: story.section,
+    title: story.title,
+    summary: story.summary,
+    author: story.author,
+  }));
+
+  return (
+    <div className="wrap page">
+      <PageHeader
+        kicker="The Sharp Keeper"
+        title="The Sharp Keeper"
+        lede="Premier League and MLS coverage from a goalkeeper's lens."
+      />
+      <SectionTabs current="/brief" />
+      <BriefList stories={stories} filterLeagues />
+    </div>
+  );
+}
