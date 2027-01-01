@@ -98,19 +98,16 @@
     }
   },
   {
-    "id": "hk-helmet-tronx",
+    "id": "hk-helmet-bauer-ims",
     "sport": "hockey",
     "category": "Helmets",
-    "subCategory": "Helmet and shield",
-    "brand": "TronX",
-    "name": "TronX S920 Senior Hockey Helmet with Cage and Shield",
-    "why_we_recommend": "A senior helmet combo with a cage and clear shield for practice and games.",
+    "subCategory": "Helmet and cage combo",
+    "brand": "Bauer",
+    "name": "Bauer IMS 5.0 II Ice Hockey Helmet and Cage Combo",
+    "why_we_recommend": "An ice hockey helmet and cage combo. The Amazon.ca listing states CSA, HECC, and CE certification.",
     "listings": {
       "ca": {
-        "asin": "B00TZKBFVO"
-      },
-      "us": {
-        "asin": "B00TZKBFVO"
+        "asin": "B07G2DVDXW"
       }
     }
   },
@@ -121,7 +118,7 @@
     "subCategory": "Helmet combo",
     "brand": "Bauer",
     "name": "Bauer 2100 Senior and Junior Hockey Helmet Combo",
-    "why_we_recommend": "A helmet combo with a cage for junior and senior players.",
+    "why_we_recommend": "A junior and senior ice hockey helmet combo. HECC lists the Bauer BHH 2100 as a certified player helmet, and Bauer's declaration cites CSA Z262.1.",
     "listings": {
       "us": {
         "asin": "B004XJGUHQ"
@@ -135,7 +132,7 @@
     "subCategory": "Senior helmet combo",
     "brand": "Bauer",
     "name": "Bauer Re-Akt 70 Senior Hockey Helmet Combo",
-    "why_we_recommend": "A senior helmet with a facemask and tool-free fit adjustment.",
+    "why_we_recommend": "A senior ice hockey helmet with a facemask. HECC lists the Bauer RE-AKT 70 as a certified player helmet.",
     "listings": {
       "us": {
         "asin": "B0FQKFTZBF"
@@ -330,22 +327,19 @@
     "aleks": true
   },
   {
-    "id": "hk-w-helmet-cascade",
+    "id": "hk-w-helmet-bauer-ims",
     "sport": "hockey",
+    "aleks": true,
     "category": "Helmets",
-    "subCategory": "Women's headgear",
-    "brand": "Cascade",
-    "name": "Cascade LX Women's Headgear",
-    "why_we_recommend": "Women's protective headgear for hockey and field play.",
+    "subCategory": "Ice hockey helmet",
+    "brand": "Bauer",
+    "name": "Bauer IMS 5.0 II Ice Hockey Helmet and Cage Combo",
+    "why_we_recommend": "An ice hockey helmet and cage combo for rink play. The Amazon.ca listing states CSA, HECC, and CE certification.",
     "listings": {
       "ca": {
-        "asin": "B01N9SEOPI"
-      },
-      "us": {
-        "asin": "B01N9SEOPI"
+        "asin": "B07G2DVDXW"
       }
-    },
-    "aleks": true
+    }
   },
   {
     "id": "hk-w-pants-shock",

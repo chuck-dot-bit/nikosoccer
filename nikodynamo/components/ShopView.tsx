@@ -11,7 +11,7 @@ const sportCopy: Record<SportShopId, { title: string; lede: string; aleksTitle: 
     title: "Hockey Shop",
     lede: "Sticks, skates, helmets, gloves, goalie gear, training aids, and practice jerseys. Choose a country, then open the matching Amazon listing.",
     aleksTitle: "AleksDynamo Hockey",
-    aleksLede: "Women's hockey skates, gloves, pants, sticks, headgear, and training aids. Choose a country, then open the matching Amazon listing.",
+    aleksLede: "Women's hockey skates, gloves, pants, sticks, and training aids. The Canada shop also lists a CSA and HECC certified ice hockey helmet. Choose a country, then open the matching Amazon listing.",
   },
   cfl: {
     title: "CFL Football Shop",

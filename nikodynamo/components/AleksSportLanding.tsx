@@ -5,7 +5,7 @@ const copy: Record<SportShopId, { kicker: string; title: string; lede: string; s
   hockey: {
     kicker: "AleksDynamo hockey",
     title: "Women's hockey",
-    lede: "Women's hockey skates, gloves, pants, sticks, headgear, and off-ice training aids.",
+    lede: "Women's hockey skates, gloves, pants, sticks, and off-ice training aids, plus a CSA and HECC certified ice hockey helmet on the Canada shop.",
     shop: "/aleks/hockey/shop/",
   },
   cfl: {
