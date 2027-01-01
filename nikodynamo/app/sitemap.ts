@@ -25,10 +25,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/laughs/`, lastModified: latest(laughs.map((story) => story.date)) },
     { url: `${siteUrl}/football/`, lastModified: siteUpdated },
     { url: `${siteUrl}/hockey/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/hockey/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/cfl/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/cfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/nfl/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/nfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/fantasy/`, lastModified: siteUpdated },
     { url: `${siteUrl}/aleks/`, lastModified: siteUpdated },
     { url: `${siteUrl}/aleks/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/hockey/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/hockey/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/cfl/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/cfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/nfl/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/aleks/nfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/about/`, lastModified: siteUpdated },
     { url: `${siteUrl}/terms/`, lastModified: siteUpdated },
     { url: `${siteUrl}/privacy/`, lastModified: siteUpdated },
@@ -38,6 +48,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const localized = prefixedLocales.flatMap((lang) => [
     { url: `${siteUrl}/${lang}/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/hockey/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/cfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/nfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/aleks/hockey/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/aleks/cfl/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/aleks/nfl/shop/`, lastModified: siteUpdated },
   ]);
 
   const stories = [...brief, ...laughs].map((story) => ({

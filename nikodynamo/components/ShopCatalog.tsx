@@ -11,13 +11,15 @@ import {
   rememberShopMarketplace,
   shopCardsForAudience,
   shopFilters,
+  sportCardsFor,
+  sportFiltersFor,
   type ShopCard,
-  type ShopCategory,
   type ShopFilter,
   type ShopMarketplaceId,
+  type SportShopId,
 } from "@/lib/shop";
 
-function CategoryIcon({ category }: { category: ShopCategory }) {
+function CategoryIcon({ category }: { category: string }) {
   const props = {
     width: 72,
     height: 72,
@@ -71,6 +73,40 @@ function CategoryIcon({ category }: { category: ShopCategory }) {
           <path d="M14 42h44" />
         </svg>
       );
+    case "Helmets":
+    case "Protective Gear":
+      return (
+        <svg {...props}>
+          <path d="M36 10 56 18v16c0 14.5-8.4 24.2-20 28-11.6-3.8-20-13.5-20-28V18Z" />
+          <path d="M36 24v20" />
+          <path d="M27 34h18" />
+        </svg>
+      );
+    case "Sticks":
+      return (
+        <svg {...props}>
+          <path d="M22 58 48 14" />
+          <path d="M42 18h12l-4 10H40Z" />
+        </svg>
+      );
+    case "Skates":
+      return (
+        <svg {...props}>
+          <path d="M18 28h28l8 10v8H22Z" />
+          <path d="M16 50h40" />
+          <path d="M22 50v6" />
+          <path d="M48 50v6" />
+        </svg>
+      );
+    case "Footballs":
+      return (
+        <svg {...props}>
+          <ellipse cx="36" cy="36" rx="22" ry="14" transform="rotate(-28 36 36)" />
+          <path d="M28 30h16" />
+          <path d="M30 36h12" />
+          <path d="M32 42h8" />
+        </svg>
+      );
     case "Boots & Bags":
       return (
         <svg {...props}>
@@ -82,10 +118,18 @@ function CategoryIcon({ category }: { category: ShopCategory }) {
           <path d="M48 50v6" />
         </svg>
       );
+    default:
+      return (
+        <svg {...props}>
+          <circle cx="36" cy="36" r="18" />
+          <path d="M36 22v28" />
+          <path d="M22 36h28" />
+        </svg>
+      );
   }
 }
 
-function ShopProductArt({ category, brand }: { category: ShopCategory; brand: string }) {
+function ShopProductArt({ category, brand }: { category: string; brand: string }) {
   return (
     <div className="shop-art" aria-hidden="true">
       <CategoryIcon category={category} />
@@ -97,15 +141,17 @@ function ShopProductArt({ category, brand }: { category: ShopCategory; brand: st
 export function ShopCatalog({
   locale = "en",
   audience = "all",
+  sport,
 }: {
   locale?: Locale;
   audience?: "all" | "aleks";
+  sport?: SportShopId;
 }) {
   const copy = getDictionary(locale).shop;
   const dict = getDictionary(locale);
   const marketplaces = enabledShopMarketplaces();
   const [marketplaceId, setMarketplaceId] = useState<ShopMarketplaceId>("ca");
-  const [filter, setFilter] = useState<ShopFilter>(audience === "aleks" ? "Women's" : "All");
+  const [filter, setFilter] = useState<string>(sport ? "All" : audience === "aleks" ? "Women's" : "All");
 
   useEffect(() => {
     setMarketplaceId(readBrowserShopMarketplace());
@@ -113,8 +159,8 @@ export function ShopCatalog({
 
   const marketplace = marketplaceById(marketplaceId);
   const products = useMemo(
-    () => shopCardsForAudience(marketplaceId, audience),
-    [audience, marketplaceId],
+    () => (sport ? sportCardsFor(marketplaceId, sport, audience) : shopCardsForAudience(marketplaceId, audience)),
+    [audience, marketplaceId, sport],
   );
   const shown = useMemo(() => {
     if (filter === "All") return products;
@@ -122,12 +168,24 @@ export function ShopCatalog({
     return products.filter((product) => product.category === filter);
   }, [filter, products]);
 
-  const filters = audience === "aleks" ? shopFilters.filter((item) => item !== "All") : shopFilters;
+  const filters = sport
+    ? sportFiltersFor(sport, audience)
+    : audience === "aleks"
+      ? shopFilters.filter((item) => item !== "All")
+      : [...shopFilters];
+
+  function filterLabel(item: string) {
+    return copy.filters[item as ShopFilter] ?? item;
+  }
+
+  function categoryLabel(category: string) {
+    return copy.categories[category as keyof typeof copy.categories] ?? category;
+  }
 
   function chooseMarketplace(next: ShopMarketplaceId) {
     rememberShopMarketplace(next);
     setMarketplaceId(next);
-    setFilter(audience === "aleks" ? "Women's" : "All");
+    setFilter(sport ? "All" : audience === "aleks" ? "Women's" : "All");
   }
 
   return (
@@ -153,12 +211,12 @@ export function ShopCatalog({
       <div className="shop-filters" role="group" aria-label={copy.filterAria}>
         {filters.map((item) => (
           <button key={item} type="button" aria-pressed={filter === item} onClick={() => setFilter(item)}>
-            {copy.filters[item]}
+            {filterLabel(item)}
           </button>
         ))}
       </div>
       <p className="shop-count" aria-live="polite">
-        {copy.count(shown.length, filter === "All" ? null : copy.filters[filter])}
+        {copy.count(shown.length, filter === "All" ? null : filterLabel(filter))}
       </p>
       <ul className="product-grid">
         {shown.map((product: ShopCard) => (
@@ -166,7 +224,7 @@ export function ShopCatalog({
             <ShopProductArt category={product.category} brand={product.brand} />
             <div className="product-body">
               <p className="kicker">
-                {copy.categories[product.category]} · {product.brand}
+                {categoryLabel(product.category)} · {product.brand}
               </p>
               <h2>{product.name}</h2>
               {product.youth ? <p className="shop-youth">{copy.youth}</p> : null}

@@ -1,11 +1,14 @@
 import Link from "next/link";
 import { getDictionary } from "@/lib/i18n";
 import { localizedHref, type Locale } from "@/lib/i18n/config";
-import { familySites, nav, sportsNav } from "@/lib/site";
+import { aleksSportsNav, familySites, nav, sportsNav } from "@/lib/site";
 
 const navKeys = {
   "/": "home",
   "/shop": "shop",
+  "/hockey": "hockey",
+  "/cfl": "cfl",
+  "/nfl": "nfl",
   "/video": "video",
   "/tips": "tips",
   "/brief": "brief",
@@ -37,9 +40,15 @@ export function Footer({ locale }: { locale: Locale }) {
               {item.label}
             </Link>
           ))}
+          {aleksSportsNav.map((item) => (
+            <Link key={item.href} href={item.href}>
+              Aleks {item.label}
+            </Link>
+          ))}
         </nav>
         <div className="footer-note">
           <p>{dict.amazonDisclosure}</p>
+          <p>NikoDynamo is not affiliated with the NHL, CFL, or NFL. League and team names are used only to describe fan-gear categories.</p>
         </div>
       </div>
       <div className="wrap footer-sites">

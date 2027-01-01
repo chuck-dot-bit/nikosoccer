@@ -34,15 +34,20 @@ export default function AleksPage() {
           <h2>Women&apos;s kit</h2>
           <p>Youth and training pieces from the catalog, filtered for the women&apos;s game.</p>
         </Link>
-        <Link className="sport-card" href="/tips/">
-          <p className="kicker">Training</p>
-          <h2>Keeper notes</h2>
-          <p>Set position, diving, and distribution work for every keeper.</p>
+        <Link className="sport-card" href="/aleks/hockey/">
+          <p className="kicker">Hockey</p>
+          <h2>Women&apos;s hockey</h2>
+          <p>Women&apos;s skates, gloves, pants, sticks, and training aids.</p>
         </Link>
-        <Link className="sport-card" href="/football/">
-          <p className="kicker">Football</p>
-          <h2>The worldwide game</h2>
-          <p>Match notes and gear for football in Canada, the UK, Europe, and beyond.</p>
+        <Link className="sport-card" href="/aleks/cfl/">
+          <p className="kicker">CFL</p>
+          <h2>Women&apos;s CFL football</h2>
+          <p>Women&apos;s-fit gloves, Canadian-size balls, and training gear.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/nfl/">
+          <p className="kicker">NFL</p>
+          <h2>Women&apos;s NFL football</h2>
+          <p>Women&apos;s-fit gloves, training gear, and women&apos;s football apparel.</p>
         </Link>
       </div>
     </div>

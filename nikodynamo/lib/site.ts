@@ -1,5 +1,8 @@
 export const nav = [
   { href: "/shop", label: "Shop", tab: "Shop", icon: "shop" },
+  { href: "/hockey", label: "Hockey", tab: "Hockey", icon: "shop" },
+  { href: "/cfl", label: "CFL", tab: "CFL", icon: "shop" },
+  { href: "/nfl", label: "NFL", tab: "NFL", icon: "shop" },
   { href: "/video", label: "Video", tab: "Video", icon: "video" },
   { href: "/tips", label: "Tips", tab: "Tips", icon: "tips" },
   { href: "/brief", label: "Sharp Keeper", tab: "Keeper", icon: "news" },
@@ -21,8 +24,15 @@ export type NavIcon = (typeof nav)[number]["icon"] | (typeof tabNav)[number]["ic
 export const sportsNav = [
   { href: "/football", label: "Football" },
   { href: "/hockey", label: "Hockey" },
+  { href: "/cfl", label: "CFL" },
   { href: "/nfl", label: "NFL" },
   { href: "/fantasy", label: "Fantasy" },
+] as const;
+
+export const aleksSportsNav = [
+  { href: "/aleks/hockey", label: "Hockey" },
+  { href: "/aleks/cfl", label: "CFL" },
+  { href: "/aleks/nfl", label: "NFL" },
 ] as const;
 
 export const familySites = [

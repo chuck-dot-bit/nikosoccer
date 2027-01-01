@@ -54,7 +54,16 @@ export const ogLocale: Record<Locale, string> = {
   sv: "sv_SE",
 };
 
-export const localizedCorePaths = ["/", "/shop"] as const;
+export const localizedCorePaths = [
+  "/",
+  "/shop",
+  "/hockey/shop",
+  "/cfl/shop",
+  "/nfl/shop",
+  "/aleks/hockey/shop",
+  "/aleks/cfl/shop",
+  "/aleks/nfl/shop",
+] as const;
 
 export type LocalizedCorePath = (typeof localizedCorePaths)[number];
 
