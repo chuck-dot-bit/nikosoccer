@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "hk-stick-ccm-ft7",
+    "sport": "hockey",
+    "category": "Sticks",
+    "subCategory": "Senior composite",
+    "brand": "CCM",
+    "name": "CCM Jetspeed FT7 Pro Composite Hockey Stick",
+    "why_we_recommend": "A senior composite stick for players who want a light shaft and a reliable release.",
+    "listings": {
+      "ca": {
+        "asin": "B0D3F789ZH"
+      }
+    }
+  },
+  {
+    "id": "hk-stick-ccm-super-tacks",
+    "sport": "hockey",
+    "category": "Sticks",
+    "subCategory": "Senior composite",
+    "brand": "CCM",
+    "name": "CCM Super Tacks Pro Ice Hockey Stick",
+    "why_we_recommend": "A senior stick built for a hard shot and a stable blade through contact.",
+    "listings": {
+      "ca": {
+        "asin": "B0BLC32KWZ"
+      },
+      "us": {
+        "asin": "B0BLC32KWZ"
+      }
+    }
+  },
+  {
+    "id": "hk-stick-ccm-ribcor",
+    "sport": "hockey",
+    "category": "Sticks",
+    "subCategory": "Intermediate composite",
+    "brand": "CCM",
+    "name": "CCM Ribcor Trigger 6 Pro Intermediate Hockey Stick",
+    "why_we_recommend": "An intermediate stick for developing players who are moving up in flex.",
+    "listings": {
+      "ca": {
+        "asin": "B0958ZBG8H",
+        "youth": true
+      },
+      "us": {
+        "asin": "B0958ZBG8H",
+        "youth": true
+      }
+    }
+  },
+  {
+    "id": "hk-skates-bauer-vapor",
+    "sport": "hockey",
+    "category": "Skates",
+    "subCategory": "Senior skates",
+    "brand": "Bauer",
+    "name": "Bauer Vapor X300 Senior Ice Hockey Skates",
+    "why_we_recommend": "Senior skates with ankle support for players who skate several nights a week.",
+    "listings": {
+      "ca": {
+        "asin": "B072SB81KC"
+      },
+      "us": {
+        "asin": "B072SB81KC"
+      }
+    }
+  },
+  {
+    "id": "hk-skates-ccm-as1",
+    "sport": "hockey",
+    "category": "Skates",
+    "subCategory": "Senior skates",
+    "brand": "CCM",
+    "name": "CCM Super Tacks AS1 Senior Ice Hockey Skates",
+    "why_we_recommend": "A one-piece senior skate for players who want a locked-in fit.",
+    "listings": {
+      "ca": {
+        "asin": "B07RYNQXJK"
+      },
+      "us": {
+        "asin": "B07RYNQXJK"
+      }
+    }
+  },
+  {
+    "id": "hk-skates-ccm-ft880",
+    "sport": "hockey",
+    "category": "Skates",
+    "subCategory": "Senior skates",
+    "brand": "CCM",
+    "name": "CCM Jetspeed FT880 Senior Ice Hockey Skates",
+    "why_we_recommend": "A senior speed skate with a taller stainless runner for quicker strides.",
+    "listings": {
+      "us": {
+        "asin": "B0FGY1B3DX"
+      }
+    }
+  },
+  {
+    "id": "hk-helmet-tronx",
+    "sport": "hockey",
+    "category": "Helmets",
+    "subCategory": "Helmet and shield",
+    "brand": "TronX",
+    "name": "TronX S920 Senior Hockey Helmet with Cage and Shield",
+    "why_we_recommend": "A senior helmet combo with a cage and clear shield for practice and games.",
+    "listings": {
+      "ca": {
+        "asin": "B00TZKBFVO"
+      },
+      "us": {
+        "asin": "B00TZKBFVO"
+      }
+    }
+  },
+  {
+    "id": "hk-helmet-bauer-2100",
+    "sport": "hockey",
+    "category": "Helmets",
+    "subCategory": "Helmet combo",
+    "brand": "Bauer",
+    "name": "Bauer 2100 Senior and Junior Hockey Helmet Combo",
+    "why_we_recommend": "A helmet combo with a cage for junior and senior players.",
+    "listings": {
+      "us": {
+        "asin": "B004XJGUHQ"
+      }
+    }
+  },
+  {
+    "id": "hk-helmet-reakt",
+    "sport": "hockey",
+    "category": "Helmets",
+    "subCategory": "Senior helmet combo",
+    "brand": "Bauer",
+    "name": "Bauer Re-Akt 70 Senior Hockey Helmet Combo",
+    "why_we_recommend": "A senior helmet with a facemask and tool-free fit adjustment.",
+    "listings": {
+      "us": {
+        "asin": "B0FQKFTZBF"
+      }
+    }
+  },
+  {
+    "id": "hk-gloves-ccm-xf80",
+    "sport": "hockey",
+    "category": "Gloves",
+    "subCategory": "Player gloves",
+    "brand": "CCM",
+    "name": "CCM Tacks XF80 Senior Hockey Gloves",
+    "why_we_recommend": "Senior gloves with a flexible thumb and a palm that keeps a feel for the stick.",
+    "listings": {
+      "ca": {
+        "asin": "B0D4R3S526"
+      },
+      "us": {
+        "asin": "B0D4R3S526"
+      }
+    }
+  },
+  {
+    "id": "hk-gloves-winnwell",
+    "sport": "hockey",
+    "category": "Gloves",
+    "subCategory": "Player gloves",
+    "brand": "Winnwell",
+    "name": "Winnwell AMP500 Ice Hockey Gloves",
+    "why_we_recommend": "Lightweight gloves for youth through senior players who want protection without bulk.",
+    "listings": {
+      "ca": {
+        "asin": "B07KN5T358"
+      },
+      "us": {
+        "asin": "B07KN5T358"
+      }
+    }
+  },
+  {
+    "id": "hk-goalie-powertek",
+    "sport": "hockey",
+    "category": "Goalie Gear",
+    "subCategory": "Youth goalie kit",
+    "brand": "PowerTek",
+    "name": "PowerTek Barikad Youth Goalie Starter Kit",
+    "why_we_recommend": "A youth goalie kit with pads, glove, and blocker for a first season in net.",
+    "listings": {
+      "ca": {
+        "asin": "B01M04OFZD",
+        "youth": true
+      },
+      "us": {
+        "asin": "B01M04OFZD",
+        "youth": true
+      }
+    }
+  },
+  {
+    "id": "hk-goalie-bauer-gsx",
+    "sport": "hockey",
+    "category": "Goalie Gear",
+    "subCategory": "Goalie skates",
+    "brand": "Bauer",
+    "name": "Bauer GSX Intermediate Goalie Skates",
+    "why_we_recommend": "Intermediate goalie skates with a flatter profile for crease movement.",
+    "listings": {
+      "us": {
+        "asin": "B0FPD7RKQ3"
+      }
+    }
+  },
+  {
+    "id": "hk-train-pad",
+    "sport": "hockey",
+    "category": "Training Aids",
+    "subCategory": "Shooting pad",
+    "brand": "Better Hockey",
+    "name": "Better Hockey Extreme Shooting Pad",
+    "why_we_recommend": "A synthetic ice pad for stickhandling, passing, and shooting away from the rink.",
+    "listings": {
+      "ca": {
+        "asin": "B07LG31MKV"
+      },
+      "us": {
+        "asin": "B07LG31MKV"
+      }
+    }
+  },
+  {
+    "id": "hk-train-ace",
+    "sport": "hockey",
+    "category": "Training Aids",
+    "subCategory": "Shooting pad and passer",
+    "brand": "ACE Hockey",
+    "name": "ACE Hockey Shooting Pad with Puck Rebounder",
+    "why_we_recommend": "A shooting pad with a rebounder so one player can work one-timers alone.",
+    "listings": {
+      "ca": {
+        "asin": "B0CM3LGMFH"
+      },
+      "us": {
+        "asin": "B0CM3LGMFH"
+      }
+    }
+  },
+  {
+    "id": "hk-train-passer",
+    "sport": "hockey",
+    "category": "Training Aids",
+    "subCategory": "Passing kit",
+    "brand": "Better Hockey",
+    "name": "Better Hockey Extreme Passing Kit Pro XL",
+    "why_we_recommend": "A large shooting pad and passer for one-timers and fast hands at home.",
+    "listings": {
+      "ca": {
+        "asin": "B07FSRR7P3"
+      },
+      "us": {
+        "asin": "B07FSRR7P3"
+      }
+    }
+  },
+  {
+    "id": "hk-train-biscuit",
+    "sport": "hockey",
+    "category": "Training Aids",
+    "subCategory": "Stickhandling puck",
+    "brand": "Green Biscuit",
+    "name": "Green Biscuit Off-Ice Passing and Stickhandling Puck",
+    "why_we_recommend": "An off-ice puck that stays flat on concrete and basement floors.",
+    "listings": {
+      "ca": {
+        "asin": "B07M6J2HH7"
+      },
+      "us": {
+        "asin": "B07M6J2HH7"
+      }
+    }
+  },
+  {
+    "id": "hk-fan-ccm-jersey",
+    "sport": "hockey",
+    "category": "Fan Gear",
+    "subCategory": "Practice jersey",
+    "brand": "CCM",
+    "name": "CCM 5000 Series Hockey Practice Jersey",
+    "why_we_recommend": "A blank practice jersey for shinny, camp, and rink sessions.",
+    "listings": {
+      "ca": {
+        "asin": "B077Z4F484"
+      },
+      "us": {
+        "asin": "B077Z4F484"
+      }
+    }
+  },
+  {
+    "id": "hk-fan-bauer-jersey",
+    "sport": "hockey",
+    "category": "Fan Gear",
+    "subCategory": "Practice jersey",
+    "brand": "Bauer",
+    "name": "Bauer Flex Hockey Practice Jersey",
+    "why_we_recommend": "A light practice jersey that layers over shoulder pads.",
+    "listings": {
+      "ca": {
+        "asin": "B0CSJMD58K"
+      },
+      "us": {
+        "asin": "B0CSJMD58K"
+      }
+    }
+  },
+  {
+    "id": "hk-w-skates-k2",
+    "sport": "hockey",
+    "category": "Skates",
+    "subCategory": "Women's skates",
+    "brand": "K2",
+    "name": "K2 Alexis Ice Pro Women's Ice Skates",
+    "why_we_recommend": "Women's skates with a supportive cuff for rink sessions and recreational hockey.",
+    "listings": {
+      "ca": {
+        "asin": "B0GLH5J2LX"
+      },
+      "us": {
+        "asin": "B0GLH5J2LX"
+      }
+    },
+    "aleks": true
+  },
+  {
+    "id": "hk-w-helmet-cascade",
+    "sport": "hockey",
+    "category": "Helmets",
+    "subCategory": "Women's headgear",
+    "brand": "Cascade",
+    "name": "Cascade LX Women's Headgear",
+    "why_we_recommend": "Women's protective headgear for hockey and field play.",
+    "listings": {
+      "ca": {
+        "asin": "B01N9SEOPI"
+      },
+      "us": {
+        "asin": "B01N9SEOPI"
+      }
+    },
+    "aleks": true
+  },
+  {
+    "id": "hk-w-pants-shock",
+    "sport": "hockey",
+    "category": "Protection",
+    "subCategory": "Women's hockey pants",
+    "brand": "Shock Doctor",
+    "name": "Shock Doctor Women's Compression Hockey Pant with Pelvic Protector",
+    "why_we_recommend": "A women's hockey pant with a pelvic protector and sock tabs.",
+    "listings": {
+      "ca": {
+        "asin": "B0CQTXW5WS"
+      },
+      "us": {
+        "asin": "B0CQTXW5WS"
+      }
+    },
+    "aleks": true
+  },
+  {
+    "id": "hk-w-stick-ftw",
+    "sport": "hockey",
+    "category": "Sticks",
+    "subCategory": "Women's stick",
+    "brand": "CCM",
+    "name": "CCM Jetspeed FTW Women's Composite Hockey Stick",
+    "why_we_recommend": "A women's composite stick with a lighter flex for a quicker release.",
+    "listings": {
+      "us": {
+        "asin": "B0D5TNHL1G"
+      }
+    },
+    "aleks": true
+  },
+  {
+    "id": "hk-w-gloves-pink",
+    "sport": "hockey",
+    "category": "Gloves",
+    "subCategory": "Women's hockey gloves",
+    "brand": "PowerTek",
+    "name": "PowerTek V5.0 Tek Pink Ice Hockey Gloves",
+    "why_we_recommend": "Hockey gloves in a women's colourway with palm feel and backhand protection.",
+    "listings": {
+      "us": {
+        "asin": "B086WNJ16F"
+      }
+    },
+    "aleks": true
+  },
+  {
+    "id": "cfl-ball-mvp",
+    "sport": "cfl",
+    "category": "Footballs",
+    "subCategory": "Canadian-size football",
+    "brand": "Wilson",
+    "name": "Wilson CFL MVP Football",
+    "why_we_recommend": "A Canadian-size football with a tackified cover for grip in cool weather.",
+    "listings": {
+      "ca": {
+        "asin": "B0046ZRU3A"
+      },
+      "us": {
+        "asin": "B0046ZRU3A"
+      }
+    }
+  },
+  {
+    "id": "cfl-ball-hyper",
+    "sport": "cfl",
+    "category": "Footballs",
+    "subCategory": "Canadian-size football",
+    "brand": "Wilson",
+    "name": "Wilson CFL Hyper Grip Football",
+    "why_we_recommend": "A Canadian-size ball with extra grip for wet or cold practices.",
+    "listings": {
+      "ca": {
+        "asin": "B00L3OCE06"
+      }
+    }
+  },
+  {
+    "id": "cfl-ball-game",
+    "sport": "cfl",
+    "category": "Footballs",
+    "subCategory": "Canadian-size football",
+    "brand": "Wilson",
+    "name": "Wilson CFL Official Game Ball",
+    "why_we_recommend": "The Canadian-size game ball used for CFL play, for players who want the real dimensions.",
+    "listings": {
+      "ca": {
+        "asin": "B071N9Y7XZ"
+      }
+    }
+  },
+  {
+    "id": "cfl-ball-ultimate",
+    "sport": "cfl",
+    "category": "Footballs",
+    "subCategory": "Canadian-size football",
+    "brand": "Wilson",
+    "name": "Wilson CFL Ultimate Football",
+    "why_we_recommend": "A Canadian-size practice ball for backyard throws and team drills.",
+    "listings": {
+      "ca": {
+        "asin": "B0046ZRU2Q"
+      },
+      "us": {
+        "asin": "B0046ZRU2Q"
+      }
+    }
+  },
+  {
+    "id": "cfl-train-tee",
+    "sport": "cfl",
+    "category": "Training Gear",
+    "subCategory": "Kicking tee",
+    "brand": "Champion Sports",
+    "name": "Champion Sports Football Kicking Tee Set",
+    "why_we_recommend": "Kickoff and field-goal tees for Canadian football kicking practice.",
+    "listings": {
+      "ca": {
+        "asin": "B007K62JOW"
+      },
+      "us": {
+        "asin": "B007K62JOW"
+      }
+    }
+  },
+  {
+    "id": "cfl-train-stand",
+    "sport": "cfl",
+    "category": "Training Gear",
+    "subCategory": "Kicking stand",
+    "brand": "Ziopetru",
+    "name": "Football Kicking Stand for Field Goals",
+    "why_we_recommend": "A folding stand so a kicker can practice without a holder.",
+    "listings": {
+      "ca": {
+        "asin": "B0D7C4V177"
+      },
+      "us": {
+        "asin": "B0D7C4V177"
+      }
+    }
+  },
+  {
+    "id": "cfl-train-place",
+    "sport": "cfl",
+    "category": "Training Gear",
+    "subCategory": "Kicking tee",
+    "brand": "Net World Sports",
+    "name": "Placekicker Football Kicking Tee",
+    "why_we_recommend": "A plastic kicking tee for place-kick practice on grass or turf.",
+    "listings": {
+      "ca": {
+        "asin": "B072KS3XRK"
+      }
+    }
+  },
+  {
+    "id": "cfl-train-ladder",
+    "sport": "cfl",
+    "category": "Training Gear",
+    "subCategory": "Agility",
+    "brand": "FireBreather",
+    "name": "FireBreather Agility Ladder and Cones",
+    "why_we_recommend": "A ladder and cone set for footwork before Canadian football practice.",
+    "listings": {
+      "ca": {
+        "asin": "B073DSNJCW"
+      },
+      "us": {
+        "asin": "B073DSNJCW"
+      }
+    }
+  },
+  {
+    "id": "cfl-train-tees",
+    "sport": "cfl",
+    "category": "Training Gear",
+    "subCategory": "Kicking tees",
+    "brand": "CEKPDGRT",
+    "name": "Two-Pack Football Kicking Tees",
+    "why_we_recommend": "A pair of kicking tees that fit youth through adult footballs.",
+    "listings": {
+      "ca": {
+        "asin": "B0H29DY25T"
+      },
+      "us": {
+        "asin": "B0H29DY25T"
+      }
+    }
+  },
+  {
+    "id": "cfl-prot-pads",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Shoulder pads",
+    "brand": "Wilson",
+    "name": "Wilson Youth TDY Rush Shoulder Pads",
+    "why_we_recommend": "Youth shoulder pads for contact practice and games.",
+    "listings": {
+      "ca": {
+        "asin": "B00I43QMXO",
+        "youth": true
+      },
+      "us": {
+        "asin": "B00I43QMXO",
+        "youth": true
+      }
+    }
+  },
+  {
+    "id": "cfl-prot-skill",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Shoulder pads",
+    "brand": "Gear Pro-Tec",
+    "name": "Gear Pro-Tec X3 Adult Skill Shoulder Pads",
+    "why_we_recommend": "Low-profile adult pads for receivers, quarterbacks, and defensive backs.",
+    "listings": {
+      "ca": {
+        "asin": "B082L41NTF"
+      },
+      "us": {
+        "asin": "B082L41NTF"
+      }
+    }
+  },
+  {
+    "id": "cfl-prot-mouth",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Mouthguard",
+    "brand": "Wilson",
+    "name": "Wilson Single Density Mouthguard",
+    "why_we_recommend": "A simple mouthguard for football practice and games.",
+    "listings": {
+      "ca": {
+        "asin": "B0087S5WJ6"
+      },
+      "us": {
+        "asin": "B0087S5WJ6"
+      }
+    }
+  },
+  {
+    "id": "cfl-prot-shirt",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Padded shirt",
+    "brand": "Wilson",
+    "name": "Wilson GST 5-Pad Football Protective Shirt",
+    "why_we_recommend": "A padded shirt for ribs and hips under a practice jersey.",
+    "listings": {
+      "ca": {
+        "asin": "B01E7V12OA"
+      }
+    }
+  },
+  {
+    "id": "cfl-gloves-cutters",
+    "sport": "cfl",
+    "category": "Gloves",
+    "subCategory": "Receiver gloves",
+    "brand": "Cutters",
+    "name": "Cutters Rev Pro Receiver Football Gloves",
+    "why_we_recommend": "Sticky receiver gloves for catching a Canadian-size ball.",
+    "listings": {
+      "ca": {
+        "asin": "B0D4C77K1Q"
+      },
+      "us": {
+        "asin": "B0D4C77K1Q"
+      }
+    }
+  },
+  {
+    "id": "cfl-fan-argos",
+    "sport": "cfl",
+    "category": "Fan Gear",
+    "subCategory": "Fan jersey",
+    "brand": "TSV",
+    "name": "Toronto Argonauts Replica Home Football Jersey",
+    "why_we_recommend": "A fan jersey in Toronto Argonauts colours. Team names describe the fan-gear category only.",
+    "listings": {
+      "ca": {
+        "asin": "B0H6Z6GKVM"
+      },
+      "us": {
+        "asin": "B0H6Z6GKVM"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-duke",
+    "sport": "nfl",
+    "category": "Footballs",
+    "subCategory": "Game football",
+    "brand": "Wilson",
+    "name": "Wilson The Duke Official NFL Game Football",
+    "why_we_recommend": "The leather game ball used in NFL play, for players who want the official feel.",
+    "listings": {
+      "ca": {
+        "asin": "B000RHV172"
+      },
+      "us": {
+        "asin": "B000RHV172"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-extras",
+    "sport": "nfl",
+    "category": "Footballs",
+    "subCategory": "Game football",
+    "brand": "Wilson",
+    "name": "Wilson Official NFL Football",
+    "why_we_recommend": "An official-size NFL football for practice throws and backyard sessions.",
+    "listings": {
+      "ca": {
+        "asin": "B0030E6N40"
+      },
+      "us": {
+        "asin": "B0030E6N40"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-rec",
+    "sport": "nfl",
+    "category": "Footballs",
+    "subCategory": "Recreational football",
+    "brand": "Wilson",
+    "name": "Wilson NFL Recreational Football",
+    "why_we_recommend": "A durable recreational football for younger players and casual games.",
+    "listings": {
+      "ca": {
+        "asin": "B000FADVPQ"
+      },
+      "us": {
+        "asin": "B000FADVPQ"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-tackified",
+    "sport": "nfl",
+    "category": "Footballs",
+    "subCategory": "Practice football",
+    "brand": "Wilson",
+    "name": "Wilson Official NFL Tackified Football",
+    "why_we_recommend": "A tackified NFL-size ball that holds grip in practice.",
+    "listings": {
+      "us": {
+        "asin": "B0007DHR7E"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-allpro",
+    "sport": "nfl",
+    "category": "Footballs",
+    "subCategory": "Composite football",
+    "brand": "Wilson",
+    "name": "Wilson NFL All Pro Composite Football",
+    "why_we_recommend": "A composite NFL-size ball for frequent practice throws.",
+    "listings": {
+      "us": {
+        "asin": "B002WZ3T9K"
+      }
+    }
+  },
+  {
+    "id": "nfl-gloves-cutters",
+    "sport": "nfl",
+    "category": "Gloves",
+    "subCategory": "Receiver gloves",
+    "brand": "Cutters",
+    "name": "Cutters Rev Pro Receiver Football Gloves",
+    "why_we_recommend": "Wide-receiver gloves with a sticky palm for route work and catches.",
+    "listings": {
+      "ca": {
+        "asin": "B0D4C77K1Q"
+      },
+      "us": {
+        "asin": "B0D4C77K1Q"
+      }
+    }
+  },
+  {
+    "id": "nfl-gloves-wilson",
+    "sport": "nfl",
+    "category": "Gloves",
+    "subCategory": "Receiver gloves",
+    "brand": "Wilson",
+    "name": "Wilson NFL Stretch Fit Football Gloves",
+    "why_we_recommend": "Stretch-fit receiver gloves for a close hand feel on the ball.",
+    "listings": {
+      "ca": {
+        "asin": "B08BZTH9WD"
+      },
+      "us": {
+        "asin": "B08BZTH9WD"
+      }
+    }
+  },
+  {
+    "id": "nfl-train-ladder",
+    "sport": "nfl",
+    "category": "Training Equipment",
+    "subCategory": "Agility",
+    "brand": "FireBreather",
+    "name": "FireBreather Agility Ladder and Cones",
+    "why_we_recommend": "Footwork gear for speed and change-of-direction drills.",
+    "listings": {
+      "ca": {
+        "asin": "B073DSNJCW"
+      },
+      "us": {
+        "asin": "B073DSNJCW"
+      }
+    }
+  },
+  {
+    "id": "nfl-train-kit",
+    "sport": "nfl",
+    "category": "Training Equipment",
+    "subCategory": "Agility kit",
+    "brand": "Bltzpro",
+    "name": "Football Agility Ladder and Cone Training Kit",
+    "why_we_recommend": "A cone and ladder kit for youth and coach-led football speed work.",
+    "listings": {
+      "us": {
+        "asin": "B078LV74RZ",
+        "youth": true
+      }
+    }
+  },
+  {
+    "id": "nfl-train-tee",
+    "sport": "nfl",
+    "category": "Training Equipment",
+    "subCategory": "Kicking tee",
+    "brand": "Champion Sports",
+    "name": "Champion Sports Football Kicking Tee Set",
+    "why_we_recommend": "Kickoff tees for special-teams practice.",
+    "listings": {
+      "ca": {
+        "asin": "B007K62JOW"
+      },
+      "us": {
+        "asin": "B007K62JOW"
+      }
+    }
+  },
+  {
+    "id": "nfl-train-stand",
+    "sport": "nfl",
+    "category": "Training Equipment",
+    "subCategory": "Kicking stand",
+    "brand": "Ziopetru",
+    "name": "Football Kicking Stand for Field Goals",
+    "why_we_recommend": "A solo kicking stand for field-goal reps.",
+    "listings": {
+      "ca": {
+        "asin": "B0D7C4V177"
+      },
+      "us": {
+        "asin": "B0D7C4V177"
+      }
+    }
+  },
+  {
+    "id": "nfl-prot-pads",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Shoulder pads",
+    "brand": "Wilson",
+    "name": "Wilson Youth TDY Rush Shoulder Pads",
+    "why_we_recommend": "Youth shoulder pads for contact football.",
+    "listings": {
+      "ca": {
+        "asin": "B00I43QMXO",
+        "youth": true
+      },
+      "us": {
+        "asin": "B00I43QMXO",
+        "youth": true
+      }
+    }
+  },
+  {
+    "id": "nfl-prot-skill",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Shoulder pads",
+    "brand": "Gear Pro-Tec",
+    "name": "Gear Pro-Tec X3 Adult Skill Shoulder Pads",
+    "why_we_recommend": "Skill-position shoulder pads with room to throw and catch.",
+    "listings": {
+      "ca": {
+        "asin": "B082L41NTF"
+      },
+      "us": {
+        "asin": "B082L41NTF"
+      }
+    }
+  },
+  {
+    "id": "nfl-prot-mouth",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Mouthguard",
+    "brand": "Wilson",
+    "name": "Wilson Single Density Mouthguard",
+    "why_we_recommend": "A boil-free style mouthguard for football.",
+    "listings": {
+      "ca": {
+        "asin": "B0087S5WJ6"
+      },
+      "us": {
+        "asin": "B0087S5WJ6"
+      }
+    }
+  },
+  {
+    "id": "nfl-prot-shirt",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Padded shirt",
+    "brand": "Wilson",
+    "name": "Wilson GST 5-Pad Football Protective Shirt",
+    "why_we_recommend": "A five-pad shirt for rib and hip protection under pads.",
+    "listings": {
+      "us": {
+        "asin": "B00I43NDBI"
+      }
+    }
+  },
+  {
+    "id": "nfl-fan-jersey",
+    "sport": "nfl",
+    "category": "Fan Gear",
+    "subCategory": "Football jersey",
+    "brand": "Russell Athletic",
+    "name": "Russell Athletic Flag Football Jersey",
+    "why_we_recommend": "A mesh football jersey for flag play, 7-on-7, and game-day wear.",
+    "listings": {
+      "ca": {
+        "asin": "B08C2C8SF4"
+      },
+      "us": {
+        "asin": "B08C2C8SF4"
+      }
+    }
+  },
+  {
+    "id": "fb-w-gloves-evo",
+    "sport": "football-women",
+    "category": "Gloves",
+    "subCategory": "Women's receiver gloves",
+    "brand": "MASSOV",
+    "name": "MASSOV EVO2 Women's Football Receiver Gloves",
+    "why_we_recommend": "Women's-fit receiver gloves with a sticky palm for flag and tackle football.",
+    "listings": {
+      "ca": {
+        "asin": "B0D4PD7269"
+      },
+      "us": {
+        "asin": "B0D4PD7269"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ]
+  },
+  {
+    "id": "fb-w-gloves-allszn",
+    "sport": "football-women",
+    "category": "Gloves",
+    "subCategory": "Women's receiver gloves",
+    "brand": "MASSOV",
+    "name": "MASSOV ALLSZN Women's All-Weather Football Gloves",
+    "why_we_recommend": "Women's football gloves built to keep grip in wet or dry weather.",
+    "listings": {
+      "ca": {
+        "asin": "B0BZLN2J96"
+      },
+      "us": {
+        "asin": "B0BZLN2J96"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ]
+  },
+  {
+    "id": "fb-w-jersey",
+    "sport": "football-women",
+    "category": "Fan Gear",
+    "subCategory": "Women's football jersey",
+    "brand": "Russell Athletic",
+    "name": "Russell Athletic Women's Flag Football Jersey",
+    "why_we_recommend": "A women's-fit mesh football jersey for flag, 7-on-7, and fan wear.",
+    "listings": {
+      "ca": {
+        "asin": "B08C2C8SF4"
+      },
+      "us": {
+        "asin": "B08C2C8SF4"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ]
+  },
+  {
+    "id": "fb-w-train-ladder",
+    "sport": "football-women",
+    "category": "Training Gear",
+    "subCategory": "Agility",
+    "brand": "FireBreather",
+    "name": "FireBreather Agility Ladder and Cones",
+    "why_we_recommend": "Footwork gear for women's football speed and route drills.",
+    "listings": {
+      "ca": {
+        "asin": "B073DSNJCW"
+      },
+      "us": {
+        "asin": "B073DSNJCW"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ]
+  },
+  {
+    "id": "fb-w-train-tee",
+    "sport": "football-women",
+    "category": "Training Gear",
+    "subCategory": "Kicking tee",
+    "brand": "Champion Sports",
+    "name": "Champion Sports Football Kicking Tee Set",
+    "why_we_recommend": "Kicking tees for women's football special-teams practice.",
+    "listings": {
+      "ca": {
+        "asin": "B007K62JOW"
+      },
+      "us": {
+        "asin": "B007K62JOW"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ]
+  },
+  {
+    "id": "fb-w-cfl-ball",
+    "sport": "football-women",
+    "category": "Footballs",
+    "subCategory": "Canadian-size football",
+    "brand": "Wilson",
+    "name": "Wilson CFL MVP Football",
+    "why_we_recommend": "A Canadian-size football for women's CFL-style practice and backyard throws.",
+    "listings": {
+      "ca": {
+        "asin": "B0046ZRU3A"
+      },
+      "us": {
+        "asin": "B0046ZRU3A"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl"
+    ]
+  },
+  {
+    "id": "fb-w-nfl-ball",
+    "sport": "football-women",
+    "category": "Footballs",
+    "subCategory": "Game football",
+    "brand": "Wilson",
+    "name": "Wilson The Duke Official NFL Game Football",
+    "why_we_recommend": "An official NFL game ball for women's football practice and games.",
+    "listings": {
+      "ca": {
+        "asin": "B000RHV172"
+      },
+      "us": {
+        "asin": "B000RHV172"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "nfl"
+    ]
+  },
+  {
+    "id": "fb-w-mouth",
+    "sport": "football-women",
+    "category": "Protective Gear",
+    "subCategory": "Mouthguard",
+    "brand": "Wilson",
+    "name": "Wilson Single Density Mouthguard",
+    "why_we_recommend": "A mouthguard for women's football practice and games.",
+    "listings": {
+      "ca": {
+        "asin": "B0087S5WJ6"
+      },
+      "us": {
+        "asin": "B0087S5WJ6"
+      }
+    },
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ]
+  },
+  {
+    "id": "hk-w-train-pad",
+    "sport": "hockey",
+    "aleks": true,
+    "category": "Training Aids",
+    "subCategory": "Shooting pad",
+    "brand": "Better Hockey",
+    "name": "Better Hockey Extreme Shooting Pad",
+    "why_we_recommend": "A synthetic ice pad for women's hockey stickhandling and shooting away from the rink.",
+    "listings": {
+      "ca": {
+        "asin": "B07LG31MKV"
+      },
+      "us": {
+        "asin": "B07LG31MKV"
+      }
+    }
+  },
+  {
+    "id": "hk-w-train-biscuit",
+    "sport": "hockey",
+    "aleks": true,
+    "category": "Training Aids",
+    "subCategory": "Stickhandling puck",
+    "brand": "Green Biscuit",
+    "name": "Green Biscuit Off-Ice Passing and Stickhandling Puck",
+    "why_we_recommend": "An off-ice puck for women's hockey hands work on concrete and basement floors.",
+    "listings": {
+      "ca": {
+        "asin": "B07M6J2HH7"
+      },
+      "us": {
+        "asin": "B07M6J2HH7"
+      }
+    }
+  },
+  {
+    "id": "hk-w-train-passer",
+    "sport": "hockey",
+    "aleks": true,
+    "category": "Training Aids",
+    "subCategory": "Shooting pad and passer",
+    "brand": "ACE Hockey",
+    "name": "ACE Hockey Shooting Pad with Puck Rebounder",
+    "why_we_recommend": "A pad and rebounder so a player can work one-timers without a partner.",
+    "listings": {
+      "ca": {
+        "asin": "B0CM3LGMFH"
+      },
+      "us": {
+        "asin": "B0CM3LGMFH"
+      }
+    }
+  },
+  {
+    "id": "cfl-prot-velocity",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Shoulder pads",
+    "brand": "Wilson",
+    "name": "Wilson Youth TDY Velocity Shoulder Pads",
+    "why_we_recommend": "Youth shoulder pads with a lighter build for Canadian football practice.",
+    "listings": {
+      "ca": {
+        "asin": "B00I43QL0S",
+        "youth": true
+      },
+      "us": {
+        "asin": "B00I43QL0S",
+        "youth": true
+      }
+    }
+  },
+  {
+    "id": "fb-w-train-stand",
+    "sport": "football-women",
+    "aleks": true,
+    "aleksSports": [
+      "cfl",
+      "nfl"
+    ],
+    "category": "Training Gear",
+    "subCategory": "Kicking stand",
+    "brand": "Ziopetru",
+    "name": "Football Kicking Stand for Field Goals",
+    "why_we_recommend": "A folding kicking stand for women's football field-goal practice.",
+    "listings": {
+      "ca": {
+        "asin": "B0D7C4V177"
+      },
+      "us": {
+        "asin": "B0D7C4V177"
+      }
+    }
+  }
+]

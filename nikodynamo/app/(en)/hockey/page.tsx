@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Hockey",
-  description: "Hockey and NHL coverage on NikoDynamo: training gear, laughs, and video slots.",
+  description: "Hockey gear on NikoDynamo: sticks, skates, helmets, gloves, goalie gear, training aids, and practice jerseys.",
   path: "/hockey",
 });
 
@@ -14,19 +14,19 @@ export default function HockeyPage() {
     <div className="wrap page">
       <PageHeader
         kicker="Hockey"
-        title="Hockey and NHL"
-        lede="Ice time, crease work, and the gear that survives a full season. Laughs and video sit beside the shop."
+        title="Hockey"
+        lede="Sticks, skates, helmets, gloves, goalie gear, and off-ice training. Fan jerseys are practice and rink wear, not official league merchandise."
       />
       <div className="sport-grid">
-        <Link className="sport-card" href="/shop/">
+        <Link className="sport-card" href="/hockey/shop/">
           <p className="kicker">Shop</p>
-          <h2>Training gear</h2>
-          <p>Agility ladders, cones, and bags that travel from the rink to the pitch.</p>
+          <h2>Hockey gear</h2>
+          <p>Canada and US Amazon listings for players, goalies, and rink training.</p>
         </Link>
-        <Link className="sport-card" href="/laughs/the-sharks-scoreboard-got-stuck-and-the-arena-started-doing-bits/">
-          <p className="kicker">Laughs</p>
-          <h2>Scoreboard bits</h2>
-          <p>When the rink board jammed and the arena started doing crowd bits.</p>
+        <Link className="sport-card" href="/aleks/hockey/">
+          <p className="kicker">AleksDynamo</p>
+          <h2>Women&apos;s hockey</h2>
+          <p>Women&apos;s skates, gloves, pants, sticks, and training aids.</p>
         </Link>
         <Link className="sport-card" href="/video/">
           <p className="kicker">Video</p>

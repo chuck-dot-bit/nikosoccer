@@ -1,4 +1,5 @@
 import catalog from "@/data/shopCatalog.json";
+import sportCatalogJson from "@/data/sportCatalog.json";
 import { marketplaceHasOwnTag, resolvedAmazonTag } from "@/lib/amazonShopConfig";
 
 export const shopFilters = [
@@ -44,7 +45,7 @@ export type ShopProduct = {
 
 export type ShopCard = {
   id: string;
-  category: ShopCategory;
+  category: string;
   subCategory: string;
   brand: string;
   name: string;
@@ -118,6 +119,68 @@ export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
 
   const cards: ShopCard[] = [];
   for (const product of shopCatalog) {
+    const listing = product.listings[marketplaceId];
+    if (!listing?.asin) continue;
+    cards.push({
+      id: product.id,
+      category: product.category,
+      subCategory: product.subCategory,
+      brand: product.brand,
+      name: product.name,
+      why_we_recommend: product.why_we_recommend,
+      aleks: Boolean(product.aleks),
+      href: amazonShopHref(marketplaceId, listing.asin),
+      youth: Boolean(listing.youth),
+    });
+  }
+  return cards;
+}
+
+export const sportShopIds = ["hockey", "cfl", "nfl"] as const;
+export type SportShopId = (typeof sportShopIds)[number];
+
+export type SportProduct = {
+  id: string;
+  sport: SportShopId | "football-women";
+  category: string;
+  subCategory: string;
+  brand: string;
+  name: string;
+  why_we_recommend: string;
+  aleks?: boolean;
+  aleksSports?: SportShopId[];
+  listings: Partial<Record<ShopMarketplaceId, ShopListing>>;
+};
+
+export const sportCatalog = sportCatalogJson as SportProduct[];
+
+function sportProductMatches(product: SportProduct, sport: SportShopId, audience: "all" | "aleks"): boolean {
+  if (audience === "aleks") {
+    if (!product.aleks) return false;
+    if (sport === "hockey") return product.sport === "hockey";
+    return Boolean(product.aleksSports?.includes(sport));
+  }
+  return product.sport === sport && !product.aleks;
+}
+
+export function sportFiltersFor(sport: SportShopId, audience: "all" | "aleks" = "all"): string[] {
+  const categories = new Set<string>();
+  for (const product of sportCatalog) {
+    if (!sportProductMatches(product, sport, audience)) continue;
+    categories.add(product.category);
+  }
+  return ["All", ...categories];
+}
+
+export function sportCardsFor(
+  marketplaceId: ShopMarketplaceId,
+  sport: SportShopId,
+  audience: "all" | "aleks" = "all",
+): ShopCard[] {
+  if (!isShopMarketplaceEnabled(marketplaceId)) return [];
+  const cards: ShopCard[] = [];
+  for (const product of sportCatalog) {
+    if (!sportProductMatches(product, sport, audience)) continue;
     const listing = product.listings[marketplaceId];
     if (!listing?.asin) continue;
     cards.push({

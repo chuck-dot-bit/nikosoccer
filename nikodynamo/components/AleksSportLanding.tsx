@@ -1,0 +1,61 @@
+import Link from "next/link";
+import type { SportShopId } from "@/lib/shop";
+
+const copy: Record<SportShopId, { kicker: string; title: string; lede: string; shop: string }> = {
+  hockey: {
+    kicker: "AleksDynamo hockey",
+    title: "Women's hockey",
+    lede: "Women's hockey skates, gloves, pants, sticks, headgear, and off-ice training aids.",
+    shop: "/aleks/hockey/shop/",
+  },
+  cfl: {
+    kicker: "AleksDynamo CFL",
+    title: "Women's Canadian football",
+    lede: "Women's-fit football gloves, Canadian-size footballs, training gear, and women's football apparel.",
+    shop: "/aleks/cfl/shop/",
+  },
+  nfl: {
+    kicker: "AleksDynamo NFL",
+    title: "Women's NFL football",
+    lede: "Women's-fit football gloves, training gear, protective gear, and women's football apparel.",
+    shop: "/aleks/nfl/shop/",
+  },
+};
+
+export function AleksSportLanding({ sport }: { sport: SportShopId }) {
+  const text = copy[sport];
+  return (
+    <div className="wrap page aleks-page">
+      <section className="hero aleks-hero">
+        <p className="kicker">{text.kicker}</p>
+        <h1>{text.title}</h1>
+        <p className="lede">{text.lede}</p>
+        <div className="hero-ctas">
+          <Link className="cta" href={text.shop}>
+            Shop this section
+          </Link>
+          <Link className="cta ghost" href="/aleks/">
+            AleksDynamo home
+          </Link>
+        </div>
+      </section>
+      <nav className="sport-grid" aria-label="AleksDynamo sports">
+        <Link className="sport-card" href="/aleks/hockey/">
+          <p className="kicker">Hockey</p>
+          <h2>Women&apos;s hockey</h2>
+          <p>Skates, gloves, pants, sticks, and training aids.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/cfl/">
+          <p className="kicker">CFL</p>
+          <h2>Women&apos;s CFL football</h2>
+          <p>Gloves, Canadian-size balls, and training gear.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/nfl/">
+          <p className="kicker">NFL</p>
+          <h2>Women&apos;s NFL football</h2>
+          <p>Gloves, training gear, and women&apos;s football apparel.</p>
+        </Link>
+      </nav>
+    </div>
+  );
+}
