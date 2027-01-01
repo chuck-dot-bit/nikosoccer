@@ -29,6 +29,8 @@ From the repository root, the same build is:
 cd nikodynamo && npm install && npm run build
 ```
 
+The recruiting site at the repo root excludes this folder from its TypeScript project, so the existing nikosoccer.football Pages build stays independent.
+
 ## Amazon Associates tags
 
 Tracking IDs live in one file: `lib/amazonShopConfig.ts`.
