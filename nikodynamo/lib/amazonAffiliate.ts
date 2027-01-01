@@ -1,4 +1,4 @@
-import { NIKODYNAMO_US_TAG } from "@/lib/amazonShopConfig";
+import { resolvedAmazonTag } from "@/lib/amazonShopConfig";
 
 export const AMAZON_ASSOCIATE_DISCLOSURE =
   "As an Amazon Associate I earn from qualifying purchases.";
@@ -14,7 +14,7 @@ export type AffiliatePlacement = {
 };
 
 export function amazonUsHref(asin: string): string {
-  return `https://www.amazon.com/dp/${asin}?tag=${NIKODYNAMO_US_TAG}`;
+  return `https://www.amazon.com/dp/${asin}?tag=${resolvedAmazonTag("us")}`;
 }
 
 export function isAmazonUsAffiliateHref(href: string): boolean {
