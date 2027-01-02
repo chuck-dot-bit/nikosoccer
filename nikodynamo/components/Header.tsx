@@ -92,6 +92,10 @@ function Icon({ name }: { name: NavIcon }) {
 const navKeys = {
   "/": "home",
   "/shop": "shop",
+  "/sports": "sports",
+  "/fitness": "fitness",
+  "/running": "running",
+  "/training": "training",
   "/hockey": "hockey",
   "/cfl": "cfl",
   "/nfl": "nfl",
@@ -99,6 +103,7 @@ const navKeys = {
   "/handball": "handball",
   "/rugby": "rugby",
   "/padel": "padel",
+  "/pickleball": "pickleball",
   "/video": "video",
   "/tips": "tips",
   "/brief": "brief",

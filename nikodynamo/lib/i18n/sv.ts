@@ -12,7 +12,7 @@ export const sv: Dictionary = {
   legalNav: "Juridik",
   language: "Språk",
   languageMenu: "Välj språk",
-  nav: {"home": "Hem", "shop": "Butik", "hockey": "Hockey", "cfl": "CFL", "nfl": "NFL", "lacrosse": "Lacrosse", "handball": "Handboll", "rugby": "Rugby", "padel": "Padel", "video": "Video", "tips": "Tips", "brief": "Sharp Keeper", "laughs": "Humor", "aleks": "AleksDynamo", "about": "Om oss"},
+  nav: {"home": "Hem", "shop": "Butik", "sports": "Sport", "fitness": "Fitness", "running": "Löpning", "training": "Träning", "hockey": "Hockey", "cfl": "CFL", "nfl": "NFL", "lacrosse": "Lacrosse", "handball": "Handboll", "rugby": "Rugby", "padel": "Padel", "pickleball": "Pickleball", "video": "Video", "tips": "Tips", "brief": "Sharp Keeper", "laughs": "Humor", "aleks": "AleksDynamo", "about": "Om oss"},
   tab: {"shop": "Butik", "video": "Video", "brief": "Keeper", "aleks": "Aleks", "laughs": "Humor"},
   footerLine: "Familjedriven sportutrustning och träning. Drivs från Kanada.",
   amazonDisclosure: "As an Amazon Associate I earn from qualifying purchases.",

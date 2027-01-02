@@ -44,6 +44,30 @@ const copy: Record<SportShopId, { kicker: string; title: string; lede: string; s
     lede: "Women's padel rackets and court shoes, plus balls and bags for match play.",
     shop: "/aleks/padel/shop/",
   },
+  pickleball: {
+    kicker: "AleksDynamo pickleball",
+    title: "Women's pickleball",
+    lede: "Pickleball paddles, balls, and court shoes for club and backyard play.",
+    shop: "/aleks/pickleball/shop/",
+  },
+  training: {
+    kicker: "AleksDynamo training",
+    title: "Training and recovery",
+    lede: "Rebounders, recovery tools, and sport watches for athletes and training parents.",
+    shop: "/aleks/training/shop/",
+  },
+  fitness: {
+    kicker: "AleksDynamo fitness",
+    title: "Fitness and home gym",
+    lede: "Walking pads, strength gear, yoga mats, and home cardio for everyday training.",
+    shop: "/aleks/fitness/shop/",
+  },
+  running: {
+    kicker: "AleksDynamo running",
+    title: "Walking and running",
+    lede: "Walking shoes, running shoes, hydration, and reflective gear.",
+    shop: "/aleks/running/shop/",
+  },
 };
 
 export function AleksSportLanding({ sport }: { sport: SportShopId }) {
@@ -98,6 +122,26 @@ export function AleksSportLanding({ sport }: { sport: SportShopId }) {
           <p className="kicker">Padel</p>
           <h2>Women&apos;s padel</h2>
           <p>Women&apos;s rackets, court shoes, balls, and bags.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/pickleball/">
+          <p className="kicker">Pickleball</p>
+          <h2>Women&apos;s pickleball</h2>
+          <p>Paddles, balls, and court shoes.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/training/">
+          <p className="kicker">Training</p>
+          <h2>Training and recovery</h2>
+          <p>Rebounders, recovery tools, and sport watches.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/fitness/">
+          <p className="kicker">Fitness</p>
+          <h2>Fitness and home gym</h2>
+          <p>Walking pads, bands, mats, and strength gear.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/running/">
+          <p className="kicker">Running</p>
+          <h2>Walking and running</h2>
+          <p>Shoes, hydration, and reflective gear.</p>
         </Link>
       </nav>
     </div>

@@ -1,7 +1,7 @@
 import type { ShopFilter, ShopMarketplaceId } from "@/lib/shop";
 import type { Locale } from "@/lib/i18n/config";
 
-export type NavKey = "home" | "shop" | "hockey" | "cfl" | "nfl" | "lacrosse" | "handball" | "rugby" | "padel" | "video" | "tips" | "brief" | "laughs" | "aleks" | "about";
+export type NavKey = "home" | "shop" | "sports" | "fitness" | "running" | "training" | "hockey" | "cfl" | "nfl" | "lacrosse" | "handball" | "rugby" | "padel" | "pickleball" | "video" | "tips" | "brief" | "laughs" | "aleks" | "about";
 
 export type Dictionary = {
   locale: Locale;

@@ -133,10 +133,22 @@ export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
       youth: Boolean(listing.youth),
     });
   }
-  return cards;
+  return leadWithFootwear(cards);
 }
 
-export const sportShopIds = ["hockey", "cfl", "nfl", "lacrosse", "handball", "rugby", "padel"] as const;
+export const sportShopIds = [
+  "hockey",
+  "cfl",
+  "nfl",
+  "lacrosse",
+  "handball",
+  "rugby",
+  "padel",
+  "pickleball",
+  "training",
+  "fitness",
+  "running",
+] as const;
 export type SportShopId = (typeof sportShopIds)[number];
 
 export type SportProduct = {
@@ -156,7 +168,15 @@ export const sportCatalog = sportCatalogJson as SportProduct[];
 
 function sportProductMatches(product: SportProduct, sport: SportShopId, audience: "all" | "aleks"): boolean {
   if (audience === "aleks") {
-    if (sport === "handball" || sport === "rugby" || sport === "padel") {
+    if (
+      sport === "handball" ||
+      sport === "rugby" ||
+      sport === "padel" ||
+      sport === "pickleball" ||
+      sport === "training" ||
+      sport === "fitness" ||
+      sport === "running"
+    ) {
       return product.sport === sport;
     }
     if (!product.aleks) return false;
@@ -198,7 +218,30 @@ export function sportCardsFor(
       youth: Boolean(listing.youth),
     });
   }
-  return cards;
+  return leadWithFootwear(cards);
+}
+
+const leadCategories = new Set([
+  "Court Shoes",
+  "Boots",
+  "Footwear",
+  "Walking Shoes",
+  "Running Shoes",
+  "Cleats",
+  "Compression",
+  "Base Layers",
+  "Apparel",
+]);
+
+function leadWithFootwear(cards: ShopCard[]): ShopCard[] {
+  return cards
+    .map((card, index) => ({ card, index }))
+    .sort((a, b) => {
+      const aLead = leadCategories.has(a.card.category) ? 0 : 1;
+      const bLead = leadCategories.has(b.card.category) ? 0 : 1;
+      return aLead - bLead || a.index - b.index;
+    })
+    .map((entry) => entry.card);
 }
 
 const canadaTimeZones = new Set([

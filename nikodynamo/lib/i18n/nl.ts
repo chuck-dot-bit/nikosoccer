@@ -12,7 +12,7 @@ export const nl: Dictionary = {
   legalNav: "Juridisch",
   language: "Taal",
   languageMenu: "Kies een taal",
-  nav: {"home": "Home", "shop": "Winkel", "hockey": "Hockey", "cfl": "CFL", "nfl": "NFL", "lacrosse": "Lacrosse", "handball": "Handbal", "rugby": "Rugby", "padel": "Padel", "video": "Video", "tips": "Tips", "brief": "Sharp Keeper", "laughs": "Humor", "aleks": "AleksDynamo", "about": "Over ons"},
+  nav: {"home": "Home", "shop": "Winkel", "sports": "Sport", "fitness": "Fitness", "running": "Hardlopen", "training": "Training", "hockey": "Hockey", "cfl": "CFL", "nfl": "NFL", "lacrosse": "Lacrosse", "handball": "Handbal", "rugby": "Rugby", "padel": "Padel", "pickleball": "Pickleball", "video": "Video", "tips": "Tips", "brief": "Sharp Keeper", "laughs": "Humor", "aleks": "AleksDynamo", "about": "Over ons"},
   tab: {"shop": "Winkel", "video": "Video", "brief": "Keeper", "aleks": "Aleks", "laughs": "Humor"},
   footerLine: "Sportmateriaal en training in familieverband. Beheerd vanuit Canada.",
   amazonDisclosure: "As an Amazon Associate I earn from qualifying purchases.",

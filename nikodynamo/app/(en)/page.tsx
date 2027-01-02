@@ -52,10 +52,35 @@ export default function HomePage() {
             <h2>Rugby</h2>
             <p>Balls, scrum caps, mouthguards, boots, and tackle bags.</p>
           </Link>
+          <Link className="sport-card" href="/sports/">
+            <p className="kicker">Sports</p>
+            <h2>All sports</h2>
+            <p>Football, hockey, lacrosse, handball, rugby, padel, and pickleball.</p>
+          </Link>
+          <Link className="sport-card" href="/fitness/">
+            <p className="kicker">Fitness</p>
+            <h2>Fitness &amp; home gym</h2>
+            <p>Walking pads, treadmills, bands, mats, and strength gear.</p>
+          </Link>
+          <Link className="sport-card" href="/running/">
+            <p className="kicker">Running</p>
+            <h2>Walking &amp; running</h2>
+            <p>Walking shoes, running shoes, hydration, and reflective gear.</p>
+          </Link>
+          <Link className="sport-card" href="/training/">
+            <p className="kicker">Training</p>
+            <h2>Training &amp; recovery</h2>
+            <p>Rebounders, foam rollers, and sport watches for players and parents.</p>
+          </Link>
           <Link className="sport-card" href="/padel/">
             <p className="kicker">NikoDynamo</p>
             <h2>Padel</h2>
             <p>Rackets, balls, court shoes, and bags.</p>
+          </Link>
+          <Link className="sport-card" href="/pickleball/">
+            <p className="kicker">NikoDynamo</p>
+            <h2>Pickleball</h2>
+            <p>Paddles, balls, and court shoes.</p>
           </Link>
           <Link className="sport-card" href="/fantasy/">
             <p className="kicker">NikoDynamo</p>

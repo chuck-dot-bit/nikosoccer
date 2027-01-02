@@ -28,6 +28,11 @@ export default function PadelPage() {
           <h2>Women&apos;s padel</h2>
           <p>Women&apos;s rackets and court shoes, plus balls and bags.</p>
         </Link>
+        <Link className="sport-card" href="/pickleball/">
+          <p className="kicker">Pickleball</p>
+          <h2>Pickleball</h2>
+          <p>Paddles, balls, and court shoes, listed first for the US and Canada.</p>
+        </Link>
         <Link className="sport-card" href="/handball/">
           <p className="kicker">Handball</p>
           <h2>Handball</h2>

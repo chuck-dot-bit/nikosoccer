@@ -12,7 +12,7 @@ export const pl: Dictionary = {
   legalNav: "Informacje prawne",
   language: "Język",
   languageMenu: "Wybierz język",
-  nav: {"home": "Start", "shop": "Sklep", "hockey": "Hokej", "cfl": "CFL", "nfl": "NFL", "lacrosse": "Lacrosse", "handball": "Piłka ręczna", "rugby": "Rugby", "padel": "Padel", "video": "Wideo", "tips": "Wskazówki", "brief": "Sharp Keeper", "laughs": "Humor", "aleks": "AleksDynamo", "about": "O nas"},
+  nav: {"home": "Start", "shop": "Sklep", "sports": "Sport", "fitness": "Fitness", "running": "Bieganie", "training": "Trening", "hockey": "Hokej", "cfl": "CFL", "nfl": "NFL", "lacrosse": "Lacrosse", "handball": "Piłka ręczna", "rugby": "Rugby", "padel": "Padel", "pickleball": "Pickleball", "video": "Wideo", "tips": "Wskazówki", "brief": "Sharp Keeper", "laughs": "Humor", "aleks": "AleksDynamo", "about": "O nas"},
   tab: {"shop": "Sklep", "video": "Wideo", "brief": "Keeper", "aleks": "Aleks", "laughs": "Humor"},
   footerLine: "Rodzinny sprzęt i trening sportowy. Prowadzone z Kanady.",
   amazonDisclosure: "As an Amazon Associate I earn from qualifying purchases.",
