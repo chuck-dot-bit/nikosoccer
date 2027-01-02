@@ -40,6 +40,7 @@ export type ShopProduct = {
   name: string;
   why_we_recommend: string;
   aleks?: boolean;
+  bestSeller?: boolean;
   listings: Partial<Record<ShopMarketplaceId, ShopListing>>;
 };
 
