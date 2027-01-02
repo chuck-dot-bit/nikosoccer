@@ -136,7 +136,7 @@ export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
   return cards;
 }
 
-export const sportShopIds = ["hockey", "cfl", "nfl", "lacrosse"] as const;
+export const sportShopIds = ["hockey", "cfl", "nfl", "lacrosse", "handball", "rugby", "padel"] as const;
 export type SportShopId = (typeof sportShopIds)[number];
 
 export type SportProduct = {
@@ -156,6 +156,9 @@ export const sportCatalog = sportCatalogJson as SportProduct[];
 
 function sportProductMatches(product: SportProduct, sport: SportShopId, audience: "all" | "aleks"): boolean {
   if (audience === "aleks") {
+    if (sport === "handball" || sport === "rugby" || sport === "padel") {
+      return product.sport === sport;
+    }
     if (!product.aleks) return false;
     if (sport === "hockey" || sport === "lacrosse") return product.sport === sport;
     return Boolean(product.aleksSports?.includes(sport));

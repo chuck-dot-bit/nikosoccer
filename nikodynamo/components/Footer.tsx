@@ -10,6 +10,9 @@ const navKeys = {
   "/cfl": "cfl",
   "/nfl": "nfl",
   "/lacrosse": "lacrosse",
+  "/handball": "handball",
+  "/rugby": "rugby",
+  "/padel": "padel",
   "/video": "video",
   "/tips": "tips",
   "/brief": "brief",
@@ -49,7 +52,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </nav>
         <div className="footer-note">
           <p>{dict.amazonDisclosure}</p>
-          <p>NikoDynamo is not affiliated with the NHL, CFL, NFL, NLL, or PLL. League and team names are used only to describe fan-gear categories.</p>
+          <p>NikoDynamo is not affiliated with the NHL, CFL, NFL, NLL, PLL, IHF, EHF, World Rugby, or Premier Padel. League and team names are used only to describe fan-gear categories.</p>
         </div>
       </div>
       <div className="wrap footer-sites">

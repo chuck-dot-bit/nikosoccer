@@ -2198,5 +2198,372 @@
       }
     },
     "why_we_recommend": "A lacrosse bag that holds two sticks, goggles, and a change of shoes."
+  },
+  {
+    "id": "hb-gk-pants-uhlsport",
+    "sport": "handball",
+    "category": "Goalkeeper Gear",
+    "subCategory": "Padded goalkeeper pants",
+    "brand": "uhlsport",
+    "name": "uhlsport Essential Padded Goalkeeper Trousers",
+    "listings": {
+      "de": {
+        "asin": "B0H2BDV148"
+      }
+    },
+    "why_we_recommend": "Padded goalkeeper pants with hip and knee protection for indoor diving. Handball goalkeepers do not wear gloves, so this padding is the first kit piece."
+  },
+  {
+    "id": "hb-prot-kempa-shorts",
+    "sport": "handball",
+    "category": "Protective Gear",
+    "subCategory": "Padded handball shorts",
+    "brand": "Kempa",
+    "name": "Kempa Protection Shorts",
+    "listings": {
+      "de": {
+        "asin": "B0797HP1XF"
+      },
+      "fr": {
+        "asin": "B0797HP1XF"
+      },
+      "uk": {
+        "asin": "B0797HP1XF"
+      },
+      "es": {
+        "asin": "B0797HP1XF"
+      },
+      "it": {
+        "asin": "B0797HP1XF"
+      }
+    },
+    "why_we_recommend": "Padded undershorts with hip and thigh protection for handball landings. The listing names handball and shows the padding on the contact areas."
+  },
+  {
+    "id": "hb-shoes-kempa-attack",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Indoor handball shoes",
+    "brand": "Kempa",
+    "name": "Kempa Attack Three 2.0 Handball Shoes",
+    "listings": {
+      "de": {
+        "asin": "B0C6G9V53C"
+      },
+      "es": {
+        "asin": "B0C6G9V53C"
+      }
+    },
+    "why_we_recommend": "Unisex indoor handball shoes with a non-marking court sole and a pivot zone for quick turns."
+  },
+  {
+    "id": "hb-ball-select-campo",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Resin-free training ball",
+    "brand": "Select",
+    "name": "Select Campo DB v24 Handball",
+    "listings": {
+      "de": {
+        "asin": "B0CV81ZQ28"
+      },
+      "uk": {
+        "asin": "B0CV81ZQ28"
+      },
+      "fr": {
+        "asin": "B0CV81ZQ28"
+      },
+      "es": {
+        "asin": "B0CV83TS5W"
+      },
+      "it": {
+        "asin": "B0CV81ZQ28"
+      },
+      "ca": {
+        "asin": "B0CV81ZQ28"
+      },
+      "us": {
+        "asin": "B0CV82DGR7"
+      }
+    },
+    "why_we_recommend": "A resin-free training handball. The listing says it is built for play without resin and is EHF-approved."
+  },
+  {
+    "id": "hb-ball-erima-magic",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Resin-free handball",
+    "brand": "Erima",
+    "name": "Erima Magic White Handball",
+    "listings": {
+      "uk": {
+        "asin": "B0GMWP56Z3"
+      }
+    },
+    "why_we_recommend": "A resin-free handball with a washable PU surface for halls that ban resin."
+  },
+  {
+    "id": "hb-goal-powershot",
+    "sport": "handball",
+    "category": "Goals & Training",
+    "subCategory": "Foldable handball goal",
+    "brand": "Powershot",
+    "name": "Powershot QuickFire Foldable Handball Goal",
+    "listings": {
+      "de": {
+        "asin": "B07BDJ3Z38"
+      }
+    },
+    "why_we_recommend": "A foldable handball goal for training, available in handball sizes and packed with a transport bag."
+  },
+  {
+    "id": "rg-ball-gtr4000",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Training rugby ball",
+    "brand": "Gilbert",
+    "name": "Gilbert G-TR4000 Rugby Training Ball",
+    "listings": {
+      "uk": {
+        "asin": "B01GVTME7K"
+      },
+      "de": {
+        "asin": "B01GVTME7K"
+      },
+      "fr": {
+        "asin": "B01GVTME7K"
+      },
+      "es": {
+        "asin": "B01GVTME7K"
+      },
+      "it": {
+        "asin": "B01GVTME7K"
+      },
+      "us": {
+        "asin": "B01H82PRP0"
+      },
+      "ca": {
+        "asin": "B01N9ORKUF"
+      }
+    },
+    "why_we_recommend": "A hand-stitched Gilbert training rugby ball with TRI grip for passing and handling practice."
+  },
+  {
+    "id": "rg-cap-octane",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "Rugby headguard",
+    "brand": "Gilbert",
+    "name": "Gilbert Octane Rugby Headguard",
+    "listings": {
+      "de": {
+        "asin": "B0H87L95HV"
+      },
+      "uk": {
+        "asin": "B0H87L95HV"
+      }
+    },
+    "why_we_recommend": "A Gilbert Octane scrum cap with EVA padding, open ear sections, and an adjustable lace fit for rugby contact."
+  },
+  {
+    "id": "rg-cap-xp250",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "Rugby headguard",
+    "brand": "Gilbert",
+    "name": "Gilbert XP 250 Rugby Headguard",
+    "listings": {
+      "us": {
+        "asin": "B0DJ3D1YPH"
+      }
+    },
+    "why_we_recommend": "A Gilbert XP 250 rugby headguard with hex padding and open ear sections for scrums and tackles."
+  },
+  {
+    "id": "rg-mouth-viper",
+    "sport": "rugby",
+    "category": "Mouthguards",
+    "subCategory": "Boil-and-bite mouthguard",
+    "brand": "Gilbert",
+    "name": "Gilbert Synergie Viper Mouthguard",
+    "listings": {
+      "uk": {
+        "asin": "B00PSKYX28"
+      }
+    },
+    "why_we_recommend": "A Gilbert rugby mouthguard with a pre-contoured shield and extra wall thickness. The listing is a boil-and-bite guard for rugby."
+  },
+  {
+    "id": "rg-boots-sidestep",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft-ground rugby boots",
+    "brand": "Gilbert",
+    "name": "Gilbert Sidestep X20 Power 8 Stud Rugby Boots",
+    "listings": {
+      "uk": {
+        "asin": "B0G3D46SSY"
+      }
+    },
+    "why_we_recommend": "Gilbert rugby boots with an 8-stud soft-ground outsole and replaceable aluminium studs for scrums and rucks."
+  },
+  {
+    "id": "rg-bag-tackle",
+    "sport": "rugby",
+    "category": "Training Gear",
+    "subCategory": "Senior tackle bag",
+    "brand": "Gilbert",
+    "name": "Gilbert Rugby 23kg Senior Tackle Bag",
+    "listings": {
+      "uk": {
+        "asin": "B000V9DBW4"
+      }
+    },
+    "why_we_recommend": "A senior Gilbert tackle bag for rugby tackle practice. The listing describes it as training equipment for rugby tackle exercises."
+  },
+  {
+    "id": "pd-racket-discover",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner control racket",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Discover CTR 2025 Padel Racket",
+    "listings": {
+      "es": {
+        "asin": "B0F63VPX8Q"
+      },
+      "de": {
+        "asin": "B0F63VPX8Q"
+      },
+      "fr": {
+        "asin": "B0F63VPX8Q"
+      },
+      "it": {
+        "asin": "B0F63VPX8Q"
+      }
+    },
+    "why_we_recommend": "A round Bullpadel padel racket built for control, with a soft EVA core for beginner and club play."
+  },
+  {
+    "id": "pd-racket-evo",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Evo Speed 2025 Padel Racquet",
+    "listings": {
+      "us": {
+        "asin": "B0DNTTDKKB"
+      }
+    },
+    "why_we_recommend": "A beginner HEAD padel racket with a teardrop head, fiberglass face, and a large sweet spot."
+  },
+  {
+    "id": "pd-racket-game-woman",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Women's padel racket",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Game Woman Padel Racket",
+    "listings": {
+      "es": {
+        "asin": "B0FKH7TZ2Q"
+      }
+    },
+    "why_we_recommend": "A women's Bullpadel Game racket with a round shape and low balance for control-focused padel.",
+    "aleks": true
+  },
+  {
+    "id": "pd-pack-vertex-woman",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Women's racket pack",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Vertex 04 Woman Pack",
+    "listings": {
+      "ca": {
+        "asin": "B0G2SZ3YXF"
+      }
+    },
+    "why_we_recommend": "A women's Bullpadel Vertex 04 pack with the racket, a padel backpack, balls, and overgrips.",
+    "aleks": true
+  },
+  {
+    "id": "pd-balls-head",
+    "sport": "padel",
+    "category": "Balls",
+    "subCategory": "Padel ball tube",
+    "brand": "HEAD",
+    "name": "HEAD Tube of 3 Padel Balls",
+    "listings": {
+      "es": {
+        "asin": "B076TGJ7JZ"
+      },
+      "uk": {
+        "asin": "B076TGJ7JZ"
+      },
+      "it": {
+        "asin": "B076TGJ7JZ"
+      },
+      "de": {
+        "asin": "B076TGJ7JZ"
+      },
+      "fr": {
+        "asin": "B076TGJ7JZ"
+      }
+    },
+    "why_we_recommend": "A tube of HEAD padel balls with a pressurized rubber core for club and training play."
+  },
+  {
+    "id": "pd-shoes-asics-woman",
+    "sport": "padel",
+    "category": "Court Shoes",
+    "subCategory": "Women's padel shoes",
+    "brand": "ASICS",
+    "name": "ASICS Gel-Challenger 15 Padel Women's Shoes",
+    "listings": {
+      "es": {
+        "asin": "B0G2MFC9KL"
+      }
+    },
+    "why_we_recommend": "Women's ASICS Gel-Challenger 15 padel shoes with gel cushioning and a court outsole. The listing names padel-court use.",
+    "aleks": true
+  },
+  {
+    "id": "pd-bag-head",
+    "sport": "padel",
+    "category": "Bags",
+    "subCategory": "Padel racket bag",
+    "brand": "HEAD",
+    "name": "HEAD Base Padel Bag",
+    "listings": {
+      "es": {
+        "asin": "B0BTMB4X7Z"
+      },
+      "de": {
+        "asin": "B0BTMB4X7Z"
+      },
+      "fr": {
+        "asin": "B0BTMB4X7Z"
+      }
+    },
+    "why_we_recommend": "A HEAD padel bag with racket and accessory compartments for training and match days."
+  },
+  {
+    "id": "pd-set-franklin-axel",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Padel racket set",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports Axel Padel Racket Package",
+    "listings": {
+      "ca": {
+        "asin": "B0DKJFYF4F"
+      },
+      "us": {
+        "asin": "B0DKJFYF4F"
+      }
+    },
+    "why_we_recommend": "A beginner padel set with two fiberglass rackets, balls, and a carrying case. The listing names padel and includes the rackets, balls, and bag."
   }
 ]

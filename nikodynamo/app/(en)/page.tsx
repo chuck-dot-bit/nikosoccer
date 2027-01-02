@@ -42,6 +42,21 @@ export default function HomePage() {
             <h2>NFL</h2>
             <p>Footwork gear, speed tools, and video slots for NFL training.</p>
           </Link>
+          <Link className="sport-card" href="/handball/">
+            <p className="kicker">NikoDynamo</p>
+            <h2>Handball</h2>
+            <p>Goalkeeper padding, court shoes, resin-free balls, and training goals.</p>
+          </Link>
+          <Link className="sport-card" href="/rugby/">
+            <p className="kicker">NikoDynamo</p>
+            <h2>Rugby</h2>
+            <p>Balls, scrum caps, mouthguards, boots, and tackle bags.</p>
+          </Link>
+          <Link className="sport-card" href="/padel/">
+            <p className="kicker">NikoDynamo</p>
+            <h2>Padel</h2>
+            <p>Rackets, balls, court shoes, and bags.</p>
+          </Link>
           <Link className="sport-card" href="/fantasy/">
             <p className="kicker">NikoDynamo</p>
             <h2>Fantasy</h2>

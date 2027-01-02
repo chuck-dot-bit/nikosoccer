@@ -31,6 +31,24 @@ const sportCopy: Record<SportShopId, { title: string; lede: string; aleksTitle: 
     aleksTitle: "AleksDynamo Lacrosse",
     aleksLede: "Women's lacrosse sticks, goalie gloves, balls, bags, and training aids, plus women's lacrosse headgear and goggles. Choose a country, then open the matching Amazon listing.",
   },
+  handball: {
+    title: "Handball Shop",
+    lede: "Goalkeeper padding, shorts, court shoes, handballs, resin-free training balls, goals, and training aids. Handball goalkeepers do not wear gloves. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Handball",
+    aleksLede: "Women's and unisex handball shoes, resin-free balls, protective shorts, and training aids. Choose a country, then open the matching Amazon listing.",
+  },
+  rugby: {
+    title: "Rugby Shop",
+    lede: "Rugby balls, scrum caps, mouthguards, boots, and tackle bags. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Rugby",
+    aleksLede: "Women's and unisex rugby balls, scrum caps, mouthguards, boots, and training bags. Choose a country, then open the matching Amazon listing.",
+  },
+  padel: {
+    title: "Padel Shop",
+    lede: "Padel rackets, balls, court shoes, and bags. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Padel",
+    aleksLede: "Women's padel rackets and court shoes, plus unisex balls and bags. Choose a country, then open the matching Amazon listing.",
+  },
 };
 
 export function ShopView({

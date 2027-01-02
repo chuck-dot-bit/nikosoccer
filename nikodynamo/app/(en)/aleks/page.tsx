@@ -54,6 +54,21 @@ export default function AleksPage() {
           <h2>Women&apos;s lacrosse</h2>
           <p>Women&apos;s sticks, lacrosse headgear, goggles, and training gear.</p>
         </Link>
+        <Link className="sport-card" href="/aleks/handball/">
+          <p className="kicker">Handball</p>
+          <h2>Women&apos;s handball</h2>
+          <p>Court shoes, resin-free balls, protective shorts, and training aids.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/rugby/">
+          <p className="kicker">Rugby</p>
+          <h2>Women&apos;s rugby</h2>
+          <p>Balls, scrum caps, mouthguards, boots, and tackle bags.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/padel/">
+          <p className="kicker">Padel</p>
+          <h2>Women&apos;s padel</h2>
+          <p>Women&apos;s rackets and court shoes, plus balls and bags.</p>
+        </Link>
       </div>
     </div>
   );

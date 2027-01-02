@@ -26,6 +26,24 @@ const copy: Record<SportShopId, { kicker: string; title: string; lede: string; s
     lede: "Women's lacrosse sticks, goalie gloves, balls, and training aids, plus women's lacrosse headgear and goggles.",
     shop: "/aleks/lacrosse/shop/",
   },
+  handball: {
+    kicker: "AleksDynamo handball",
+    title: "Women's handball",
+    lede: "Women's and unisex handball shoes, resin-free balls, protective shorts, and training aids. Goalkeepers do not wear gloves.",
+    shop: "/aleks/handball/shop/",
+  },
+  rugby: {
+    kicker: "AleksDynamo rugby",
+    title: "Women's rugby",
+    lede: "Women's and unisex rugby balls, scrum caps, mouthguards, boots, and tackle bags.",
+    shop: "/aleks/rugby/shop/",
+  },
+  padel: {
+    kicker: "AleksDynamo padel",
+    title: "Women's padel",
+    lede: "Women's padel rackets and court shoes, plus balls and bags for match play.",
+    shop: "/aleks/padel/shop/",
+  },
 };
 
 export function AleksSportLanding({ sport }: { sport: SportShopId }) {
@@ -65,6 +83,21 @@ export function AleksSportLanding({ sport }: { sport: SportShopId }) {
           <p className="kicker">Lacrosse</p>
           <h2>Women&apos;s lacrosse</h2>
           <p>Women&apos;s sticks, headgear, goggles, and training gear.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/handball/">
+          <p className="kicker">Handball</p>
+          <h2>Women&apos;s handball</h2>
+          <p>Court shoes, resin-free balls, and protective shorts.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/rugby/">
+          <p className="kicker">Rugby</p>
+          <h2>Women&apos;s rugby</h2>
+          <p>Balls, scrum caps, mouthguards, and boots.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/padel/">
+          <p className="kicker">Padel</p>
+          <h2>Women&apos;s padel</h2>
+          <p>Women&apos;s rackets, court shoes, balls, and bags.</p>
         </Link>
       </nav>
     </div>
