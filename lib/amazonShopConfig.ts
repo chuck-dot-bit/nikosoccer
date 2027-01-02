@@ -13,11 +13,11 @@
  */
 export const AMAZON_CA_TAG = "nikosoccer20-20";
 export const AMAZON_US_TAG = "nikosoccerusa-20";
-export const AMAZON_UK_TAG = "";
-export const AMAZON_DE_TAG = "";
-export const AMAZON_FR_TAG = "";
-export const AMAZON_ES_TAG = "";
-export const AMAZON_IT_TAG = "";
+export const AMAZON_UK_TAG = "nikodynamo-21";
+export const AMAZON_DE_TAG = "nikodynamo00-21";
+export const AMAZON_FR_TAG = "nikodynamo05-21";
+export const AMAZON_ES_TAG = "nikodynamo0b-21";
+export const AMAZON_IT_TAG = "nikodynamo0a5-21";
 
 export const AMAZON_SHOP_TAGS = {
   ca: AMAZON_CA_TAG,

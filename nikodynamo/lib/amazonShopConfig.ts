@@ -1,7 +1,7 @@
 /**
  * Amazon Associates tracking IDs for NikoDynamo.
  *
- * Canada and the United States use the approved Associates tags.
+ * Canada, the United States, and the EU marketplaces use the approved Associates tags.
  * Leave an EU value empty to keep that marketplace hidden from the shop picker.
  *
  *   NIKODYNAMO_CA_TAG  amazon.ca
@@ -17,11 +17,11 @@
  */
 export const NIKODYNAMO_CA_TAG = "nikosoccer20-20";
 export const NIKODYNAMO_US_TAG = "nikodynamo-20";
-export const NIKODYNAMO_UK_TAG = "";
-export const NIKODYNAMO_DE_TAG = "";
-export const NIKODYNAMO_FR_TAG = "";
-export const NIKODYNAMO_ES_TAG = "";
-export const NIKODYNAMO_IT_TAG = "";
+export const NIKODYNAMO_UK_TAG = "nikodynamo-21";
+export const NIKODYNAMO_DE_TAG = "nikodynamo00-21";
+export const NIKODYNAMO_FR_TAG = "nikodynamo05-21";
+export const NIKODYNAMO_ES_TAG = "nikodynamo0b-21";
+export const NIKODYNAMO_IT_TAG = "nikodynamo0a5-21";
 
 export const AMAZON_SHOP_TAGS = {
   ca: NIKODYNAMO_CA_TAG,
