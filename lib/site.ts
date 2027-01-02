@@ -4,11 +4,10 @@ export const nav = [
   { href: "/brief", label: "Sharp Keeper", tab: "Keeper", icon: "news" },
   { href: "/laughs", label: "Laughs", tab: "Laughs", icon: "laughs" },
   { href: "/sports-management", label: "Sports Management", tab: "Sports", icon: "business" },
-  { href: "/shop", label: "Niko Shop", tab: "Niko Shop", icon: "shop" },
   { href: "/about", label: "About", tab: "About", icon: "about" },
 ] as const;
 
-export const tabNav = nav.filter((item) => item.href !== "/sports-management" && item.href !== "/shop");
+export const tabNav = nav.filter((item) => item.href !== "/sports-management");
 
 export type NavIcon = (typeof nav)[number]["icon"];
 

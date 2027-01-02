@@ -24,14 +24,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/privacy`, lastModified: siteUpdated },
     { url: `${siteUrl}/about`, lastModified: siteUpdated },
     { url: `${siteUrl}/tips`, lastModified: latest(tips.map((article) => article.date), siteUpdated) },
-    { url: `${siteUrl}/shop`, lastModified: siteUpdated },
     { url: `${siteUrl}/sports-management`, lastModified: siteUpdated },
   ];
 
   const localized = prefixedLocales.flatMap((lang) => [
     { url: `${siteUrl}/${lang}/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/about/`, lastModified: siteUpdated },
-    { url: `${siteUrl}/${lang}/shop/`, lastModified: siteUpdated },
   ]);
 
   const stories = [...brief, ...laughs].map((story) => ({

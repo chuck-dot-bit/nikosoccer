@@ -1,4 +1,3 @@
-import type { ShopCategory, ShopFilter, ShopMarketplaceId } from "@/lib/nikoShop";
 import type { Locale } from "@/lib/i18n/config";
 
 export type NavKey =
@@ -7,7 +6,6 @@ export type NavKey =
   | "brief"
   | "laughs"
   | "sports"
-  | "shop"
   | "about";
 
 export type Dictionary = {
@@ -23,9 +21,8 @@ export type Dictionary = {
   language: string;
   languageMenu: string;
   nav: Record<NavKey, string>;
-  tab: Record<Exclude<NavKey, "sports" | "shop">, string>;
+  tab: Record<Exclude<NavKey, "sports">, string>;
   footerLine: string;
-  amazonDisclosure: string;
   terms: string;
   privacy: string;
   copyright: string;
@@ -68,7 +65,6 @@ export type Dictionary = {
     tipsLink: string;
     briefLink: string;
     sportsLink: string;
-    shopLink: string;
     aboutLink: string;
     stats: { label: string; value: string }[];
     teams: { side: string; name: string; detail: string }[];
@@ -87,29 +83,6 @@ export type Dictionary = {
     reelLink: string;
     reelAfter: string;
     accomplishments: string;
-  };
-  shop: {
-    title: string;
-    description: string;
-    kicker: string;
-    heading: string;
-    lede: string;
-    filterAria: string;
-    filters: Record<ShopFilter, string>;
-    categories: Record<ShopCategory, string>;
-    count: (shown: number, filterLabel: string | null) => string;
-    approx: string;
-    cta: string;
-    ctaFor: (marketplaceHost: string) => string;
-    ledeFor: (marketplaceHost: string) => string;
-    countryLabel: string;
-    countries: Record<ShopMarketplaceId, string>;
-    youth: string;
-    disclosureKicker: string;
-    disclosureBefore: string;
-    disclosureAnd: string;
-    disclosureAfter: string;
-    notes: Record<string, string>;
   };
   accomplishments: {
     seasonTitle: string;

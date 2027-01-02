@@ -7,7 +7,7 @@ import { recruitingEmail } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Terms & Conditions",
   description:
-    "Terms and conditions for nikosoccer.football, including site use, intellectual property, external links, Niko Shop affiliate disclosure, and editorial disclaimers.",
+    "Terms and conditions for nikosoccer.football, including site use, intellectual property, external links, and editorial disclaimers.",
   path: "/terms",
 });
 
@@ -42,16 +42,9 @@ export default function TermsPage() {
 
         <h2>External links</h2>
         <p>
-          Some pages link to other websites, including news sources and, when Niko Shop opens product
-          links, merchant pages. Those sites have their own terms and privacy practices. nikosoccer.football
-          is not responsible for their content or availability.
-        </p>
-
-        <h2>Niko Shop and affiliate links</h2>
-        <p>
-          Niko Shop links to Amazon.ca. As an Amazon Associate I earn from qualifying purchases.
-          Affiliate links are marked as such. nikosoccer.football does not sell products directly and
-          does not take payment on this site. Amazon handles checkout, pricing, and delivery.
+          Some pages link to other websites, including news sources and NikoDynamo gear pages. Those
+          sites have their own terms and privacy practices. nikosoccer.football is not responsible for
+          their content or availability.
         </p>
 
         <h2>The Sharp Keeper and Laughs</h2>

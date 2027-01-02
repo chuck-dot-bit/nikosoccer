@@ -18,7 +18,6 @@ export const de: Dictionary = {
     brief: "Sharp Keeper",
     laughs: "Humor",
     sports: "Sportmanagement",
-    shop: "Niko Shop",
     about: "Über Niko",
   },
   tab: {
@@ -29,7 +28,6 @@ export const de: Dictionary = {
     about: "Über",
   },
   footerLine: "Niko — Torwart Nr. 1 · Jahrgang 2027 · Vancouver, BC",
-  amazonDisclosure: "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.",
   terms: "Nutzungsbedingungen",
   privacy: "Datenschutz",
   copyright: "© 2026 NikoSoccer / nikosoccer.football",
@@ -77,7 +75,6 @@ export const de: Dictionary = {
     tipsLink: "Torwart-Tipps",
     briefLink: "The Sharp Keeper",
     sportsLink: "Sportmanagement",
-    shopLink: "Niko Shop",
     aboutLink: "Über Niko",
     stats: [
       { label: "Jahrgang", value: "2027" },
@@ -169,111 +166,6 @@ export const de: Dictionary = {
     reelLink: "Startseite",
     reelAfter: " sehen.",
     accomplishments: "Erfolge",
-  },
-  shop: {
-    title: "Niko Shop",
-    description:
-      "Torwartausrüstung im Niko Shop mit Amazon-Partnerlinks. Als Amazon-Partner verdient nikosoccer.football an qualifizierten Verkäufen.",
-    kicker: "Ausrüstung",
-    heading: "Niko Shop",
-    lede: "Handschuhe, Schutz, Grip-Pflege, Trainingsgerät, Schuhe und Taschen für Keeper. Wähle ein Land und öffne dann das passende Amazon-Angebot.",
-    filterAria: "Shop nach Kategorie filtern",
-    filters: {
-      All: "Alle",
-      Gloves: "Handschuhe",
-      Protection: "Schutz",
-      "Grip & Care": "Grip und Pflege",
-      "Training Gear": "Training",
-      "Boots & Bags": "Schuhe und Taschen",
-    },
-    categories: {
-      Gloves: "Handschuhe",
-      Protection: "Schutz",
-      "Grip & Care": "Grip und Pflege",
-      "Training Gear": "Training",
-      "Boots & Bags": "Schuhe und Taschen",
-    },
-    count: (shown, filterLabel) =>
-      `${shown} ${shown === 1 ? "Produkt" : "Produkte"}${filterLabel ? ` in ${filterLabel}` : ""}`,
-    approx: "Ca.",
-    cta: "Bei Amazon ansehen",
-    ctaFor: (marketplaceHost) => `Bei ${marketplaceHost} ansehen`,
-    ledeFor: (marketplaceHost) => `Jede Karte öffnet das passende Angebot auf ${marketplaceHost}.`,
-    countryLabel: "Shopland",
-    countries: {
-      ca: "Kanada",
-      us: "Vereinigte Staaten",
-      uk: "Vereinigtes Königreich",
-      de: "Deutschland",
-      fr: "Frankreich",
-      es: "Spanien",
-      it: "Italien",
-    },
-    youth: "Youth",
-    disclosureKicker: "Partnerhinweis",
-    disclosureBefore: "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen. Siehe die ",
-    disclosureAnd: " und den ",
-    disclosureAfter: ".",
-    notes: {
-      "gk-gloves-reusch-attrakt-infinity-fs":
-        "Spielhandschuh mit griffiger Infinity-Latex-Innenhand und eingebautem Fingerschutz, damit Flanken ohne Angst vor umknickenden Fingern angegangen werden können.",
-      "gk-gloves-reusch-attrakt-resist":
-        "Eine robustere Innenhand für tägliche Trainingseinheiten auf Kunstrasen, damit die Spielhandschuhe für den Spieltag frisch bleiben.",
-      "gk-gloves-uhlsport-absolutgrip":
-        "uhlsports Absolutgrip-Latex ist bei Keepern wegen des klebrigen Grips beliebt, und der Comfort-Schnitt sitzt eng und natürlich.",
-      "gk-gloves-adidas-predator-pro":
-        "Der Top-Predator-Handschuh von adidas: eine URG-Latex-Innenhand auf Profi-Niveau mit dem Hybrid-Schnitt, den viele Elite-Keeper tragen.",
-      "gk-gloves-storelli-gladiator":
-        "Herausnehmbare Fingerstäbe schützen vor Stößen und Überstrecken, ideal nach Fingerverletzungen.",
-      "protection-storelli-bodyshield-undershirt":
-        "Gepolsterte Ellbogen, Rippen und Brust nehmen den Aufprall nach einem Hechtsprung auf Kunstrasen oder hartem Boden.",
-      "protection-storelli-bodyshield-sliders":
-        "Gepolsterte Sliding-Shorts mit Tiefschutzfach; Hüftschutz ohne die Masse einer langen Hose, gut für Spiele.",
-      "grip-trusox-3":
-        "Grip-Pads verhindern, dass der Fuß im Schuh rutscht, und helfen bei schneller Grundstellung und explosivem Abdruck.",
-      "care-gloveglu-megagrip":
-        "Ein kurzer Sprühstoß vor dem Anstoß bringt die Klebrigkeit der Innenhand zurück, besonders an nassen Abenden in Vancouver.",
-      "care-gloveglu-wash":
-        "Reinigt Erde und Gras aus dem Latex, damit die Handschuhe besser greifen und länger halten. Passt zum MEGAgrip-Spray.",
-      "training-sklz-quickster":
-        "Ein tragbares Pop-up-Tor für Abschlüsse im Garten, Reaktionstraining und Solo-Einheiten im Tor.",
-      "training-agility-ladder-cones":
-        "Leiter- und Hütchenarbeit schärft die ersten Schritte vor einem Hechtsprung oder Eins-gegen-eins.",
-      "training-adidas-tiro-ball":
-        "Ein robuster adidas-Trainingsball für Paraden- und Aufbautraining.",
-      "boots-adidas-copa-pure-iv-league":
-        "Ein weiches Copa-Obermaterial mit Ledergefühl für Keeper, die Abschläge und Aufbau sauber treffen wollen.",
-      "bag-adidas-stadium-glove-bag":
-        "Hält Handschuhe, Grip-Spray und Tape zusammen und lässt nasse Handschuhe zwischen den Einheiten trocknen.",
-      "gk-gloves-adidas-tiro-pro":
-        "Ein Tiro-Pro-Spielhandschuh mit griffiger Latex-Innenhand für Keeper, die adidas-Handling wollen, ohne gleich zum Predator zu greifen.",
-      "gk-gloves-adidas-tiro-league":
-        "Ein robuster Tiro-League-Handschuh fürs tägliche Training, damit die Spielhandschuhe für den Spieltag bleiben.",
-      "gk-gloves-adidas-predator-fingersave":
-        "Predator-Pro-Latex mit Fingersave-Stäben, nützlich wenn du extra Schutz bei gefausteten Flanken und harten Schüssen willst.",
-      "gk-gloves-adidas-copa-gl-club":
-        "Ein Copa-Club-Handschuh mit bequemem Schnitt für Keeper, die ein einfaches, zuverlässiges Trainingspaar wollen.",
-      "gk-gloves-adidas-match-fingersave":
-        "adidas-Handschuhe im Match-Schnitt mit Fingersave-Schutz für Halt ohne vollen Stabhandschuh.",
-      "protection-storelli-exoshield-pants":
-        "Gepolsterte Hüften, Oberschenkel und Knie nehmen den Aufprall bei Hechtsprüngen auf Kunstrasen oder hartem Boden.",
-      "care-t1tan-turboclean":
-        "Reinigt Erde und Gras aus dem Latex, damit Trainingshandschuhe zwischen den Einheiten ihren Grip behalten.",
-      "gk-gloves-t1tan-classic":
-        "Ein schwarzer T1TAN-Handschuh mit Fingerschutz für einen klaren Match-Look und extra Halt.",
-      "gk-gloves-t1tan-rebel":
-        "Ein griffiger T1TAN-Spielhandschuh für Keeper, die eine klebrige Innenhand bei Flanken und Schüssen wollen.",
-      "training-franklin-steel-goal":
-        "Ein Tor mit Stahlrahmen, das sich schnell für Abschlüsse im Garten und Reaktionstraining aufbauen lässt.",
-      "training-amazon-basics-pop-up-goal":
-        "Ein tragbares Pop-up-Tor für Solo-Einheiten, Abschlüsse im Kleinfeld und Training unterwegs.",
-      "training-sklz-agility-ladder":
-        "Leiterarbeit schärft die ersten Schritte vor einem Hechtsprung, einem Eins-gegen-eins oder einer Nachparade.",
-      "training-adidas-predator-ball":
-        "Ein Predator-Trainingsball für Paradentraining und Aufbauspiel.",
-      "training-adidas-field-cones":
-        "Hütchen markieren Grundstellung, Rückzugswege und Anspielziele im Keepertraining.",
-    },
   },
   accomplishments: {
     seasonTitle: "2026–27 ICSF Columbus Roma",

@@ -1,7 +1,4 @@
 import Link from "next/link";
-import { AffiliateDisclosure } from "@/components/AffiliateDisclosure";
-import { AffiliateText } from "@/components/AffiliateText";
-import { articleHasAffiliateLinks, assertPlacementsPresent } from "@/lib/amazonAffiliate";
 import {
   formatBriefDate,
   sectionHome,
@@ -22,10 +19,6 @@ export function StoryArticle({ story }: { story: PublishedStory }) {
   const sources = visibleSources(story);
   const home = sectionHome(story.section);
   const homeLabel = story.section === "Laughs" ? story.section : "The Sharp Keeper";
-  const isSoccerBrief = story.section === "Premier League" || story.section === "MLS";
-  const articlePath = isSoccerBrief ? `/brief/${story.slug}` : story.href;
-  const hasAffiliateLinks = isSoccerBrief && articleHasAffiliateLinks(articlePath);
-  if (hasAffiliateLinks) assertPlacementsPresent(articlePath, story.body);
 
   return (
     <div className="wrap page">
@@ -40,12 +33,9 @@ export function StoryArticle({ story }: { story: PublishedStory }) {
         </p>
         <h1>{story.title}</h1>
         <p className="lede">{story.summary}</p>
-        {hasAffiliateLinks ? <AffiliateDisclosure /> : null}
         <div className="prose brief-prose">
           {paragraphs.map((paragraph) => (
-            <p key={paragraph}>
-              {hasAffiliateLinks ? <AffiliateText path={articlePath} text={paragraph} /> : paragraph}
-            </p>
+            <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
         {sources.length > 0 ? (

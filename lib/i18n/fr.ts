@@ -18,7 +18,6 @@ export const fr: Dictionary = {
     brief: "Sharp Keeper",
     laughs: "Humour",
     sports: "Gestion du sport",
-    shop: "Niko Shop",
     about: "À propos",
   },
   tab: {
@@ -29,7 +28,6 @@ export const fr: Dictionary = {
     about: "À propos",
   },
   footerLine: "Niko — gardien no 1 · Promotion 2027 · Vancouver, C.-B.",
-  amazonDisclosure: "En tant que Partenaire Amazon, nous percevons une commission sur les achats éligibles.",
   terms: "Conditions d'utilisation",
   privacy: "Politique de confidentialité",
   copyright: "© 2026 NikoSoccer / nikosoccer.football",
@@ -77,7 +75,6 @@ export const fr: Dictionary = {
     tipsLink: "Conseils pour gardiens",
     briefLink: "The Sharp Keeper",
     sportsLink: "Gestion du sport",
-    shopLink: "Niko Shop",
     aboutLink: "À propos de Niko",
     stats: [
       { label: "Promotion", value: "2027" },
@@ -169,112 +166,6 @@ export const fr: Dictionary = {
     reelLink: "page d'accueil",
     reelAfter: ".",
     accomplishments: "Palmarès",
-  },
-  shop: {
-    title: "Niko Shop",
-    description:
-      "Équipement de gardien sur Niko Shop, avec des liens d'affiliation Amazon. En tant que Partenaire Amazon, nikosoccer.football perçoit une commission sur les achats éligibles.",
-    kicker: "Équipement",
-    heading: "Niko Shop",
-    lede: "Gants, protection, adhérence, matériel d'entraînement, crampons et sacs pour gardiens. Choisissez un pays, puis ouvrez l'annonce Amazon correspondante.",
-    filterAria: "Filtrer la boutique par catégorie",
-    filters: {
-      All: "Tout",
-      Gloves: "Gants",
-      Protection: "Protection",
-      "Grip & Care": "Adhérence et entretien",
-      "Training Gear": "Entraînement",
-      "Boots & Bags": "Crampons et sacs",
-    },
-    categories: {
-      Gloves: "Gants",
-      Protection: "Protection",
-      "Grip & Care": "Adhérence et entretien",
-      "Training Gear": "Entraînement",
-      "Boots & Bags": "Crampons et sacs",
-    },
-    count: (shown, filterLabel) =>
-      `${shown} ${shown === 1 ? "produit" : "produits"}${filterLabel ? ` dans ${filterLabel}` : ""}`,
-    approx: "Env.",
-    cta: "Voir sur Amazon",
-    ctaFor: (marketplaceHost) => `Voir sur ${marketplaceHost}`,
-    ledeFor: (marketplaceHost) => `Chaque fiche ouvre l'annonce correspondante sur ${marketplaceHost}.`,
-    countryLabel: "Pays de la boutique",
-    countries: {
-      ca: "Canada",
-      us: "États-Unis",
-      uk: "Royaume-Uni",
-      de: "Allemagne",
-      fr: "France",
-      es: "Espagne",
-      it: "Italie",
-    },
-    youth: "Youth",
-    disclosureKicker: "Divulgation d'affiliation",
-    disclosureBefore:
-      "En tant que Partenaire Amazon, nous percevons une commission sur les achats éligibles. Voir les ",
-    disclosureAnd: " et la ",
-    disclosureAfter: ".",
-    notes: {
-      "gk-gloves-reusch-attrakt-infinity-fs":
-        "Gant de match avec une paume Infinity en latex agrippante et un maintien des doigts intégré, pour attaquer les centres sans craindre un doigt retourné.",
-      "gk-gloves-reusch-attrakt-resist":
-        "Une paume plus résistante pour les séances quotidiennes sur gazon synthétique, afin de garder les gants de match frais pour le jour J.",
-      "gk-gloves-uhlsport-absolutgrip":
-        "Le latex Absolutgrip d'uhlsport est un favori des gardiens pour l'adhérence, et la coupe Comfort offre un ajustement serré et naturel.",
-      "gk-gloves-adidas-predator-pro":
-        "Le gant Predator haut de gamme d'adidas: une paume URG de niveau pro avec la coupe Hybrid que portent beaucoup de gardiens d'élite.",
-      "gk-gloves-storelli-gladiator":
-        "Des tiges de doigts amovibles protègent contre les chocs et l'hyperextension, utiles au retour après un coup aux doigts.",
-      "protection-storelli-bodyshield-undershirt":
-        "Coudes, côtes et poitrine rembourrés amortissent la chute sur le synthétique ou le sol dur après un plongeon.",
-      "protection-storelli-bodyshield-sliders":
-        "Short de glisse rembourré avec poche pour coquille; protection des hanches sans le volume d'un collant, adapté aux matchs.",
-      "grip-trusox-3":
-        "Les pastilles d'adhérence empêchent le pied de glisser dans le crampon, ce qui aide la position d'attente et les poussées explosives.",
-      "care-gloveglu-megagrip":
-        "Un jet rapide avant le coup d'envoi ramène l'adhérence de la paume, surtout utile les soirs mouillés à Vancouver.",
-      "care-gloveglu-wash":
-        "Nettoie la terre et l'herbe du latex pour que les gants agrippent mieux et durent plus longtemps. Se combine avec le spray MEGAgrip.",
-      "training-sklz-quickster":
-        "Un but portable pour la finition dans la cour, les exercices de réaction et le travail solo du gardien.",
-      "training-agility-ladder-cones":
-        "Les exercices d'échelle et de cônes affûtent les premiers appuis avant un plongeon ou un un contre un.",
-      "training-adidas-tiro-ball":
-        "Un ballon d'entraînement adidas durable pour le travail d'arrêts et de relance.",
-      "boots-adidas-copa-pure-iv-league":
-        "Une tige Copa au toucher cuir souple, adaptée aux gardiens qui veulent une frappe nette sur les dégagements et la relance.",
-      "bag-adidas-stadium-glove-bag":
-        "Garde gants, spray d'adhérence et ruban ensemble, et laisse sécher les gants mouillés entre les séances.",
-      "gk-gloves-adidas-tiro-pro":
-        "Gant de match Tiro Pro avec une paume en latex agrippante, pour les gardiens qui veulent la prise adidas sans passer au Predator.",
-      "gk-gloves-adidas-tiro-league":
-        "Un gant Tiro League durable pour l'entraînement quotidien, afin de garder les gants de match pour le jour J.",
-      "gk-gloves-adidas-predator-fingersave":
-        "Latex Predator Pro avec tiges fingersave, utile pour plus de protection sur les centres boxés et les frappes appuyées.",
-      "gk-gloves-adidas-copa-gl-club":
-        "Un gant club Copa à la coupe confortable, pour les gardiens qui veulent une paire d'entraînement simple et fiable.",
-      "gk-gloves-adidas-match-fingersave":
-        "Gants adidas de coupe match avec protection fingersave, pour un maintien sans gant à tiges complètes.",
-      "protection-storelli-exoshield-pants":
-        "Hanches, cuisses et genoux rembourrés amortissent les plongeons sur synthétique ou sol dur.",
-      "care-t1tan-turboclean":
-        "Nettoie la terre et l'herbe du latex pour que les gants d'entraînement gardent leur adhérence entre les séances.",
-      "gk-gloves-t1tan-classic":
-        "Un gant T1TAN black-out avec protection des doigts, pour un look de match net et un maintien supplémentaire.",
-      "gk-gloves-t1tan-rebel":
-        "Un gant de match T1TAN agrippant, pour les gardiens qui veulent une paume collante sur les centres et les frappes.",
-      "training-franklin-steel-goal":
-        "Un but à cadre en acier qui se monte vite pour la finition dans la cour et le travail de réaction du gardien.",
-      "training-amazon-basics-pop-up-goal":
-        "Un but pop-up portable pour les répétitions solo, la finition en petit comité et les séances en déplacement.",
-      "training-sklz-agility-ladder":
-        "Le travail d'échelle affûte les premiers appuis avant un plongeon, un un contre un ou un arrêt de récupération.",
-      "training-adidas-predator-ball":
-        "Un ballon d'entraînement Predator pour les arrêts et le travail de relance.",
-      "training-adidas-field-cones":
-        "Les cônes marquent la position d'attente, les angles de replacement et les cibles de relance.",
-    },
   },
   accomplishments: {
     seasonTitle: "2026–27 ICSF Columbus Roma",

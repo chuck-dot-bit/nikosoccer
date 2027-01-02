@@ -250,7 +250,6 @@ export function HomeView({ locale }: { locale: Locale }) {
             <Link href="/tips/">{copy.tipsLink}</Link>
             <Link href="/brief/">{copy.briefLink}</Link>
             <Link href="/sports-management/">{copy.sportsLink}</Link>
-            <Link href={localizedHref(locale, "/shop")}>{copy.shopLink}</Link>
             <Link href={localizedHref(locale, "/about")}>{copy.aboutLink}</Link>
           </nav>
         </section>

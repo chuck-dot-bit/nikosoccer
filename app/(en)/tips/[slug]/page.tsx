@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AffiliateDisclosure } from "@/components/AffiliateDisclosure";
 import { Markdown } from "@/components/Markdown";
-import { applyMarkdownAffiliateLinks, articleHasAffiliateLinks } from "@/lib/amazonAffiliate";
 import { formatArticleDate, getArticle, getArticles } from "@/lib/articles";
 import { pageMeta } from "@/lib/seo";
 
@@ -35,11 +33,6 @@ export default async function TipPage({ params }: { params: Promise<{ slug: stri
   if (!article) notFound();
 
   const others = getArticles().filter((item) => item.slug !== article.slug);
-  const articlePath = `/tips/${article.slug}`;
-  const hasAffiliateLinks = articleHasAffiliateLinks(articlePath);
-  const content = hasAffiliateLinks
-    ? applyMarkdownAffiliateLinks(articlePath, article.content)
-    : article.content;
 
   return (
     <div className="wrap page">
@@ -53,9 +46,8 @@ export default async function TipPage({ params }: { params: Promise<{ slug: stri
           <p className="meta">
             {article.minutes} min read · {formatArticleDate(article.date)}
           </p>
-          {hasAffiliateLinks ? <AffiliateDisclosure /> : null}
         </header>
-        <Markdown content={content} />
+        <Markdown content={article.content} />
       </article>
       {others.length > 0 ? (
         <aside className="more-tips">
