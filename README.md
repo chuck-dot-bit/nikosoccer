@@ -15,7 +15,7 @@ npm run dev
 npm run build
 ```
 
-`npm run build` writes a static export to `dist/` for Cloudflare Pages. Each route is its own HTML file, so `/laughs` and `/brief` load directly without a single-page fallback.
+`npm run build` writes a static export to `dist/` for Cloudflare Pages. Each route is its own HTML file, so `/laughs` and `/brief` load directly without a single-page fallback. The build fails if `public/_redirects` would exceed 90 dynamic rules, because Cloudflare Pages drops later redirects after 100.
 
 Links and images are root-relative, so the site works on any host. A custom domain can point at it later.
 
