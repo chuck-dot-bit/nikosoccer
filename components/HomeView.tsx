@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Accomplishments } from "@/components/Accomplishments";
 import { RecruitLink } from "@/components/RecruitLink";
+import { ScholarshipQuote } from "@/components/ScholarshipQuote";
 import { getDictionary } from "@/lib/i18n";
 import { localizedHref, type Locale } from "@/lib/i18n/config";
 
@@ -213,6 +214,7 @@ export function HomeView({ locale }: { locale: Locale }) {
             />
           </figure>
           <p className="lede">{copy.coachLede}</p>
+          <ScholarshipQuote locale={locale} />
 
           <h3 className="coach-subhead">{copy.snapshotTitle}</h3>
           <dl className="coach-snapshot" aria-label={copy.snapshotTitle}>

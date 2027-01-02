@@ -36,6 +36,9 @@ export const de: Dictionary = {
   copied: "Kopiert!",
   openGmail: "In Gmail öffnen",
   opensNewTab: " (öffnet in einem neuen Tab)",
+  scholarshipQuote:
+    "Ich habe jede Gelegenheit, die mir gegeben wurde, immer geschätzt. Jetzt suche ich ein volles Stipendium, um als Torwart zu spielen und Sportmanagement zu studieren. Diese Website zeigt mein Engagement, die geschäftliche Seite des Sports zu lernen, und meine Erfolge zeigen mein Engagement für meine Teams.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Torwart",
     description:
@@ -168,6 +171,8 @@ export const de: Dictionary = {
     accomplishments: "Erfolge",
   },
   accomplishments: {
+    intro:
+      "Nikos Erfolge mit den Sir Charles Tupper Tigers und ICSF Columbus Roma zeigen sein Engagement für seine Teams.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "Platz 1 zur Winterpause · 17er-Tabelle",
     badgeAlt: "Gestickte Abzeichen der Canada Soccer National Championships 2026 auf oranger und schwarzer Kluft.",

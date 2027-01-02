@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Accomplishments } from "@/components/Accomplishments";
 import { PageHeader } from "@/components/PageHeader";
 import { RecruitLink } from "@/components/RecruitLink";
+import { ScholarshipQuote } from "@/components/ScholarshipQuote";
 import { getDictionary } from "@/lib/i18n";
 import { localizedHref, type Locale } from "@/lib/i18n/config";
 
@@ -21,6 +22,7 @@ export function AboutView({ locale }: { locale: Locale }) {
           <Link href={`${localizedHref(locale, "/")}#reel`}>{copy.reelLink}</Link>
           {copy.reelAfter}
         </p>
+        <ScholarshipQuote locale={locale} />
         <p>
           <RecruitLink locale={locale} />
         </p>

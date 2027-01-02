@@ -36,6 +36,9 @@ export const es: Dictionary = {
   copied: "¡Copiado!",
   openGmail: "Abrir en Gmail",
   opensNewTab: " (se abre en una pestaña nueva)",
+  scholarshipQuote:
+    "Siempre he valorado cada oportunidad que me han dado. Ahora busco una beca completa para jugar como portero y estudiar gestión deportiva. Este sitio refleja mi compromiso de aprender el lado empresarial del deporte, y mi palmarés refleja mi compromiso con mis equipos.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Portero",
     description:
@@ -168,6 +171,8 @@ export const es: Dictionary = {
     accomplishments: "Palmarés",
   },
   accomplishments: {
+    intro:
+      "El palmarés de Niko con los Sir Charles Tupper Tigers e ICSF Columbus Roma muestra su compromiso con sus equipos.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "1.º en el parón de invierno · tabla de 17 equipos",
     badgeAlt: "Parches bordados del Campeonato Nacional de Canada Soccer 2026 en equipación naranja y negra.",

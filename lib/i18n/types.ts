@@ -31,6 +31,8 @@ export type Dictionary = {
   copied: string;
   openGmail: string;
   opensNewTab: string;
+  scholarshipQuote: string;
+  scholarshipAttr: string;
   home: {
     title: string;
     description: string;
@@ -85,6 +87,7 @@ export type Dictionary = {
     accomplishments: string;
   };
   accomplishments: {
+    intro: string;
     seasonTitle: string;
     seasonLine: string;
     badgeAlt: string;

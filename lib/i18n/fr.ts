@@ -36,6 +36,9 @@ export const fr: Dictionary = {
   copied: "Copié!",
   openGmail: "Ouvrir dans Gmail",
   opensNewTab: " (s'ouvre dans un nouvel onglet)",
+  scholarshipQuote:
+    "J'ai toujours apprécié chaque occasion qui m'a été donnée. Je cherche maintenant une bourse complète pour jouer comme gardien et étudier la gestion du sport. Ce site reflète mon engagement à apprendre le côté affaires du sport, et mon palmarès reflète mon engagement envers mes équipes.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Gardien de but",
     description:
@@ -168,6 +171,8 @@ export const fr: Dictionary = {
     accomplishments: "Palmarès",
   },
   accomplishments: {
+    intro:
+      "Le palmarès de Niko avec les Sir Charles Tupper Tigers et ICSF Columbus Roma montre son engagement envers ses équipes.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "1re place à la pause hivernale · tableau de 17 équipes",
     badgeAlt: "Écussons brodés du Championnat national Canada Soccer 2026 sur une tenue orange et noire.",

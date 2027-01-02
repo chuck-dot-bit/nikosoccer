@@ -36,6 +36,9 @@ export const en: Dictionary = {
   copied: "Copied!",
   openGmail: "Open in Gmail",
   opensNewTab: " (opens in a new tab)",
+  scholarshipQuote:
+    "I've always appreciated every opportunity I've been given. I'm now looking for a full scholarship to play as a goalkeeper and study Sports Management. This website reflects my commitment to learning the business side of sport, and my accomplishments reflect my commitment to my teams.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Goalkeeper",
     description:
@@ -168,6 +171,8 @@ export const en: Dictionary = {
     accomplishments: "Accomplishments",
   },
   accomplishments: {
+    intro:
+      "Niko's accomplishments with Sir Charles Tupper Tigers and ICSF Columbus Roma show his commitment to his teams.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "1st place at Winter Break · 17-team table",
     badgeAlt: "Embroidered 2026 Canada Soccer National Championships badges on orange and black kit.",

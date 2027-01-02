@@ -18,7 +18,7 @@ export default function SportsManagementPage() {
       <PageHeader
         kicker="The business of the game"
         title="Sports Management"
-        lede="Niko is interested in sports management, the business side of the game. These are fourteen ways the sporting world makes its money."
+        lede="This section shows Niko's commitment to learning the business side of sport. Here are fourteen ways the sporting world makes its money."
       />
       <ol className="money-grid">
         {revenueStreams.map((item, index) => (

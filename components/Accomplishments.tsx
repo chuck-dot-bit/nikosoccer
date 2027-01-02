@@ -8,6 +8,7 @@ export function Accomplishments({ locale = "en" }: { locale?: Locale }) {
 
   return (
     <>
+      <p className="accomplishments-intro">{copy.intro}</p>
       <aside className="season-callout">
         <p className="season-title">{copy.seasonTitle}</p>
         <p>{copy.seasonLine}</p>

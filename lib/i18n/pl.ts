@@ -36,6 +36,9 @@ export const pl: Dictionary = {
   copied: "Skopiowano!",
   openGmail: "Otwórz w Gmailu",
   opensNewTab: " (otwiera się w nowej karcie)",
+  scholarshipQuote:
+    "Zawsze doceniałem każdą szansę, którą dostałem. Teraz szukam pełnego stypendium, żeby grać jako bramkarz i studiować zarządzanie sportem. Ta strona pokazuje moje zaangażowanie w poznawanie biznesowej strony sportu, a moje osiągnięcia pokazują zaangażowanie wobec moich drużyn.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Bramkarz",
     description:
@@ -168,6 +171,8 @@ export const pl: Dictionary = {
     accomplishments: "Osiągnięcia",
   },
   accomplishments: {
+    intro:
+      "Osiągnięcia Niko z Sir Charles Tupper Tigers i ICSF Columbus Roma pokazują jego zaangażowanie wobec drużyn.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "1. miejsce na przerwę zimową · tabela 17 drużyn",
     badgeAlt: "Haftowane naszywki mistrzostw Kanady Canada Soccer 2026 na pomarańczowo-czarnym stroju.",

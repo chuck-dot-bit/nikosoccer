@@ -36,6 +36,9 @@ export const nl: Dictionary = {
   copied: "Gekopieerd!",
   openGmail: "Openen in Gmail",
   opensNewTab: " (opent in een nieuw tabblad)",
+  scholarshipQuote:
+    "Ik heb elke kans die ik heb gekregen altijd gewaardeerd. Nu zoek ik een volledige beurs om als keeper te spelen en sportmanagement te studeren. Deze website weerspiegelt mijn inzet om de zakelijke kant van sport te leren, en mijn palmares weerspiegelt mijn inzet voor mijn teams.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Keeper",
     description:
@@ -168,6 +171,8 @@ export const nl: Dictionary = {
     accomplishments: "Palmares",
   },
   accomplishments: {
+    intro:
+      "Niko's palmares met de Sir Charles Tupper Tigers en ICSF Columbus Roma laat zijn inzet voor zijn teams zien.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "1e plaats bij de winterstop · ranglijst van 17 teams",
     badgeAlt: "Geborduurde badges van de Canada Soccer National Championships 2026 op oranje en zwart tenue.",

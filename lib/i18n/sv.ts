@@ -36,6 +36,9 @@ export const sv: Dictionary = {
   copied: "Kopierat!",
   openGmail: "Öppna i Gmail",
   opensNewTab: " (öppnas i en ny flik)",
+  scholarshipQuote:
+    "Jag har alltid uppskattat varje möjlighet jag har fått. Nu söker jag ett fullt stipendium för att spela som målvakt och studera sport management. Den här webbplatsen speglar mitt engagemang för att lära mig sportens affärssida, och mina meriter speglar mitt engagemang för mina lag.",
+  scholarshipAttr: "— Niko",
   home: {
     title: "Niko | Målvakt",
     description:
@@ -168,6 +171,8 @@ export const sv: Dictionary = {
     accomplishments: "Meriter",
   },
   accomplishments: {
+    intro:
+      "Nikos meriter med Sir Charles Tupper Tigers och ICSF Columbus Roma visar hans engagemang för sina lag.",
     seasonTitle: "2026–27 ICSF Columbus Roma",
     seasonLine: "1:a plats vid vinteruppehållet · tabell med 17 lag",
     badgeAlt: "Broderade märken från Canada Soccer National Championships 2026 på orange och svart ställ.",
