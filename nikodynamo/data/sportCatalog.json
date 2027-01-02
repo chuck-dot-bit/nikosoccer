@@ -2987,5 +2987,125 @@
         "asin": "B0FP782QT9"
       }
     }
+  },
+  {
+    "id": "hb-shoes-spezial-pro",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Indoor handball shoes",
+    "brand": "adidas",
+    "name": "adidas HB Spezial Pro Handball Shoes",
+    "why_we_recommend": "Indoor handball shoes with a non-marking sole and Boost cushioning for quick cuts on the court.",
+    "listings": {
+      "uk": {
+        "asin": "B096G3HC1W"
+      },
+      "es": {
+        "asin": "B096G3HC1W"
+      }
+    }
+  },
+  {
+    "id": "hb-resin-kempa",
+    "sport": "handball",
+    "category": "Grip & Care",
+    "subCategory": "Handball resin",
+    "brand": "Kempa",
+    "name": "Kempa Handball Resin, 200 ml",
+    "why_we_recommend": "Handball resin for grip on the ball in halls that allow resin. Keep it off resin-free match balls.",
+    "listings": {
+      "de": {
+        "asin": "B00J68QEHA"
+      },
+      "fr": {
+        "asin": "B00J68QEHA"
+      },
+      "es": {
+        "asin": "B00J68QEHA"
+      },
+      "it": {
+        "asin": "B00J68QEHA"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-stabil-16",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Indoor handball shoes",
+    "brand": "adidas",
+    "name": "adidas Stabil 16 Indoor Handball Shoes",
+    "why_we_recommend": "Stabil indoor shoes built for handball pivots, with a court sole and Boost cushioning.",
+    "listings": {
+      "de": {
+        "asin": "B0G39QMT1F"
+      },
+      "es": {
+        "asin": "B0DHVQYCTD"
+      },
+      "it": {
+        "asin": "B0DHVR9H5X"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-stabil-16-women",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Women's indoor shoes",
+    "brand": "adidas",
+    "name": "adidas Women's Stabil 16 Indoor Shoes",
+    "why_we_recommend": "Women's Stabil indoor shoes with a non-marking sole for handball and other indoor court play.",
+    "aleks": true,
+    "listings": {
+      "fr": {
+        "asin": "B0D6SFBS81"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-ignition",
+    "sport": "nfl",
+    "category": "Balls",
+    "subCategory": "Official size football",
+    "brand": "Wilson",
+    "name": "Wilson NFL Ignition Pro Eco Football",
+    "why_we_recommend": "An official-size NFL football for recreational throws and catch practice.",
+    "listings": {
+      "uk": {
+        "asin": "B0FMS6B551"
+      },
+      "de": {
+        "asin": "B0FMS6B551"
+      }
+    }
+  },
+  {
+    "id": "nfl-prot-gelmax",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Mouthguard",
+    "brand": "Shock Doctor",
+    "name": "Shock Doctor Gel Max Mouthguard",
+    "why_we_recommend": "A boil-and-bite mouthguard listed for American football and other contact sports.",
+    "listings": {
+      "uk": {
+        "asin": "B008SRZMP0"
+      }
+    }
+  },
+  {
+    "id": "cfl-prot-gelmax",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Mouthguard",
+    "brand": "Shock Doctor",
+    "name": "Shock Doctor Gel Max Mouthguard",
+    "why_we_recommend": "A boil-and-bite mouthguard listed for football and other contact sports.",
+    "listings": {
+      "uk": {
+        "asin": "B008SRZMP0"
+      }
+    }
   }
 ]
