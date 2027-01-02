@@ -1,15 +1,23 @@
 import Link from "next/link";
 import { getDictionary } from "@/lib/i18n";
 import { localizedHref, type Locale } from "@/lib/i18n/config";
-import { aleksSportsNav, familySites, nav, sportsNav } from "@/lib/site";
+import { aleksSportsNav, familySites, fitnessNav, nav, sportsNav } from "@/lib/site";
 
 const navKeys = {
   "/": "home",
   "/shop": "shop",
+  "/sports": "sports",
+  "/fitness": "fitness",
+  "/running": "running",
+  "/training": "training",
   "/hockey": "hockey",
   "/cfl": "cfl",
   "/nfl": "nfl",
   "/lacrosse": "lacrosse",
+  "/handball": "handball",
+  "/rugby": "rugby",
+  "/padel": "padel",
+  "/pickleball": "pickleball",
   "/video": "video",
   "/tips": "tips",
   "/brief": "brief",
@@ -41,6 +49,11 @@ export function Footer({ locale }: { locale: Locale }) {
               {item.label}
             </Link>
           ))}
+          {fitnessNav.map((item) => (
+            <Link key={item.href} href={item.href}>
+              {item.label}
+            </Link>
+          ))}
           {aleksSportsNav.map((item) => (
             <Link key={item.href} href={item.href}>
               Aleks {item.label}
@@ -49,7 +62,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </nav>
         <div className="footer-note">
           <p>{dict.amazonDisclosure}</p>
-          <p>NikoDynamo is not affiliated with the NHL, CFL, NFL, NLL, or PLL. League and team names are used only to describe fan-gear categories.</p>
+          <p>NikoDynamo is not affiliated with the NHL, CFL, NFL, NLL, PLL, IHF, EHF, World Rugby, Premier Padel, Garmin, or Google/Fitbit. League, team, and brand names are used only to describe gear categories.</p>
         </div>
       </div>
       <div className="wrap footer-sites">

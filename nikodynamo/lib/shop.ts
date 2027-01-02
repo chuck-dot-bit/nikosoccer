@@ -40,6 +40,7 @@ export type ShopProduct = {
   name: string;
   why_we_recommend: string;
   aleks?: boolean;
+  bestSeller?: boolean;
   listings: Partial<Record<ShopMarketplaceId, ShopListing>>;
 };
 
@@ -51,6 +52,7 @@ export type ShopCard = {
   name: string;
   why_we_recommend: string;
   aleks?: boolean;
+  bestSeller?: boolean;
   href: string;
   youth: boolean;
 };
@@ -129,14 +131,27 @@ export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
       name: product.name,
       why_we_recommend: product.why_we_recommend,
       aleks: Boolean(product.aleks),
+      bestSeller: Boolean(product.bestSeller),
       href: amazonShopHref(marketplaceId, listing.asin),
       youth: Boolean(listing.youth),
     });
   }
-  return cards;
+  return leadWithFootwear(cards);
 }
 
-export const sportShopIds = ["hockey", "cfl", "nfl", "lacrosse"] as const;
+export const sportShopIds = [
+  "hockey",
+  "cfl",
+  "nfl",
+  "lacrosse",
+  "handball",
+  "rugby",
+  "padel",
+  "pickleball",
+  "training",
+  "fitness",
+  "running",
+] as const;
 export type SportShopId = (typeof sportShopIds)[number];
 
 export type SportProduct = {
@@ -149,6 +164,7 @@ export type SportProduct = {
   why_we_recommend: string;
   aleks?: boolean;
   aleksSports?: SportShopId[];
+  bestSeller?: boolean;
   listings: Partial<Record<ShopMarketplaceId, ShopListing>>;
 };
 
@@ -156,6 +172,17 @@ export const sportCatalog = sportCatalogJson as SportProduct[];
 
 function sportProductMatches(product: SportProduct, sport: SportShopId, audience: "all" | "aleks"): boolean {
   if (audience === "aleks") {
+    if (
+      sport === "handball" ||
+      sport === "rugby" ||
+      sport === "padel" ||
+      sport === "pickleball" ||
+      sport === "training" ||
+      sport === "fitness" ||
+      sport === "running"
+    ) {
+      return product.sport === sport;
+    }
     if (!product.aleks) return false;
     if (sport === "hockey" || sport === "lacrosse") return product.sport === sport;
     return Boolean(product.aleksSports?.includes(sport));
@@ -191,11 +218,40 @@ export function sportCardsFor(
       name: product.name,
       why_we_recommend: product.why_we_recommend,
       aleks: Boolean(product.aleks),
+      bestSeller: Boolean(product.bestSeller),
       href: amazonShopHref(marketplaceId, listing.asin),
       youth: Boolean(listing.youth),
     });
   }
-  return cards;
+  return leadWithFootwear(cards);
+}
+
+const leadCategories = new Set([
+  "Court Shoes",
+  "Boots",
+  "Boots & Bags",
+  "Footwear",
+  "Walking Shoes",
+  "Running Shoes",
+  "Training Shoes",
+  "Cleats",
+  "Skates",
+  "Compression",
+  "Base Layers",
+  "Apparel",
+]);
+
+function leadWithFootwear(cards: ShopCard[]): ShopCard[] {
+  return cards
+    .map((card, index) => ({ card, index }))
+    .sort((a, b) => {
+      const aLead = leadCategories.has(a.card.category) ? 0 : 1;
+      const bLead = leadCategories.has(b.card.category) ? 0 : 1;
+      const aBest = a.card.bestSeller ? 0 : 1;
+      const bBest = b.card.bestSeller ? 0 : 1;
+      return aLead - bLead || aBest - bBest || a.index - b.index;
+    })
+    .map((entry) => entry.card);
 }
 
 const canadaTimeZones = new Set([

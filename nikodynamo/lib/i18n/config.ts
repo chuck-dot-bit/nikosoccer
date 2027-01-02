@@ -65,6 +65,20 @@ export const localizedCorePaths = [
   "/aleks/nfl/shop",
   "/lacrosse/shop",
   "/aleks/lacrosse/shop",
+  "/handball/shop",
+  "/aleks/handball/shop",
+  "/rugby/shop",
+  "/aleks/rugby/shop",
+  "/padel/shop",
+  "/aleks/padel/shop",
+  "/pickleball/shop",
+  "/aleks/pickleball/shop",
+  "/training/shop",
+  "/aleks/training/shop",
+  "/fitness/shop",
+  "/aleks/fitness/shop",
+  "/running/shop",
+  "/aleks/running/shop",
 ] as const;
 
 export type LocalizedCorePath = (typeof localizedCorePaths)[number];

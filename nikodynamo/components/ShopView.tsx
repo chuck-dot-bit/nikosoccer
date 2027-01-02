@@ -31,6 +31,48 @@ const sportCopy: Record<SportShopId, { title: string; lede: string; aleksTitle: 
     aleksTitle: "AleksDynamo Lacrosse",
     aleksLede: "Women's lacrosse sticks, goalie gloves, balls, bags, and training aids, plus women's lacrosse headgear and goggles. Choose a country, then open the matching Amazon listing.",
   },
+  handball: {
+    title: "Handball Shop",
+    lede: "Goalkeeper padding, shorts, court shoes, handballs, resin-free training balls, goals, and training aids. Handball goalkeepers do not wear gloves. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Handball",
+    aleksLede: "Women's and unisex handball shoes, resin-free balls, protective shorts, and training aids. Choose a country, then open the matching Amazon listing.",
+  },
+  rugby: {
+    title: "Rugby Shop",
+    lede: "Rugby balls, scrum caps, mouthguards, boots, and tackle bags. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Rugby",
+    aleksLede: "Women's and unisex rugby balls, scrum caps, mouthguards, boots, and training bags. Choose a country, then open the matching Amazon listing.",
+  },
+  padel: {
+    title: "Padel Shop",
+    lede: "Padel rackets, balls, court shoes, and bags. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Padel",
+    aleksLede: "Women's padel rackets and court shoes, plus unisex balls and bags. Choose a country, then open the matching Amazon listing.",
+  },
+  pickleball: {
+    title: "Pickleball Shop",
+    lede: "Pickleball paddles, balls, and court shoes for US and Canada play, plus other markets where the listing is verified. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Pickleball",
+    aleksLede: "Pickleball paddles, balls, and court shoes for women and mixed play. Choose a country, then open the matching Amazon listing.",
+  },
+  training: {
+    title: "Training & Recovery",
+    lede: "Backyard rebounders, shooting targets, foam rollers, and Garmin or Fitbit sport watches for youth and adult players and the parents who train with them. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Training & Recovery",
+    aleksLede: "Rebounders, recovery tools, and sport watches for athletes and training parents. Choose a country, then open the matching Amazon listing.",
+  },
+  fitness: {
+    title: "Fitness & Home Gym",
+    lede: "Walking pads, incline treadmills, vibration plates, rowing machines, resistance bands, kettlebells, yoga mats, and adjustable dumbbells for home training. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Fitness & Home Gym",
+    aleksLede: "Home-gym cardio, strength, and mobility gear for women and mixed households. Choose a country, then open the matching Amazon listing.",
+  },
+  running: {
+    title: "Walking & Running",
+    lede: "Walking shoes, running shoes, hydration, and reflective gear for daily walks and runs. Choose a country, then open the matching Amazon listing.",
+    aleksTitle: "AleksDynamo Walking & Running",
+    aleksLede: "Women's walking and running shoes, plus hydration and visibility gear. Choose a country, then open the matching Amazon listing.",
+  },
 };
 
 export function ShopView({
