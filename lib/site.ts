@@ -47,14 +47,25 @@ export const playerStats = [
 
 export type Accomplishment = {
   year: string;
-  side: "School" | "Club";
+  yearKey?: "fall2026";
+  side: "School" | "Club" | "Community" | "Officiating";
   title: string;
+  titleKey?: "u10Keepers" | "entryReferee";
   mark?: "Gold Medal" | "Silver Medal" | "Nationals";
   team?: string;
   detail?: string;
+  detailKey?: "volunteer" | "referee";
 };
 
 export const accomplishments: Accomplishment[] = [
+  {
+    year: "2026 (Fall)",
+    yearKey: "fall2026",
+    side: "Community",
+    title: "ICSF U10 Academy Keepers",
+    titleKey: "u10Keepers",
+    detailKey: "volunteer",
+  },
   {
     year: "2026",
     side: "School",
@@ -111,6 +122,13 @@ export const accomplishments: Accomplishment[] = [
     title: "BC U16 Provincial A-Cup",
     mark: "Silver Medal",
     team: "ICSF Columbus Roma",
+  },
+  {
+    year: "2024",
+    side: "Officiating",
+    title: "BC Soccer / Canada Soccer Entry Level Referee",
+    titleKey: "entryReferee",
+    detailKey: "referee",
   },
 ];
 

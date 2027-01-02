@@ -94,10 +94,17 @@ export type Dictionary = {
     badgeCaption: string;
     school: string;
     club: string;
+    community: string;
+    officiating: string;
     gold: string;
     silver: string;
     nationals: string;
     shootoutDetail: string;
+    fall2026: string;
+    u10Keepers: string;
+    volunteerDetail: string;
+    entryReferee: string;
+    refereeDetail: string;
   };
   notFound: {
     title: string;

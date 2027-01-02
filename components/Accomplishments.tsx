@@ -24,7 +24,14 @@ export function Accomplishments({ locale = "en" }: { locale?: Locale }) {
       </figure>
       <ol className="results">
         {accomplishments.map((item) => {
-          const side = item.side === "School" ? copy.school : copy.club;
+          const side =
+            item.side === "School"
+              ? copy.school
+              : item.side === "Club"
+                ? copy.club
+                : item.side === "Community"
+                  ? copy.community
+                  : copy.officiating;
           const mark =
             item.mark === "Gold Medal"
               ? copy.gold
@@ -33,17 +40,30 @@ export function Accomplishments({ locale = "en" }: { locale?: Locale }) {
                 : item.mark === "Nationals"
                   ? copy.nationals
                   : null;
-          const detail = item.detail ? copy.shootoutDetail : null;
+          const detail = item.detailKey
+            ? item.detailKey === "volunteer"
+              ? copy.volunteerDetail
+              : copy.refereeDetail
+            : item.detail
+              ? copy.shootoutDetail
+              : null;
+          const year = item.yearKey === "fall2026" ? copy.fall2026 : item.year;
+          const title =
+            item.titleKey === "u10Keepers"
+              ? copy.u10Keepers
+              : item.titleKey === "entryReferee"
+                ? copy.entryReferee
+                : item.title;
 
           return (
             <li key={`${item.year}-${item.title}`}>
-              <p className="year">{item.year}</p>
+              <p className="year">{year}</p>
               <div>
                 <p className="side">
                   {side}
                   {item.team ? <span className="sr">, {item.team}</span> : null}
                 </p>
-                <h3>{item.title}</h3>
+                <h3>{title}</h3>
                 {mark ? (
                   <p className={item.mark === "Silver Medal" ? "medal silver" : "medal"}>{mark}</p>
                 ) : null}
