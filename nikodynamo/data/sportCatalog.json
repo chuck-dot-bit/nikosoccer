@@ -2454,6 +2454,12 @@
     "listings": {
       "us": {
         "asin": "B0DNTTDKKB"
+      },
+      "uk": {
+        "asin": "B0DNTTDKKB"
+      },
+      "es": {
+        "asin": "B0DNTTDKKB"
       }
     },
     "why_we_recommend": "A beginner HEAD padel racket with a teardrop head, fiberglass face, and a large sweet spot."
@@ -2606,6 +2612,9 @@
       },
       "it": {
         "asin": "B07L9WLKZQ"
+      },
+      "ca": {
+        "asin": "B07L9WLKZQ"
       }
     }
   },
@@ -2755,6 +2764,9 @@
     "listings": {
       "us": {
         "asin": "B0040EGNIU"
+      },
+      "ca": {
+        "asin": "B0040EGNIU"
       }
     }
   },
@@ -2814,6 +2826,9 @@
     "listings": {
       "us": {
         "asin": "B0B5FCYMFD"
+      },
+      "ca": {
+        "asin": "B0B75RC9C3"
       }
     }
   },
@@ -2869,7 +2884,7 @@
     "why_we_recommend": "A fiberglass pickleball paddle for beginner and progressing players.",
     "listings": {
       "us": {
-        "asin": "B0DP3NCJJ6"
+        "asin": "B0DP3M36XB"
       }
     }
   },
@@ -2939,6 +2954,9 @@
     "why_we_recommend": "A doorway pull-up bar for home upper-body work, with no screws required.",
     "listings": {
       "us": {
+        "asin": "B08MY13HYC"
+      },
+      "ca": {
         "asin": "B08MY13HYC"
       }
     }
@@ -3105,6 +3123,190 @@
     "listings": {
       "uk": {
         "asin": "B008SRZMP0"
+      }
+    }
+  },
+  {
+    "id": "fit-walkpad-yagud-ca",
+    "sport": "fitness",
+    "category": "Walking Pads",
+    "subCategory": "Incline walking pad",
+    "brand": "Yagud",
+    "name": "Yagud Walking Pad with Incline and Handle Bar",
+    "why_we_recommend": "A compact walking pad with a handle bar and incline for home walking sessions.",
+    "listings": {
+      "ca": {
+        "asin": "B0GDDWCLYV"
+      }
+    }
+  },
+  {
+    "id": "fit-jumprope-blukar-ca",
+    "sport": "fitness",
+    "category": "Jump Ropes",
+    "subCategory": "Speed rope",
+    "brand": "Blukar",
+    "name": "Blukar Speed Jump Rope",
+    "why_we_recommend": "An adjustable speed rope for conditioning, warm-ups, and home cardio.",
+    "listings": {
+      "ca": {
+        "asin": "B08CRVG7BB"
+      }
+    }
+  },
+  {
+    "id": "train-roller-basics-ca",
+    "sport": "training",
+    "category": "Foam Rollers",
+    "subCategory": "High-density roller",
+    "brand": "Amazon Basics",
+    "name": "Amazon Basics High-Density Round Foam Roller",
+    "why_we_recommend": "A firm foam roller for post-training mobility and muscle recovery.",
+    "listings": {
+      "ca": {
+        "asin": "B00XM2MXK8"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-women-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Women's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Women's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for daily runs and long walks.",
+    "aleks": true,
+    "listings": {
+      "ca": {
+        "asin": "B0FP7HCCZR"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for road running and everyday walking.",
+    "listings": {
+      "us": {
+        "asin": "B0FP79CF8D"
+      }
+    }
+  },
+  {
+    "id": "pb-shoes-adidas-court2-ca",
+    "sport": "pickleball",
+    "category": "Court Shoes",
+    "subCategory": "Men's pickleball shoes",
+    "brand": "adidas",
+    "name": "adidas Men's Court Pickleball 2",
+    "why_we_recommend": "Court shoes built for pickleball stops, pivots, and lateral movement.",
+    "listings": {
+      "ca": {
+        "asin": "B0FW5426CX"
+      }
+    }
+  },
+  {
+    "id": "pb-shoes-asics-rocket12-ca",
+    "sport": "pickleball",
+    "category": "Court Shoes",
+    "subCategory": "Men's court shoes",
+    "brand": "ASICS",
+    "name": "ASICS Men's Gel-Rocket 12 Court Shoes",
+    "why_we_recommend": "Indoor court shoes with a stable base for pickleball and other court sports.",
+    "listings": {
+      "ca": {
+        "asin": "B0DPLRLLGH"
+      }
+    }
+  },
+  {
+    "id": "pb-shoes-asics-rocket12-women-ca",
+    "sport": "pickleball",
+    "category": "Court Shoes",
+    "subCategory": "Women's court shoes",
+    "brand": "ASICS",
+    "name": "ASICS Women's Gel-Rocket 12 Court Shoes",
+    "why_we_recommend": "Women's court shoes with cushioning and lateral support for pickleball.",
+    "aleks": true,
+    "listings": {
+      "ca": {
+        "asin": "B0DPLPNVCB"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-head-elite-ca",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Fiberglass paddle",
+    "brand": "HEAD",
+    "name": "HEAD Extreme Elite Pickleball Paddle",
+    "why_we_recommend": "A lightweight fiberglass paddle for players learning control and placement.",
+    "listings": {
+      "ca": {
+        "asin": "B0BT1ZK2KH"
+      }
+    }
+  },
+  {
+    "id": "pb-balls-franklin-x40-us",
+    "sport": "pickleball",
+    "category": "Balls",
+    "subCategory": "Outdoor pickleballs",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports X-40 Outdoor Pickleballs",
+    "why_we_recommend": "Outdoor pickleballs used widely for recreational and tournament play.",
+    "listings": {
+      "us": {
+        "asin": "B06XTW1BND"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-evo-speed-ca",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Evo Speed Padel Racket",
+    "why_we_recommend": "A beginner HEAD padel racket with a teardrop head and a large sweet spot.",
+    "listings": {
+      "ca": {
+        "asin": "B0DNTX75F2"
+      }
+    }
+  },
+  {
+    "id": "hb-resin-select-ca",
+    "sport": "handball",
+    "category": "Grip & Care",
+    "subCategory": "Resin spray",
+    "brand": "Select",
+    "name": "Select Handball Resin Spray, 100 ml",
+    "why_we_recommend": "A handball resin spray for grip on match and training balls.",
+    "listings": {
+      "ca": {
+        "asin": "B002STO7T6"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-kempa-synergy-de",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Match and training ball",
+    "brand": "Kempa",
+    "name": "Kempa Spectrum Synergy Pro Handball",
+    "why_we_recommend": "A Kempa match and training ball with a grippy surface for resin play.",
+    "listings": {
+      "de": {
+        "asin": "B0BS19Q6QH"
       }
     }
   }
