@@ -2460,6 +2460,9 @@
       },
       "es": {
         "asin": "B0DNTTDKKB"
+      },
+      "de": {
+        "asin": "B0DNTTDKKB"
       }
     },
     "why_we_recommend": "A beginner HEAD padel racket with a teardrop head, fiberglass face, and a large sweet spot."
@@ -2766,6 +2769,21 @@
         "asin": "B0040EGNIU"
       },
       "ca": {
+        "asin": "B0040EGNIU"
+      },
+      "uk": {
+        "asin": "B0040EGNIU"
+      },
+      "de": {
+        "asin": "B0040EGNIU"
+      },
+      "fr": {
+        "asin": "B0040EGNIU"
+      },
+      "es": {
+        "asin": "B0040EGNIU"
+      },
+      "it": {
         "asin": "B0040EGNIU"
       }
     }
@@ -3151,6 +3169,21 @@
     "listings": {
       "ca": {
         "asin": "B08CRVG7BB"
+      },
+      "uk": {
+        "asin": "B08CRVG7BB"
+      },
+      "de": {
+        "asin": "B08CRVG7BB"
+      },
+      "fr": {
+        "asin": "B08CRVG7BB"
+      },
+      "es": {
+        "asin": "B08CRVG7BB"
+      },
+      "it": {
+        "asin": "B08QRJZFVP"
       }
     }
   },
@@ -3307,6 +3340,1796 @@
     "listings": {
       "de": {
         "asin": "B0BS19Q6QH"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-asics-task3-ca",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Men's handball shoes",
+    "brand": "ASICS",
+    "name": "ASICS Men's Gel-Task 3 Handball Shoe",
+    "why_we_recommend": "Indoor handball shoes with a stable court base for cuts, jumps, and landings.",
+    "listings": {
+      "ca": {
+        "asin": "B07KDLBHZL"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "hb-shoes-spezial-ca",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Handball Spezial shoes",
+    "brand": "adidas",
+    "name": "adidas Men's Handball Spezial",
+    "why_we_recommend": "adidas Handball Spezial shoes with a gum sole for court sessions and everyday wear.",
+    "listings": {
+      "ca": {
+        "asin": "B0D7J6C4GH"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "hb-ball-molten-h3-ca",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Official match ball",
+    "brand": "Molten",
+    "name": "Molten H3A5000-YB Handball",
+    "why_we_recommend": "The Molten Elite handball, listed as an official IHF ball with a synthetic leather cover.",
+    "listings": {
+      "ca": {
+        "asin": "B0GVGNZ6ZF"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-gamma-ca",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Select",
+    "name": "Select Gamma v23 Handball",
+    "why_we_recommend": "A Select training handball with grip for resin or resin-free play.",
+    "listings": {
+      "ca": {
+        "asin": "B0D87DBBTS"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-erima-magic-ca",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Resin-free training ball",
+    "brand": "Erima",
+    "name": "Erima Magic White Training Handball",
+    "why_we_recommend": "A resin-free training handball with a grippy PU surface for indoor halls.",
+    "listings": {
+      "ca": {
+        "asin": "B0DQ53JJ5M"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-mikasa-ca",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "IHF test ball",
+    "brand": "Mikasa",
+    "name": "Mikasa HB350B Handball",
+    "why_we_recommend": "An IHF-approved Mikasa handball with a soft feel and improved grip.",
+    "listings": {
+      "ca": {
+        "asin": "B0CBC6PVMM"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-mitre-ca",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Training handball",
+    "brand": "Mitre",
+    "name": "Mitre Handball",
+    "why_we_recommend": "A durable Mitre training handball for all levels and age groups.",
+    "listings": {
+      "ca": {
+        "asin": "B0DJQ1Y5RV"
+      }
+    }
+  },
+  {
+    "id": "hb-prot-rehband-ca",
+    "sport": "handball",
+    "category": "Protective Gear",
+    "subCategory": "Knee pads",
+    "brand": "Rehband",
+    "name": "Rehband Knee Pads for Handball and Indoor Sports",
+    "why_we_recommend": "Padded knee sleeves built for handball landings and indoor court contact.",
+    "listings": {
+      "ca": {
+        "asin": "B0BJL25DBX"
+      }
+    }
+  },
+  {
+    "id": "hb-goal-forza-ca",
+    "sport": "handball",
+    "category": "Goals & Training",
+    "subCategory": "Portable handball goal",
+    "brand": "FORZA",
+    "name": "FORZA ProFlex Handball Goal",
+    "why_we_recommend": "A portable regulation handball goal with net and carry bag for indoor or outdoor sessions.",
+    "listings": {
+      "ca": {
+        "asin": "B08GKSXQ23"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-kakari-ca",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft-ground rugby boots",
+    "brand": "adidas",
+    "name": "adidas Kakari Soft Ground Rugby Boots",
+    "why_we_recommend": "adidas soft-ground rugby boots with multi-directional traction for wet pitches.",
+    "listings": {
+      "ca": {
+        "asin": "B0CN27XJ3V"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-phoenix-raze-ca",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft-ground rugby boots",
+    "brand": "Canterbury",
+    "name": "Canterbury Phoenix Raze Soft Ground Rugby Boots",
+    "why_we_recommend": "Canterbury soft-ground boots with metal studs for grip through contact and kicking.",
+    "listings": {
+      "ca": {
+        "asin": "B09XJBVKZQ"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-ball-gtr4000-black-ca",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Gilbert",
+    "name": "Gilbert G-TR4000 Rugby Ball",
+    "why_we_recommend": "A Gilbert training ball with triangular grip for handling in wet or dry conditions.",
+    "listings": {
+      "ca": {
+        "asin": "B0BGW2BZ7J"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-ball-gtr4000-navy-ca",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Gilbert",
+    "name": "Gilbert G-TR4000 Training Ball, Navy",
+    "why_we_recommend": "A Gilbert G-TR4000 trainer with Hydratec water resistance for regular practice.",
+    "listings": {
+      "ca": {
+        "asin": "B01H0FVSAI"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-cap-xp250-ca",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Gilbert",
+    "name": "Gilbert XP 250 Rugby Headguard",
+    "why_we_recommend": "A Gilbert headguard with hex padding and hollow ear sections for match communication.",
+    "listings": {
+      "ca": {
+        "asin": "B0DK73N5YQ"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-canterbury-core-ca",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Canterbury",
+    "name": "Canterbury Core Headguard",
+    "why_we_recommend": "A Canterbury scrum cap with EVA foam padding and a World Rugby approved build.",
+    "listings": {
+      "ca": {
+        "asin": "B09XJ8PPK2"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-canterbury-raze-ca",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Canterbury",
+    "name": "Canterbury Raze Headguard",
+    "why_we_recommend": "A Canterbury Raze headguard with 360 padding and a release chin strap.",
+    "listings": {
+      "ca": {
+        "asin": "B0GHRSW7KY"
+      }
+    }
+  },
+  {
+    "id": "rg-mouth-gelmax-ca",
+    "sport": "rugby",
+    "category": "Mouthguards",
+    "subCategory": "Boil-and-bite mouthguard",
+    "brand": "Shock Doctor",
+    "name": "Shock Doctor Gel Max Mouthguard",
+    "why_we_recommend": "A boil-and-bite mouthguard listed for rugby and other contact sports.",
+    "listings": {
+      "ca": {
+        "asin": "B008SRZMP0"
+      }
+    }
+  },
+  {
+    "id": "rg-mouth-opro-ca",
+    "sport": "rugby",
+    "category": "Mouthguards",
+    "subCategory": "Self-fit mouthguard",
+    "brand": "OPRO",
+    "name": "OPRO Silver Level Sports Mouthguard",
+    "why_we_recommend": "A self-fit OPRO mouthguard listed for rugby, hockey, and other contact sports.",
+    "listings": {
+      "ca": {
+        "asin": "B09PLMRC2M"
+      }
+    }
+  },
+  {
+    "id": "rg-pad-forza-ca",
+    "sport": "rugby",
+    "category": "Training Gear",
+    "subCategory": "Tackle pad",
+    "brand": "FORZA",
+    "name": "FORZA Body Rugby Tackle Pad",
+    "why_we_recommend": "A hands-free rugby tackle pad for contact drills and tackling technique.",
+    "listings": {
+      "ca": {
+        "asin": "B0GYG2GD9G"
+      }
+    }
+  },
+  {
+    "id": "pd-shoes-wilson-rush-ca",
+    "sport": "padel",
+    "category": "Court Shoes",
+    "subCategory": "Men's padel shoes",
+    "brand": "Wilson",
+    "name": "Wilson Men's Rush Pro 5 Padel Shoes",
+    "why_we_recommend": "Padel court shoes with lateral support for slides, stops, and quick changes of direction.",
+    "listings": {
+      "ca": {
+        "asin": "B0FW84P2N9"
+      }
+    }
+  },
+  {
+    "id": "pd-shoes-adidas-courtquick-ca",
+    "sport": "padel",
+    "category": "Court Shoes",
+    "subCategory": "Men's padel shoes",
+    "brand": "adidas",
+    "name": "adidas Men's Courtquick Padel Shoes",
+    "why_we_recommend": "adidas padel shoes with a grippy outsole and cushioning for fast court movement.",
+    "listings": {
+      "ca": {
+        "asin": "B0F1X4FQKD"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-vibe-ca",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Vibe Padel Racket",
+    "why_we_recommend": "A lightweight HEAD padel racket for beginners building control and placement.",
+    "listings": {
+      "ca": {
+        "asin": "B0DQKM6GGN"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-bullpadel-vertex-ca",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Advanced padel racket",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Vertex 04 Hybrid 25",
+    "why_we_recommend": "A Bullpadel hybrid racket with a round head for players who want control and power.",
+    "listings": {
+      "ca": {
+        "asin": "B0DHYLB2GB"
+      }
+    }
+  },
+  {
+    "id": "pd-balls-adidas-speedrx-ca",
+    "sport": "padel",
+    "category": "Balls",
+    "subCategory": "Padel balls",
+    "brand": "adidas",
+    "name": "adidas Padel Speed Rx Balls",
+    "why_we_recommend": "adidas Speed Rx padel balls for match play and practice.",
+    "listings": {
+      "ca": {
+        "asin": "B0C4PCH5KR"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pd-grip-wilson-ca",
+    "sport": "padel",
+    "category": "Grips",
+    "subCategory": "Overgrip 3-pack",
+    "brand": "Wilson",
+    "name": "Wilson Padel Pro Overgrip 3-Pack",
+    "why_we_recommend": "Wilson padel overgrips for a fresh, tacky handle through long sessions.",
+    "listings": {
+      "ca": {
+        "asin": "B09MWK1G13"
+      }
+    }
+  },
+  {
+    "id": "pb-shoes-asics-renma-ca",
+    "sport": "pickleball",
+    "category": "Court Shoes",
+    "subCategory": "Men's pickleball shoes",
+    "brand": "ASICS",
+    "name": "ASICS Men's Gel-Renma 2 Pickleball Shoes",
+    "why_we_recommend": "Pickleball court shoes with gel cushioning and lateral stability.",
+    "listings": {
+      "ca": {
+        "asin": "B0G4X1SZTV"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-joola-perseus-ca",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Carbon pickleball paddle",
+    "brand": "JOOLA",
+    "name": "JOOLA Perseus Heat Vision 16mm Pickleball Paddle",
+    "why_we_recommend": "A JOOLA carbon paddle with a textured face for spin, control, and tournament play.",
+    "listings": {
+      "ca": {
+        "asin": "B0FW7MHSK1"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-selkirk-neo-ca",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Beginner paddle set",
+    "brand": "Selkirk",
+    "name": "Selkirk SLK Neo Pickleball Paddle Set of 2",
+    "why_we_recommend": "A Selkirk starter set with two fiberglass paddles and a forgiving sweet spot.",
+    "listings": {
+      "ca": {
+        "asin": "B0DG48FB8D"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pb-balls-franklin-x40-ca",
+    "sport": "pickleball",
+    "category": "Balls",
+    "subCategory": "Outdoor pickleballs",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports X-40 Outdoor Pickleballs, 12 Pack",
+    "why_we_recommend": "USA Pickleball approved outdoor balls used for recreational and tournament play.",
+    "listings": {
+      "ca": {
+        "asin": "B07XN65XRM"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "train-ladder-sklz-ca",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Agility ladder",
+    "brand": "SKLZ",
+    "name": "SKLZ Quick Ladder",
+    "why_we_recommend": "A flat-rung agility ladder for footwork, acceleration, and change of direction.",
+    "listings": {
+      "ca": {
+        "asin": "B002CLM300"
+      }
+    }
+  },
+  {
+    "id": "train-goal-sklz-ca",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Portable goal",
+    "brand": "SKLZ",
+    "name": "SKLZ Quickster Portable Soccer Goal",
+    "why_we_recommend": "A portable goal for backyard shooting, passing, and finishing practice.",
+    "listings": {
+      "ca": {
+        "asin": "B07HHWVG7Q"
+      }
+    }
+  },
+  {
+    "id": "train-roller-grid13-ca",
+    "sport": "training",
+    "category": "Foam Rollers",
+    "subCategory": "13-inch roller",
+    "brand": "TriggerPoint",
+    "name": "TriggerPoint GRID Foam Roller, 13-Inch",
+    "why_we_recommend": "A compact GRID roller for post-training mobility and muscle recovery.",
+    "listings": {
+      "ca": {
+        "asin": "B00DT15O3K"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "fit-tread-sunny-ca",
+    "sport": "fitness",
+    "category": "Walking Pads",
+    "subCategory": "Walking pad with handlebars",
+    "brand": "Sunny Health & Fitness",
+    "name": "Sunny Health & Fitness Treadpad Slim Walking Pad",
+    "why_we_recommend": "A slim walking pad with handlebars for home walking and light cardio.",
+    "listings": {
+      "ca": {
+        "asin": "B0BL87NV8J"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-road-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for road running and everyday walking.",
+    "listings": {
+      "ca": {
+        "asin": "B0FP75ZVW7"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "run-brooks-ghostmax3-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's max cushion",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost Max 3 Running and Walking Shoe",
+    "why_we_recommend": "A max-cushion Brooks shoe with a wide base for running and long walks.",
+    "listings": {
+      "ca": {
+        "asin": "B0F9MFTD3H"
+      }
+    }
+  },
+  {
+    "id": "run-belt-voyager-ca",
+    "sport": "running",
+    "category": "Hydration",
+    "subCategory": "Running belt",
+    "brand": "World Voyager",
+    "name": "World Voyager No-Bounce Hydration Belt",
+    "why_we_recommend": "A no-bounce running belt with bottle pockets, a phone sleeve, and reflective details.",
+    "listings": {
+      "ca": {
+        "asin": "B017QIVCIC"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-women-road-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Women's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Women's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for daily runs and long walks.",
+    "listings": {
+      "ca": {
+        "asin": "B0FP7MZ3QS"
+      }
+    },
+    "aleks": true,
+    "bestSeller": true
+  },
+  {
+    "id": "run-nb-1080v15-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's cushioned",
+    "brand": "New Balance",
+    "name": "New Balance Men's Fresh Foam X 1080 v15",
+    "why_we_recommend": "A cushioned daily trainer for road running and high-mileage walking.",
+    "listings": {
+      "ca": {
+        "asin": "B0F4LQKC3L"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-kempa-winglite-us",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Handball shoes",
+    "brand": "Kempa",
+    "name": "Kempa Wing Lite 2.0 Handball Shoes",
+    "why_we_recommend": "Kempa indoor handball shoes with a Michelin outsole for grip on hall floors.",
+    "listings": {
+      "us": {
+        "asin": "B0GPD42RLF"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-molten-h2-us",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Official match ball",
+    "brand": "Molten",
+    "name": "Molten H2A5000-YB Handball",
+    "why_we_recommend": "A Molten IHF handball for match and training play.",
+    "listings": {
+      "us": {
+        "asin": "B0H75VZZSD"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-phantom-us",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Resin-free training ball",
+    "brand": "Select",
+    "name": "Select Phantom DB v25 Handball",
+    "why_we_recommend": "A Select resin-free training handball with a grippy, abrasion-resistant surface.",
+    "listings": {
+      "us": {
+        "asin": "B0DVLS37BC"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-molten-d60-us",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Resin-free handball",
+    "brand": "Molten",
+    "name": "Molten D60 Resin-Free Handball",
+    "why_we_recommend": "An IHF-approved Molten handball designed for grip without resin.",
+    "listings": {
+      "us": {
+        "asin": "B085PQVND5"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-lightgrippy-us",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Youth training ball",
+    "brand": "Select",
+    "name": "Select Light Grippy Handball",
+    "why_we_recommend": "A softer Select handball for youth training and children's matches.",
+    "listings": {
+      "us": {
+        "asin": "B0CWQNRVVX"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-phoenix-raze-us",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft-ground rugby boots",
+    "brand": "Canterbury",
+    "name": "Canterbury Phoenix Raze Soft Ground Rugby Boots",
+    "why_we_recommend": "Canterbury soft-ground boots with metal studs for grip through contact and kicking.",
+    "listings": {
+      "us": {
+        "asin": "B09XJ7BPKV"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-ball-axv-us",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Gilbert",
+    "name": "Gilbert WRS A-XV Training Rugby Ball",
+    "why_we_recommend": "The Gilbert A-XV training ball, a durable club ball for practice and matches.",
+    "listings": {
+      "us": {
+        "asin": "B00CONENMW"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-ball-gtr4000-us",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Gilbert",
+    "name": "Gilbert G-TR4000 Rugby Training Ball",
+    "why_we_recommend": "A Gilbert G-TR4000 trainer with triangular grip for handling in wet or dry conditions.",
+    "listings": {
+      "us": {
+        "asin": "B01FG07OCU"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-cap-falcon200-us",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Gilbert",
+    "name": "Gilbert Falcon 200 Rugby Scrum Cap",
+    "why_we_recommend": "A World Rugby approved Gilbert scrum cap with hex padding and hollow ear sections.",
+    "listings": {
+      "us": {
+        "asin": "B07WLMR5JK"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-xp250-us-alt",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Gilbert",
+    "name": "Gilbert XP 250 Rugby Headguard",
+    "why_we_recommend": "A Gilbert XP 250 headguard with hex padding and an adjustable lace fit.",
+    "listings": {
+      "us": {
+        "asin": "B0DK73KH4C"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-flash-us",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Flash Padel Racket",
+    "why_we_recommend": "A HEAD Flash padel racket with a forgiving teardrop head for newer players.",
+    "listings": {
+      "us": {
+        "asin": "B0CYZKSDLX"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pd-racket-head-evospeed-us",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Evo Speed Padel Racket",
+    "why_we_recommend": "A lightweight HEAD Evo Speed racket with a large sweet spot for learning padel.",
+    "listings": {
+      "us": {
+        "asin": "B0DNTX75F2"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pd-balls-adidas-speedrx-us",
+    "sport": "padel",
+    "category": "Balls",
+    "subCategory": "Padel balls",
+    "brand": "adidas",
+    "name": "adidas Padel Speed Rx Balls",
+    "why_we_recommend": "adidas Speed Rx padel balls for match play and practice.",
+    "listings": {
+      "us": {
+        "asin": "B0C4PCH5KR"
+      }
+    }
+  },
+  {
+    "id": "pb-shoes-adidas-court2-us",
+    "sport": "pickleball",
+    "category": "Court Shoes",
+    "subCategory": "Men's pickleball shoes",
+    "brand": "adidas",
+    "name": "adidas Men's Court Pickleball 2",
+    "why_we_recommend": "Court shoes built for pickleball stops, pivots, and lateral movement.",
+    "listings": {
+      "us": {
+        "asin": "B0FW52C961"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pb-shoes-selkirk-courtstrike-us",
+    "sport": "pickleball",
+    "category": "Court Shoes",
+    "subCategory": "Men's pickleball shoes",
+    "brand": "Selkirk",
+    "name": "Selkirk CourtStrike 3.0 Pro Pickleball Shoes",
+    "why_we_recommend": "Selkirk court shoes with a 4-way grip outsole for pickleball movement.",
+    "listings": {
+      "us": {
+        "asin": "B0GYT9BFVC"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pb-paddle-selkirk-neo-us",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Beginner paddle set",
+    "brand": "Selkirk",
+    "name": "Selkirk SLK Neo Pickleball Paddle Set of 2",
+    "why_we_recommend": "A Selkirk starter set with two paddles, balls, and a carry bag.",
+    "listings": {
+      "us": {
+        "asin": "B0DG48FB8D"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pb-paddle-joola-essentials-us",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Beginner paddle set",
+    "brand": "JOOLA",
+    "name": "JOOLA Essentials Pickleball Paddle Set of 2",
+    "why_we_recommend": "A JOOLA starter set with two fiberglass paddles, balls, and a bag.",
+    "listings": {
+      "us": {
+        "asin": "B09VCT9DMZ"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "run-brooks-ghost18-black-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for road running and everyday walking.",
+    "listings": {
+      "us": {
+        "asin": "B0FP79W5FR"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "run-brooks-ghost18-women-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Women's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Women's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for daily runs and long walks.",
+    "listings": {
+      "us": {
+        "asin": "B0FP7BP17V"
+      }
+    },
+    "aleks": true,
+    "bestSeller": true
+  },
+  {
+    "id": "run-asics-nimbus28-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's cushioned",
+    "brand": "ASICS",
+    "name": "ASICS Men's Gel-Nimbus 28 Running Shoes",
+    "why_we_recommend": "A max-cushion ASICS shoe for road running and long walks.",
+    "listings": {
+      "us": {
+        "asin": "B0FV7164PT"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "run-nb-1080v15-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's cushioned",
+    "brand": "New Balance",
+    "name": "New Balance Men's Fresh Foam X 1080 v15",
+    "why_we_recommend": "A cushioned daily trainer for road running and high-mileage walking.",
+    "listings": {
+      "us": {
+        "asin": "B0F4MB24VS"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "hb-shoes-stabil16-women-uk",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Women's indoor court shoes",
+    "brand": "adidas",
+    "name": "adidas Stabil 16 Indoor Shoes",
+    "why_we_recommend": "adidas indoor court shoes with BOOST cushioning for handball stops and jumps.",
+    "listings": {
+      "uk": {
+        "asin": "B0DHVWFLK5"
+      }
+    },
+    "aleks": true
+  },
+  {
+    "id": "hb-ball-hummel-energizer-uk",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Match and training ball",
+    "brand": "hummel",
+    "name": "hummel hmlCLASSIC Energizer Handball",
+    "why_we_recommend": "A hummel handball with a structured surface for control in training and matches.",
+    "listings": {
+      "uk": {
+        "asin": "B0D5DBQRJR"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "hb-ball-erima-puregrip-uk",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Erima",
+    "name": "Erima Pure Grip Handball",
+    "why_we_recommend": "An Erima training handball that grips with or without resin.",
+    "listings": {
+      "uk": {
+        "asin": "B08VJBT6Y9"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "rg-boots-phoenix-genesis-uk",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft-ground rugby boots",
+    "brand": "Canterbury",
+    "name": "Canterbury Phoenix Genesis Soft Ground Rugby Boots",
+    "why_we_recommend": "Canterbury soft-ground boots with a six-stud outsole for traction at the breakdown.",
+    "listings": {
+      "uk": {
+        "asin": "B0CXMMGJTT"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-kempa-kourtfly-de",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Handball shoes",
+    "brand": "Kempa",
+    "name": "Kempa Kourtfly Three Handball Shoes",
+    "why_we_recommend": "Kempa indoor handball shoes with a grippy Michelin-developed outsole.",
+    "listings": {
+      "de": {
+        "asin": "B0F9PQ45P5"
+      }
+    },
+    "bestSeller": true
+  },
+  {
+    "id": "pb-paddle-head-radical-us",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Fiberglass paddle",
+    "brand": "HEAD",
+    "name": "HEAD Radical Elite Pickleball Paddle",
+    "why_we_recommend": "A lightweight HEAD fiberglass paddle with a larger sweet spot for club play.",
+    "bestSeller": true,
+    "listings": {
+      "us": {
+        "asin": "B07DD146GW"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-head-extreme-us",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Fiberglass paddle",
+    "brand": "HEAD",
+    "name": "HEAD Extreme Elite Pickleball Paddle",
+    "why_we_recommend": "A light HEAD paddle with a diamond shape for control and easy handling.",
+    "listings": {
+      "us": {
+        "asin": "B0B2DJGRC5"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-radical-evo-uk",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Radical Evo Padel Racket",
+    "why_we_recommend": "A light HEAD padel racket with a large sweet spot for players learning the game.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0DQKMHGJT"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-zephyr-uk",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Lightweight padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Zephyr UL Padel Racket",
+    "why_we_recommend": "A light HEAD padel racket with Graphene flex for comfortable all-court play.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0D18TSY4X"
+      }
+    }
+  },
+  {
+    "id": "pd-shoes-adidas-crazyquick-uk",
+    "sport": "padel",
+    "category": "Court Shoes",
+    "subCategory": "Men's padel shoes",
+    "brand": "adidas",
+    "name": "adidas Men's Crazyquick Boost Padel Shoes",
+    "why_we_recommend": "adidas padel shoes with BOOST cushioning and a grippy outsole for quick court movement.",
+    "listings": {
+      "uk": {
+        "asin": "B0FWKLQNQC"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-xp250-uk",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Gilbert",
+    "name": "Gilbert XP 250 Rugby Headguard",
+    "why_we_recommend": "A Gilbert XP 250 headguard with hex padding and hollow ear sections.",
+    "listings": {
+      "uk": {
+        "asin": "B0DJ3CWW4H"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-raze-de",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Canterbury",
+    "name": "Canterbury Raze Rugby Headguard",
+    "why_we_recommend": "A Canterbury Raze headguard with full coverage padding and a release chin strap.",
+    "bestSeller": true,
+    "listings": {
+      "de": {
+        "asin": "B09XJ7RLNM"
+      }
+    }
+  },
+  {
+    "id": "rg-ball-gtr4000-de",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Training ball",
+    "brand": "Gilbert",
+    "name": "Gilbert G-TR4000 Rugby Ball",
+    "why_we_recommend": "A Gilbert G-TR4000 training ball with triangular grip for handling practice.",
+    "bestSeller": true,
+    "listings": {
+      "de": {
+        "asin": "B076ZQ56PC"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-phantom-fr",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Resin-free training ball",
+    "brand": "Select",
+    "name": "Select Phantom v25 Handball",
+    "why_we_recommend": "A Select resin-free training handball with a grippy, balanced feel.",
+    "listings": {
+      "fr": {
+        "asin": "B0DVLQY5NN"
+      },
+      "es": {
+        "asin": "B0DVLTZZ43"
+      },
+      "it": {
+        "asin": "B0DVLTZZ43"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-kempa-synergy-fr",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Match and training ball",
+    "brand": "Kempa",
+    "name": "Kempa Spectrum Synergy Pro Handball",
+    "why_we_recommend": "A Kempa match and training ball with a grippy surface for resin play.",
+    "listings": {
+      "fr": {
+        "asin": "B0BS199B3Q"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-evo-es",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Evo Speed Padel Racket",
+    "why_we_recommend": "A beginner HEAD padel racket with a teardrop head and a large sweet spot.",
+    "bestSeller": true,
+    "listings": {
+      "es": {
+        "asin": "B0DNTTDKKB"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-stabil16-it",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Men's indoor court shoes",
+    "brand": "adidas",
+    "name": "adidas Stabil 16 Indoor Shoes",
+    "why_we_recommend": "adidas indoor court shoes with BOOST cushioning for handball stops and jumps.",
+    "listings": {
+      "it": {
+        "asin": "B0DHVTSPFG"
+      }
+    }
+  },
+  {
+    "id": "nfl-ball-supergrip-uk",
+    "sport": "nfl",
+    "category": "Footballs",
+    "subCategory": "Official size football",
+    "brand": "Wilson",
+    "name": "Wilson NFL Super Grip Football",
+    "why_we_recommend": "A Wilson NFL Super Grip football for throwing, catching, and practice.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0012SNLJG"
+      },
+      "de": {
+        "asin": "B0012SNLJG"
+      },
+      "fr": {
+        "asin": "B0012SNLJG"
+      },
+      "it": {
+        "asin": "B0012SNLJG"
+      },
+      "es": {
+        "asin": "B0012SNLJG"
+      }
+    }
+  },
+  {
+    "id": "cfl-ball-supergrip-uk",
+    "sport": "cfl",
+    "category": "Footballs",
+    "subCategory": "Official size football",
+    "brand": "Wilson",
+    "name": "Wilson NFL Super Grip Football",
+    "why_we_recommend": "A Wilson Super Grip football for throwing, catching, and practice.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0012SNLJG"
+      },
+      "de": {
+        "asin": "B0012SNLJG"
+      },
+      "fr": {
+        "asin": "B0012SNLJG"
+      },
+      "it": {
+        "asin": "B0012SNLJG"
+      },
+      "es": {
+        "asin": "B0012SNLJG"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghostmax4-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's max cushion",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost Max 4 Running and Walking Shoe",
+    "why_we_recommend": "A max-cushion Brooks shoe with a wide base for running and long walks.",
+    "listings": {
+      "ca": {
+        "asin": "B0GHCDZZBP"
+      }
+    }
+  },
+  {
+    "id": "run-asics-kayano33-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's support",
+    "brand": "ASICS",
+    "name": "ASICS Men's Gel-Kayano 33 Platinum Running Shoes",
+    "why_we_recommend": "A cushioned ASICS running shoe with support for road miles and daily walking.",
+    "listings": {
+      "ca": {
+        "asin": "B0H2JWF9Z6"
+      }
+    }
+  },
+  {
+    "id": "hb-prot-rehband-us",
+    "sport": "handball",
+    "category": "Protective Gear",
+    "subCategory": "Knee pads",
+    "brand": "Rehband",
+    "name": "Rehband PRN Original Knee Pad",
+    "why_we_recommend": "Padded knee protection developed for handball and indoor court sports.",
+    "listings": {
+      "us": {
+        "asin": "B0C33LGD7S"
+      }
+    }
+  },
+  {
+    "id": "pd-bag-wilson-us",
+    "sport": "padel",
+    "category": "Bags",
+    "subCategory": "Padel bag",
+    "brand": "Wilson",
+    "name": "Wilson Team Padel Bag",
+    "why_we_recommend": "A Wilson padel bag with room for rackets, shoes, and court gear.",
+    "listings": {
+      "us": {
+        "asin": "B0DX2L2PBT"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-uk",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Ghost 18 Running Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for road running and everyday walking.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0H3Q2ZDF1"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-de",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Ghost 18 Running Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for road running and everyday walking.",
+    "bestSeller": true,
+    "listings": {
+      "de": {
+        "asin": "B0FP7LQ87Z"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-fr",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's neutral",
+    "brand": "Brooks",
+    "name": "Brooks Ghost 18 Running Shoe",
+    "why_we_recommend": "A cushioned neutral shoe for road running and everyday walking.",
+    "bestSeller": true,
+    "listings": {
+      "fr": {
+        "asin": "B0FP7G5F49"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-joola-hyperion-uk",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Carbon pickleball paddle",
+    "brand": "JOOLA",
+    "name": "JOOLA Ben Johns Hyperion Pickleball Paddle",
+    "why_we_recommend": "A JOOLA carbon paddle with a high-grit face for spin and control.",
+    "listings": {
+      "uk": {
+        "asin": "B09VCRPMK8"
+      }
+    }
+  },
+  {
+    "id": "pb-pack-head-flash-de",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Starter set",
+    "brand": "HEAD",
+    "name": "HEAD Flash Pickleball Pack",
+    "why_we_recommend": "A HEAD starter pack with two paddles, balls, and a carry bag.",
+    "listings": {
+      "de": {
+        "asin": "B0B8B5VY3T"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-raze-fr",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Canterbury",
+    "name": "Canterbury Raze Rugby Headguard",
+    "why_we_recommend": "A Canterbury Raze headguard with full coverage padding and a release chin strap.",
+    "bestSeller": true,
+    "listings": {
+      "fr": {
+        "asin": "B09XJ7HV9R"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-core-es",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Canterbury",
+    "name": "Canterbury Core Headguard",
+    "why_we_recommend": "A Canterbury scrum cap with EVA foam padding and 360 coverage.",
+    "listings": {
+      "es": {
+        "asin": "B0BFMDRJHW"
+      }
+    }
+  },
+  {
+    "id": "rg-cap-raze-it",
+    "sport": "rugby",
+    "category": "Scrum Caps",
+    "subCategory": "World Rugby headguard",
+    "brand": "Canterbury",
+    "name": "Canterbury Raze Rugby Headguard",
+    "why_we_recommend": "A Canterbury Raze headguard that meets World Rugby specifications.",
+    "listings": {
+      "it": {
+        "asin": "B09XJ7JCVD"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-zephyr-it",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Lightweight padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Zephyr UL Padel Racket",
+    "why_we_recommend": "A light HEAD padel racket for comfortable beginner and intermediate play.",
+    "listings": {
+      "it": {
+        "asin": "B0D18TSY4X"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-adidas-rs15-uk",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft ground rugby boots",
+    "brand": "adidas",
+    "name": "adidas RS15 Soft Ground Rugby Boots",
+    "why_we_recommend": "adidas RS15 soft-ground rugby boots with removable studs for wet natural grass.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0FWKX4LYT"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-adidas-rs15-de",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft ground rugby boots",
+    "brand": "adidas",
+    "name": "adidas RS15 Soft Ground Rugby Boots",
+    "why_we_recommend": "adidas RS15 soft-ground rugby boots sold with an adidas AG offer for wet-pitch play.",
+    "bestSeller": true,
+    "listings": {
+      "de": {
+        "asin": "B0FWKWN6XT"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-adidas-rs15-es",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft ground rugby boots",
+    "brand": "adidas",
+    "name": "adidas RS15 Soft Ground Rugby Boots",
+    "why_we_recommend": "adidas RS15 soft-ground rugby boots built for wet natural grass.",
+    "bestSeller": true,
+    "listings": {
+      "es": {
+        "asin": "B0F3H33RYD"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-kempa-attack-fr",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Indoor handball shoes",
+    "brand": "Kempa",
+    "name": "Kempa Attack Three 2.0 Handball Shoes",
+    "why_we_recommend": "Kempa indoor handball shoes with a non-marking sole for hall grip and jumps.",
+    "listings": {
+      "fr": {
+        "asin": "B0C6G9V53C"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-it",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Neutral road shoes",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost 18 Running Shoes",
+    "why_we_recommend": "Cushioned Brooks Ghost 18 shoes for daily road running and walking.",
+    "bestSeller": true,
+    "listings": {
+      "it": {
+        "asin": "B0FP79W5FR"
+      }
+    }
+  },
+  {
+    "id": "pd-grip-wilson-us",
+    "sport": "padel",
+    "category": "Grips",
+    "subCategory": "Padel overgrip",
+    "brand": "Wilson",
+    "name": "Wilson Pro Padel Overgrip 3-Pack",
+    "why_we_recommend": "Wilson padel overgrips that refresh racket handle feel between matches.",
+    "listings": {
+      "us": {
+        "asin": "B09MWK1G13"
+      }
+    }
+  },
+  {
+    "id": "train-ladder-sklz-us",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Agility ladder",
+    "brand": "SKLZ",
+    "name": "SKLZ Quick Ladder",
+    "why_we_recommend": "A 15-foot agility ladder for footwork, acceleration, and change-of-direction drills.",
+    "bestSeller": true,
+    "listings": {
+      "us": {
+        "asin": "B002CLM300"
+      }
+    }
+  },
+  {
+    "id": "train-roller-basics-us",
+    "sport": "training",
+    "category": "Foam Rollers",
+    "subCategory": "High-density roller",
+    "brand": "Amazon Basics",
+    "name": "Amazon Basics High-Density Foam Roller",
+    "why_we_recommend": "A firm high-density roller for post-session recovery and daily mobility work.",
+    "bestSeller": true,
+    "listings": {
+      "us": {
+        "asin": "B00XM2MXK8"
+      }
+    }
+  },
+  {
+    "id": "train-goal-sklz-us",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Portable goal",
+    "brand": "SKLZ",
+    "name": "SKLZ Quickster Portable Soccer Goal",
+    "why_we_recommend": "A portable goal for backyard shooting practice and small-sided training.",
+    "listings": {
+      "us": {
+        "asin": "B07HHWVG7Q"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-grey-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Neutral road shoes",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost 18 Running and Walking Shoe",
+    "why_we_recommend": "Brooks Ghost 18 shoes with DNA Loft cushioning for daily road running and walking.",
+    "bestSeller": true,
+    "listings": {
+      "us": {
+        "asin": "B0FP77JTZJ"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-joola-stratos-uk",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Beginner paddle",
+    "brand": "JOOLA",
+    "name": "JOOLA Stratos Pickleball Paddle",
+    "why_we_recommend": "A USAPA-approved JOOLA fibreglass paddle for beginner and club pickleball.",
+    "listings": {
+      "uk": {
+        "asin": "B0F5HWVBGJ"
+      }
+    }
+  },
+  {
+    "id": "pb-balls-franklin-x40-uk",
+    "sport": "pickleball",
+    "category": "Balls",
+    "subCategory": "Outdoor pickleballs",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports X-40 Outdoor Pickleballs, 12 Pack",
+    "why_we_recommend": "USA Pickleball-approved Franklin X-40 outdoor balls for club and tournament play.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B074P8MZW9"
+      }
+    }
+  },
+  {
+    "id": "pb-set-joola-lightning-uk",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Starter set",
+    "brand": "JOOLA",
+    "name": "JOOLA Ben Johns Pickleball Set",
+    "why_we_recommend": "A JOOLA starter set with two paddles, balls, and a bag for new pickleball players.",
+    "listings": {
+      "uk": {
+        "asin": "B0BFBPLFCB"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-joola-hyperion-de",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Carbon paddle",
+    "brand": "JOOLA",
+    "name": "JOOLA Ben Johns Hyperion CAS 16 Pickleball Paddle",
+    "why_we_recommend": "A USA Pickleball-approved JOOLA carbon paddle for spin and control.",
+    "listings": {
+      "de": {
+        "asin": "B09VCRKGCP"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-kempa-winglite-uk",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Indoor handball shoes",
+    "brand": "Kempa",
+    "name": "Kempa Wing Lite 2.0 Handball Shoes",
+    "why_we_recommend": "Lightweight Kempa indoor handball shoes with a Michelin sole for grip and quick changes of direction.",
+    "listings": {
+      "uk": {
+        "asin": "B0CLSPQSCS"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-ultimate-uk",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Replica match ball",
+    "brand": "Select",
+    "name": "Select Ultimate Replica EHF Champions League v26",
+    "why_we_recommend": "An EHF-approved Select replica handball with grip for resin and resin-free play.",
+    "listings": {
+      "uk": {
+        "asin": "B0H3RD9N4V"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-canterbury-phoenix2-uk",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Firm ground rugby boots",
+    "brand": "Canterbury",
+    "name": "Canterbury Phoenix 2.0 Team Firm Ground Rugby Boots",
+    "why_we_recommend": "Canterbury firm-ground rugby boots with moulded studs for traction in contact.",
+    "listings": {
+      "uk": {
+        "asin": "B0F56KYG8G"
+      }
+    }
+  },
+  {
+    "id": "run-adidas-sl2-uk",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Road running shoes",
+    "brand": "adidas",
+    "name": "adidas Adizero SL2 Running Shoes",
+    "why_we_recommend": "Light adidas road shoes with Lightstrike Pro cushioning for daily and tempo runs.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0DL72Z6T4"
+      }
+    }
+  },
+  {
+    "id": "rg-boots-canterbury-raze-de",
+    "sport": "rugby",
+    "category": "Boots",
+    "subCategory": "Soft ground rugby boots",
+    "brand": "Canterbury",
+    "name": "Canterbury Phoenix Raze Soft Ground Rugby Boots",
+    "why_we_recommend": "Canterbury soft-ground rugby boots with metal studs for wet pitches.",
+    "bestSeller": true,
+    "listings": {
+      "de": {
+        "asin": "B09XJ6XYSW"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-ultimate-fr",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Match handball",
+    "brand": "Select",
+    "name": "Select Ultimate EHF Euro 26 Handball",
+    "why_we_recommend": "A Select match handball with a stable flight for training and games.",
+    "listings": {
+      "fr": {
+        "asin": "B0F845VK8M"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-es",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Neutral road shoes",
+    "brand": "Brooks",
+    "name": "Brooks Ghost 18 Running and Walking Shoes",
+    "why_we_recommend": "Cushioned Brooks Ghost 18 shoes for daily road running and walking.",
+    "bestSeller": true,
+    "listings": {
+      "es": {
+        "asin": "B0FP7PKJCH"
+      }
+    }
+  },
+  {
+    "id": "rg-ball-photon-us",
+    "sport": "rugby",
+    "category": "Balls",
+    "subCategory": "Match rugby ball",
+    "brand": "Gilbert",
+    "name": "Gilbert Photon Match Rugby Ball",
+    "why_we_recommend": "A Gilbert match rugby ball with a Truflight valve for accurate passing and kicking.",
+    "bestSeller": true,
+    "listings": {
+      "us": {
+        "asin": "B0088R319O"
+      }
+    }
+  },
+  {
+    "id": "fit-pullup-sportneer-uk",
+    "sport": "fitness",
+    "category": "Pull-Up Bars",
+    "subCategory": "Doorway bar",
+    "brand": "Sportneer",
+    "name": "Sportneer Doorway Pull-Up Bar",
+    "why_we_recommend": "A no-screw doorway pull-up bar for home upper-body training.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B09JC86WNK"
+      }
+    }
+  },
+  {
+    "id": "run-brooks-ghost18-uk-black",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Neutral road shoes",
+    "brand": "Brooks",
+    "name": "Brooks Men's Ghost 18 Running Shoes",
+    "why_we_recommend": "Cushioned Brooks Ghost 18 shoes for daily road running and walking.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0FP7G5F49"
+      }
+    }
+  },
+  {
+    "id": "train-ladder-forza-uk",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Agility ladder",
+    "brand": "FORZA",
+    "name": "FORZA Speed and Agility Training Ladder",
+    "why_we_recommend": "An adjustable agility ladder for football, rugby, and fitness footwork drills.",
+    "listings": {
+      "uk": {
+        "asin": "B00G2C4AW4"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-bullpadel-hack-uk",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Advanced padel racket",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Hack 03 Master Final 23",
+    "why_we_recommend": "An advanced Bullpadel diamond racket with a MultiEVA core for power and control.",
+    "listings": {
+      "uk": {
+        "asin": "B0CQXLW39Y"
+      }
+    }
+  },
+  {
+    "id": "pb-paddle-joola-vision-uk",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Carbon paddle",
+    "brand": "JOOLA",
+    "name": "JOOLA Agassi Heat Vision Pickleball Paddle",
+    "why_we_recommend": "A USAP-approved JOOLA carbon paddle with an extended sweet spot for control and spin.",
+    "listings": {
+      "uk": {
+        "asin": "B0GL24SS9R"
+      }
+    }
+  },
+  {
+    "id": "pb-set-joola-lightning-eu",
+    "sport": "pickleball",
+    "category": "Paddles",
+    "subCategory": "Starter set",
+    "brand": "JOOLA",
+    "name": "JOOLA Blue Lightning Pickleball Set",
+    "why_we_recommend": "A JOOLA starter set with two paddles, indoor and outdoor balls, and a carry bag.",
+    "bestSeller": true,
+    "listings": {
+      "de": {
+        "asin": "B0BFBPLFCB"
+      },
+      "fr": {
+        "asin": "B0BFBPLFCB"
+      },
+      "es": {
+        "asin": "B0BFBPLFCB"
+      },
+      "it": {
+        "asin": "B0BFBPLFCB"
+      }
+    }
+  },
+  {
+    "id": "pb-balls-franklin-x40-de",
+    "sport": "pickleball",
+    "category": "Balls",
+    "subCategory": "Outdoor pickleballs",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports X-40 Outdoor Pickleballs",
+    "why_we_recommend": "Franklin X-40 outdoor pickleballs for match and recreational play.",
+    "listings": {
+      "de": {
+        "asin": "B06XTW1BND"
+      }
+    }
+  },
+  {
+    "id": "train-garmin-fr265-uk",
+    "sport": "training",
+    "category": "Sport Watches",
+    "subCategory": "GPS running watch",
+    "brand": "Garmin",
+    "name": "Garmin Forerunner 265 GPS Running Watch",
+    "why_we_recommend": "A Garmin GPS running watch with training readiness and recovery metrics.",
+    "listings": {
+      "uk": {
+        "asin": "B0BS1T9J4Y"
       }
     }
   }

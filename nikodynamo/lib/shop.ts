@@ -51,6 +51,7 @@ export type ShopCard = {
   name: string;
   why_we_recommend: string;
   aleks?: boolean;
+  bestSeller?: boolean;
   href: string;
   youth: boolean;
 };
@@ -129,6 +130,7 @@ export function shopCardsFor(marketplaceId: ShopMarketplaceId): ShopCard[] {
       name: product.name,
       why_we_recommend: product.why_we_recommend,
       aleks: Boolean(product.aleks),
+      bestSeller: Boolean(product.bestSeller),
       href: amazonShopHref(marketplaceId, listing.asin),
       youth: Boolean(listing.youth),
     });
@@ -161,6 +163,7 @@ export type SportProduct = {
   why_we_recommend: string;
   aleks?: boolean;
   aleksSports?: SportShopId[];
+  bestSeller?: boolean;
   listings: Partial<Record<ShopMarketplaceId, ShopListing>>;
 };
 
@@ -214,6 +217,7 @@ export function sportCardsFor(
       name: product.name,
       why_we_recommend: product.why_we_recommend,
       aleks: Boolean(product.aleks),
+      bestSeller: Boolean(product.bestSeller),
       href: amazonShopHref(marketplaceId, listing.asin),
       youth: Boolean(listing.youth),
     });
@@ -224,10 +228,13 @@ export function sportCardsFor(
 const leadCategories = new Set([
   "Court Shoes",
   "Boots",
+  "Boots & Bags",
   "Footwear",
   "Walking Shoes",
   "Running Shoes",
+  "Training Shoes",
   "Cleats",
+  "Skates",
   "Compression",
   "Base Layers",
   "Apparel",
@@ -239,7 +246,9 @@ function leadWithFootwear(cards: ShopCard[]): ShopCard[] {
     .sort((a, b) => {
       const aLead = leadCategories.has(a.card.category) ? 0 : 1;
       const bLead = leadCategories.has(b.card.category) ? 0 : 1;
-      return aLead - bLead || a.index - b.index;
+      const aBest = a.card.bestSeller ? 0 : 1;
+      const bBest = b.card.bestSeller ? 0 : 1;
+      return aLead - bLead || aBest - bBest || a.index - b.index;
     })
     .map((entry) => entry.card);
 }
