@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/check-redirects.mjs && next build",
+    "build": "node scripts/check-redirects.mjs && next build && node scripts/ensure-nikodynamo-dist.mjs && node scripts/check-redirect-targets.mjs nikosoccer",
     "start": "next start"
   },
   "dependencies": {

@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/check-catalog.mjs && next build",
+    "build:dist": "node scripts/check-catalog.mjs && next build",
+    "build": "npm run build:dist && node ../scripts/check-redirect-targets.mjs nikodynamo",
     "start": "next start"
   },
   "dependencies": {
