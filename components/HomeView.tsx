@@ -55,12 +55,12 @@ export function HomeView({ locale }: { locale: Locale }) {
               <picture>
                 <source
                   media="(min-width: 880px)"
-                  srcSet="/images/pro-club-orange-wide.jpg"
+                  srcSet="/images/niko-hero-smile-wide.jpg"
                   width={2380}
                   height={2100}
                 />
                 <img
-                  src="/images/pro-club-orange.jpg"
+                  src="/images/niko-hero-smile.jpg"
                   alt={copy.heroAltPortrait}
                   width={1400}
                   height={2100}
