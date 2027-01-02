@@ -18,7 +18,6 @@ export const nl: Dictionary = {
     brief: "Sharp Keeper",
     laughs: "Humor",
     sports: "Sportmanagement",
-    shop: "Niko Shop",
     about: "Over Niko",
   },
   tab: {
@@ -29,7 +28,6 @@ export const nl: Dictionary = {
     about: "Over",
   },
   footerLine: "Niko — keeper nr. 1 · Lichting 2027 · Vancouver, BC",
-  amazonDisclosure: "Als Amazon-partner verdienen we aan in aanmerking komende aankopen.",
   terms: "Voorwaarden",
   privacy: "Privacybeleid",
   copyright: "© 2026 NikoSoccer / nikosoccer.football",
@@ -77,7 +75,6 @@ export const nl: Dictionary = {
     tipsLink: "Keepertips",
     briefLink: "The Sharp Keeper",
     sportsLink: "Sportmanagement",
-    shopLink: "Niko Shop",
     aboutLink: "Over Niko",
     stats: [
       { label: "Lichting", value: "2027" },
@@ -169,112 +166,6 @@ export const nl: Dictionary = {
     reelLink: "homepage",
     reelAfter: ".",
     accomplishments: "Palmares",
-  },
-  shop: {
-    title: "Niko Shop",
-    description:
-      "Keepersmateriaal op Niko Shop, met Amazon-affiliatelinks. Als Amazon-partner verdient nikosoccer.football aan in aanmerking komende aankopen.",
-    kicker: "Materiaal",
-    heading: "Niko Shop",
-    lede: "Handschoenen, bescherming, grip, trainingsmateriaal, schoenen en tassen voor keepers. Kies een land en open daarna de bijbehorende Amazon-aanbieding.",
-    filterAria: "Winkel filteren op categorie",
-    filters: {
-      All: "Alles",
-      Gloves: "Handschoenen",
-      Protection: "Bescherming",
-      "Grip & Care": "Grip en onderhoud",
-      "Training Gear": "Training",
-      "Boots & Bags": "Schoenen en tassen",
-    },
-    categories: {
-      Gloves: "Handschoenen",
-      Protection: "Bescherming",
-      "Grip & Care": "Grip en onderhoud",
-      "Training Gear": "Training",
-      "Boots & Bags": "Schoenen en tassen",
-    },
-    count: (shown, filterLabel) =>
-      `${shown} ${shown === 1 ? "product" : "producten"}${filterLabel ? ` in ${filterLabel}` : ""}`,
-    approx: "Ca.",
-    cta: "Bekijk op Amazon",
-    ctaFor: (marketplaceHost) => `Bekijk op ${marketplaceHost}`,
-    ledeFor: (marketplaceHost) => `Elke kaart opent de bijbehorende aanbieding op ${marketplaceHost}.`,
-    countryLabel: "Winkelland",
-    countries: {
-      ca: "Canada",
-      us: "Verenigde Staten",
-      uk: "Verenigd Koninkrijk",
-      de: "Duitsland",
-      fr: "Frankrijk",
-      es: "Spanje",
-      it: "Italië",
-    },
-    youth: "Youth",
-    disclosureKicker: "Affiliatevermelding",
-    disclosureBefore:
-      "Als Amazon-partner verdienen we aan in aanmerking komende aankopen. Zie de ",
-    disclosureAnd: " en het ",
-    disclosureAfter: ".",
-    notes: {
-      "gk-gloves-reusch-attrakt-infinity-fs":
-        "Wedstrijdhandschoen met een gripvaste Infinity-latexpalm en ingebouwde vingersteun, zodat je voorzetten kunt aanvallen zonder bang te zijn voor een omgeklapte vinger.",
-      "gk-gloves-reusch-attrakt-resist":
-        "Een stevigere palm voor dagelijkse training op kunstgras, zodat je wedstrijdhandschoenen fris blijven voor de wedstrijddag.",
-      "gk-gloves-uhlsport-absolutgrip":
-        "Het Absolutgrip-latex van uhlsport is een favoriet onder keepers vanwege de kleverige grip, en de Comfort-snit zit strak en natuurlijk.",
-      "gk-gloves-adidas-predator-pro":
-        "De top Predator-handschoen van adidas: een URG-latexpalm op profniveau met de Hybrid-snit die veel elitekeepers dragen.",
-      "gk-gloves-storelli-gladiator":
-        "Uitneembare vingerstaven beschermen tegen inslagen en overstrekken, ideaal bij terugkeer na een tik op de vingers.",
-      "protection-storelli-bodyshield-undershirt":
-        "Gewatteerde ellebogen, ribben en borst nemen de klap weg bij een landing op kunstgras of harde grond na een duik.",
-      "protection-storelli-bodyshield-sliders":
-        "Gewatteerde slidingshort met zak voor een tok; heupbescherming zonder de massa van een lange tight, goed voor wedstrijden.",
-      "grip-trusox-3":
-        "Grippads voorkomen dat je voet in de schoen schuift, wat helpt bij een snelle uitgangspositie en explosief afzetten.",
-      "care-gloveglu-megagrip":
-        "Een snelle spray voor de aftrap brengt de kleverigheid van de palm terug, vooral handig op natte avonden in Vancouver.",
-      "care-gloveglu-wash":
-        "Haalt vuil en gras uit het latex, zodat handschoenen beter grijpen en langer meegaan. Hoort bij de MEGAgrip-spray.",
-      "training-sklz-quickster":
-        "Een draagbaar pop-updoel voor afronden in de tuin, reactieoefeningen en solo keeperstraining.",
-      "training-agility-ladder-cones":
-        "Ladder- en pionnenwerk scherpt de eerste stappen voor een duik of een één-tegen-één.",
-      "training-adidas-tiro-ball":
-        "Een duurzame adidas-trainingsbal voor reddingen en opbouwwerk.",
-      "boots-adidas-copa-pure-iv-league":
-        "Een zachte Copa-bovenkant met leergevoel, geschikt voor keepers die een schone trap willen bij doeltrappen en opbouw.",
-      "bag-adidas-stadium-glove-bag":
-        "Houdt handschoenen, gripspray en tape bij elkaar en laat natte handschoenen drogen tussen sessies.",
-      "gk-gloves-adidas-tiro-pro":
-        "Een Tiro Pro-wedstrijdhandschoen met gripvaste latexpalm, voor keepers die adidas-handling willen zonder meteen naar Predator te gaan.",
-      "gk-gloves-adidas-tiro-league":
-        "Een duurzame Tiro League-handschoen voor dagelijkse training, zodat wedstrijdhandschoenen voor de wedstrijddag blijven.",
-      "gk-gloves-adidas-predator-fingersave":
-        "Predator Pro-latex met fingersave-staven, nuttig als je extra bescherming wilt bij weggebokste voorzetten en harde schoten.",
-      "gk-gloves-adidas-copa-gl-club":
-        "Een Copa-clubhandschoen met een comfortabele snit, voor keepers die een eenvoudig, betrouwbaar trainingspaar willen.",
-      "gk-gloves-adidas-match-fingersave":
-        "adidas-handschoenen in wedstrijdsnit met fingersave-bescherming, voor steun zonder een volledige staafhandschoen.",
-      "protection-storelli-exoshield-pants":
-        "Gewatteerde heupen, dijen en knieën nemen de klap weg bij duiken op kunstgras of harde grond.",
-      "care-t1tan-turboclean":
-        "Haalt vuil en gras uit het latex, zodat trainingshandschoenen hun grip houden tussen sessies.",
-      "gk-gloves-t1tan-classic":
-        "Een zwarte T1TAN-handschoen met vingerbescherming, voor een strakke wedstrijdlook en extra steun.",
-      "gk-gloves-t1tan-rebel":
-        "Een gripvaste T1TAN-wedstrijdhandschoen voor keepers die een kleverige palm willen bij voorzetten en schoten.",
-      "training-franklin-steel-goal":
-        "Een doel met stalen frame dat snel klaarstaat voor afronden in de tuin en reactiewerk van de keeper.",
-      "training-amazon-basics-pop-up-goal":
-        "Een draagbaar pop-updoel voor soloherhalingen, afronden in kleine ruimtes en training onderweg.",
-      "training-sklz-agility-ladder":
-        "Ladderwerk scherpt de eerste stappen voor een duik, een één-tegen-één of een herstelredding.",
-      "training-adidas-predator-ball":
-        "Een Predator-trainingsbal voor reddingen en opbouwwerk.",
-      "training-adidas-field-cones":
-        "Pionnen markeren de uitgangspositie, herstelhoeken en opbouwdoelen in keeperstraining.",
-    },
   },
   accomplishments: {
     seasonTitle: "2026–27 ICSF Columbus Roma",

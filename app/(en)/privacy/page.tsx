@@ -7,7 +7,7 @@ import { recruitingEmail } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Privacy Policy",
   description:
-    "Privacy policy for nikosoccer.football, covering Cloudflare edge logs, external and affiliate links, recruiting email inquiries, and a no-sale commitment.",
+    "Privacy policy for nikosoccer.football, covering Cloudflare edge logs, external links, recruiting email inquiries, and a no-sale commitment.",
   path: "/privacy",
 });
 
@@ -34,12 +34,10 @@ export default function PrivacyPage() {
           are used to deliver the site, keep it available, and protect it from abuse.
         </p>
 
-        <h2>External links and affiliate clicks</h2>
+        <h2>External links</h2>
         <p>
           If you follow a link to another website, that site may collect information under its own
-          policy. When Niko Shop uses an affiliate link, the merchant may record that you arrived from
-          this site so a commission can be attributed. nikosoccer.football does not receive your payment
-          details from those merchants.
+          policy. nikosoccer.football does not receive payment details from those sites.
         </p>
 
         <h2>Recruiting email</h2>

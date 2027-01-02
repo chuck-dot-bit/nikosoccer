@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { AMAZON_AFFILIATE_REL, isAmazonUsAffiliateHref } from "@/lib/amazonAffiliate";
 
 function safeHref(href: string | undefined): string | null {
   if (!href) return null;
@@ -9,8 +8,6 @@ function safeHref(href: string | undefined): string | null {
   try {
     const url = new URL(href);
     if (url.protocol === "https:" || url.protocol === "http:") {
-      // Keep the unconfirmed US tag placeholder readable in draft HTML.
-      if (href.includes("tag=<US_NIKO_TAG>") || href.includes("tag=%3CUS_NIKO_TAG%3E")) return href;
       return url.toString();
     }
   } catch {
@@ -29,16 +26,14 @@ export function Markdown({ content }: { content: string }) {
             const raw = typeof href === "string" ? href : undefined;
             const safe = safeHref(raw);
             if (!safe) return <span>{children}</span>;
-            const visible = safe.replaceAll("%3CUS_NIKO_TAG%3E", "<US_NIKO_TAG>");
-            const external = visible.startsWith("http");
-            const amazonAffiliate = isAmazonUsAffiliateHref(visible);
+            const external = safe.startsWith("http");
             return (
               <a
-                href={visible}
+                href={safe}
                 {...(external
                   ? {
                       target: "_blank",
-                      rel: amazonAffiliate ? AMAZON_AFFILIATE_REL : "noopener noreferrer",
+                      rel: "noopener noreferrer",
                     }
                   : {})}
               >

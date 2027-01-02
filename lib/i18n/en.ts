@@ -18,7 +18,6 @@ export const en: Dictionary = {
     brief: "Sharp Keeper",
     laughs: "Laughs",
     sports: "Sports Management",
-    shop: "Niko Shop",
     about: "About",
   },
   tab: {
@@ -29,7 +28,6 @@ export const en: Dictionary = {
     about: "About",
   },
   footerLine: "Niko — #1 Keeper · Class of 2027 · Vancouver, BC",
-  amazonDisclosure: "As an Amazon Associate I earn from qualifying purchases.",
   terms: "Terms & Conditions",
   privacy: "Privacy Policy",
   copyright: "© 2026 NikoSoccer / nikosoccer.football",
@@ -77,7 +75,6 @@ export const en: Dictionary = {
     tipsLink: "Goalkeeper tips",
     briefLink: "The Sharp Keeper",
     sportsLink: "Sports management",
-    shopLink: "Niko Shop",
     aboutLink: "About Niko",
     stats: [
       { label: "Class of", value: "2027" },
@@ -169,110 +166,6 @@ export const en: Dictionary = {
     reelLink: "home page",
     reelAfter: ".",
     accomplishments: "Accomplishments",
-  },
-  shop: {
-    title: "Niko Shop",
-    description:
-      "Goalkeeper gear on Niko Shop, with Amazon affiliate links. As an Amazon Associate I earn from qualifying purchases.",
-    kicker: "Gear",
-    heading: "Niko Shop",
-    lede: "Gloves, protection, grip care, training gear, boots, and bags for keepers. Choose a country, then open the matching Amazon listing.",
-    filterAria: "Filter shop by category",
-    filters: {
-      All: "All",
-      Gloves: "Gloves",
-      Protection: "Protection",
-      "Grip & Care": "Grip & Care",
-      "Training Gear": "Training Gear",
-      "Boots & Bags": "Boots & Bags",
-    },
-    categories: {
-      Gloves: "Gloves",
-      Protection: "Protection",
-      "Grip & Care": "Grip & Care",
-      "Training Gear": "Training Gear",
-      "Boots & Bags": "Boots & Bags",
-    },
-    count: (shown, filterLabel) =>
-      `${shown} ${shown === 1 ? "product" : "products"}${filterLabel ? ` in ${filterLabel}` : ""}`,
-    approx: "Approx.",
-    cta: "Shop on Amazon.ca",
-    ctaFor: (marketplaceHost) => `Shop on ${marketplaceHost}`,
-    ledeFor: (marketplaceHost) => `Each card opens the matching ${marketplaceHost} listing.`,
-    countryLabel: "Shop country",
-    countries: {
-      ca: "Canada",
-      us: "United States",
-      uk: "United Kingdom",
-      de: "Germany",
-      fr: "France",
-      es: "Spain",
-      it: "Italy",
-    },
-    youth: "Youth",
-    disclosureKicker: "Affiliate disclosure",
-    disclosureBefore: "As an Amazon Associate I earn from qualifying purchases. See the ",
-    disclosureAnd: " and ",
-    disclosureAfter: ".",
-    notes: {
-      "gk-gloves-reusch-attrakt-infinity-fs":
-        "Match-day glove with a grippy Infinity latex palm and built-in finger support, so you can attack crosses without worrying about bent-back fingers.",
-      "gk-gloves-reusch-attrakt-resist":
-        "A tougher, longer-lasting palm for daily training reps on turf, so your match gloves stay fresh for game day.",
-      "gk-gloves-uhlsport-absolutgrip":
-        "uhlsport's Absolutgrip latex is a keeper favourite for tacky grip, and the Comfort cut gives a snug, natural fit.",
-      "gk-gloves-adidas-predator-pro":
-        "adidas' top Predator glove: a pro-level URG latex palm with the Hybrid cut many elite keepers wear.",
-      "gk-gloves-storelli-gladiator":
-        "Removable finger spines protect against impacts and hyperextension, ideal for keepers coming back from finger knocks.",
-      "protection-storelli-bodyshield-undershirt":
-        "Padded elbows, ribs and chest take the sting out of landing on turf or hard ground after a dive.",
-      "protection-storelli-bodyshield-sliders":
-        "Padded sliding shorts with a cup pocket; hip protection without the bulk of full leggings, good for matches.",
-      "grip-trusox-3":
-        "Grip pads stop your foot sliding inside the boot, which helps with quick set position and explosive push-offs.",
-      "care-gloveglu-megagrip":
-        "A quick spray before kickoff brings back palm tackiness, especially handy on wet Vancouver nights.",
-      "care-gloveglu-wash":
-        "Cleans dirt and grass out of the latex so gloves grip better and last longer. Pairs with the MEGAgrip spray.",
-      "training-sklz-quickster":
-        "A portable pop-up goal for backyard finishing, reaction drills, and solo keeper reps.",
-      "training-agility-ladder-cones":
-        "Ladder and cone footwork drills sharpen the first steps before a dive or a 1v1.",
-      "training-adidas-tiro-ball": "A durable adidas training ball for shot-stopping and distribution work.",
-      "boots-adidas-copa-pure-iv-league":
-        "A soft leather-touch Copa upper that suits keepers who want a clean strike on goal kicks and distribution.",
-      "bag-adidas-stadium-glove-bag":
-        "Keeps gloves, grip spray and tape together and lets wet gloves air out between sessions.",
-      "gk-gloves-adidas-tiro-pro":
-        "A Tiro Pro match glove with a grippy latex palm for keepers who want adidas handling without stepping up to Predator.",
-      "gk-gloves-adidas-tiro-league":
-        "A durable Tiro League glove for daily training, so match gloves stay reserved for game day.",
-      "gk-gloves-adidas-predator-fingersave":
-        "Predator Pro latex with fingersave spines, useful when you want extra protection on punched crosses and hard shots.",
-      "gk-gloves-adidas-copa-gl-club":
-        "A Copa club glove with a comfortable cut for keepers who want a simple, reliable training pair.",
-      "gk-gloves-adidas-match-fingersave":
-        "Match-cut adidas gloves with fingersave protection for keepers who want support without a full spine glove.",
-      "protection-storelli-exoshield-pants":
-        "Padded hips, thighs and knees take the sting out of diving on turf or hard ground.",
-      "care-t1tan-turboclean":
-        "Cleans dirt and grass out of the latex so training gloves keep their grip between sessions.",
-      "gk-gloves-t1tan-classic":
-        "A black-out T1TAN glove with finger protection for keepers who want a clean match look and extra finger support.",
-      "gk-gloves-t1tan-rebel":
-        "A grippy T1TAN match glove for keepers who want a tacky palm on crosses and shots.",
-      "training-franklin-steel-goal":
-        "A steel-frame goal that sets up quickly for backyard finishing and keeper reaction work.",
-      "training-amazon-basics-pop-up-goal":
-        "A portable pop-up goal for solo reps, small-sided finishing, and travel sessions.",
-      "training-sklz-agility-ladder":
-        "Ladder footwork sharpens the first steps before a dive, a 1v1, or a recovery save.",
-      "training-adidas-predator-ball":
-        "A Predator training ball for shot-stopping reps and distribution work.",
-      "training-adidas-field-cones":
-        "Cones mark set position, recovery angles, and distribution targets in keeper sessions.",
-    },
   },
   accomplishments: {
     seasonTitle: "2026–27 ICSF Columbus Roma",

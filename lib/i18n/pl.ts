@@ -18,7 +18,6 @@ export const pl: Dictionary = {
     brief: "Sharp Keeper",
     laughs: "Humor",
     sports: "Zarządzanie sportem",
-    shop: "Niko Shop",
     about: "O Niko",
   },
   tab: {
@@ -29,7 +28,6 @@ export const pl: Dictionary = {
     about: "O Niko",
   },
   footerLine: "Niko — bramkarz nr 1 · Rocznik 2027 · Vancouver, BC",
-  amazonDisclosure: "Jako Partner Amazon zarabiamy od kwalifikujących się zakupów.",
   terms: "Regulamin",
   privacy: "Polityka prywatności",
   copyright: "© 2026 NikoSoccer / nikosoccer.football",
@@ -77,7 +75,6 @@ export const pl: Dictionary = {
     tipsLink: "Wskazówki dla bramkarzy",
     briefLink: "The Sharp Keeper",
     sportsLink: "Zarządzanie sportem",
-    shopLink: "Niko Shop",
     aboutLink: "O Niko",
     stats: [
       { label: "Rocznik", value: "2027" },
@@ -169,113 +166,6 @@ export const pl: Dictionary = {
     reelLink: "stronie głównej",
     reelAfter: ".",
     accomplishments: "Osiągnięcia",
-  },
-  shop: {
-    title: "Niko Shop",
-    description:
-      "Sprzęt bramkarski w Niko Shop z linkami partnerskimi Amazon. Jako Partner Amazon nikosoccer.football zarabia od kwalifikujących się zakupów.",
-    kicker: "Sprzęt",
-    heading: "Niko Shop",
-    lede: "Rękawice, ochrona, przyczepność, sprzęt treningowy, buty i torby dla bramkarzy. Wybierz kraj, a potem otwórz odpowiednią ofertę Amazon.",
-    filterAria: "Filtruj sklep według kategorii",
-    filters: {
-      All: "Wszystko",
-      Gloves: "Rękawice",
-      Protection: "Ochrona",
-      "Grip & Care": "Przyczepność i pielęgnacja",
-      "Training Gear": "Trening",
-      "Boots & Bags": "Buty i torby",
-    },
-    categories: {
-      Gloves: "Rękawice",
-      Protection: "Ochrona",
-      "Grip & Care": "Przyczepność i pielęgnacja",
-      "Training Gear": "Trening",
-      "Boots & Bags": "Buty i torby",
-    },
-    count: (shown, filterLabel) => {
-      const noun = shown === 1 ? "produkt" : shown < 5 ? "produkty" : "produktów";
-      return `${shown} ${noun}${filterLabel ? ` w kategorii ${filterLabel}` : ""}`;
-    },
-    approx: "Ok.",
-    cta: "Zobacz na Amazon",
-    ctaFor: (marketplaceHost) => `Zobacz na ${marketplaceHost}`,
-    ledeFor: (marketplaceHost) => `Każda karta otwiera odpowiednią ofertę na ${marketplaceHost}.`,
-    countryLabel: "Kraj sklepu",
-    countries: {
-      ca: "Kanada",
-      us: "Stany Zjednoczone",
-      uk: "Wielka Brytania",
-      de: "Niemcy",
-      fr: "Francja",
-      es: "Hiszpania",
-      it: "Włochy",
-    },
-    youth: "Youth",
-    disclosureKicker: "Informacja o afiliacji",
-    disclosureBefore: "Jako Partner Amazon zarabiamy od kwalifikujących się zakupów. Zobacz ",
-    disclosureAnd: " oraz ",
-    disclosureAfter: ".",
-    notes: {
-      "gk-gloves-reusch-attrakt-infinity-fs":
-        "Rękawica meczowa z przyczepną dłonią z lateksu Infinity i wbudowaną ochroną palców, żeby wychodzić do dośrodkowań bez obawy o wygięty palec.",
-      "gk-gloves-reusch-attrakt-resist":
-        "Wytrzymalsza dłoń na codzienne treningi na sztucznej murawie, żeby rękawice meczowe zostały świeże na dzień meczu.",
-      "gk-gloves-uhlsport-absolutgrip":
-        "Lateks Absolutgrip uhlsport to ulubieniec bramkarzy za klejącą przyczepność, a krój Comfort daje ciasne, naturalne dopasowanie.",
-      "gk-gloves-adidas-predator-pro":
-        "Najwyższy model Predator od adidas: dłoń z lateksu URG na poziomie profesjonalnym i krój Hybrid, który nosi wielu elitarnych bramkarzy.",
-      "gk-gloves-storelli-gladiator":
-        "Wyjmowane usztywnienia palców chronią przed uderzeniami i przeprostem, idealne przy powrocie po urazie palców.",
-      "protection-storelli-bodyshield-undershirt":
-        "Wzmocnione łokcie, żebra i klatka łagodzą upadek na sztuczną murawę albo twardą ziemię po rzucie.",
-      "protection-storelli-bodyshield-sliders":
-        "Wzmocnione spodenki do ślizgów z kieszenią na ochraniacz; ochrona bioder bez objętości pełnych legginsów, dobre na mecze.",
-      "grip-trusox-3":
-        "Wkładki antypoślizgowe zatrzymują stopę w bucie, co pomaga w szybkim ustawieniu i dynamicznym wybiciu.",
-      "care-gloveglu-megagrip":
-        "Szybki spray przed pierwszym gwizdkiem przywraca przyczepność dłoni, szczególnie przydatny w mokre wieczory w Vancouver.",
-      "care-gloveglu-wash":
-        "Czyści ziemię i trawę z lateksu, żeby rękawice lepiej łapały i dłużej służyły. Łączy się ze sprayem MEGAgrip.",
-      "training-sklz-quickster":
-        "Przenośna bramka do wykończenia na podwórku, ćwiczeń reakcji i samodzielnej pracy bramkarza.",
-      "training-agility-ladder-cones":
-        "Ćwiczenia z drabinką i pachołkami wyostrzają pierwsze kroki przed rzutem albo sytuacją jeden na jeden.",
-      "training-adidas-tiro-ball":
-        "Wytrzymała piłka treningowa adidas do pracy nad interwencjami i wznowieniami.",
-      "boots-adidas-copa-pure-iv-league":
-        "Miękka cholewka Copa o skórzanym chwycie, dobra dla bramkarzy, którzy chcą czysto uderzać przy wykopach i rozegraniu.",
-      "bag-adidas-stadium-glove-bag":
-        "Trzyma razem rękawice, spray i taśmę oraz pozwala wyschnąć mokrym rękawicom między treningami.",
-      "gk-gloves-adidas-tiro-pro":
-        "Rękawica meczowa Tiro Pro z przyczepną dłonią z lateksu, dla bramkarzy, którzy chcą chwytu adidas bez wchodzenia w Predator.",
-      "gk-gloves-adidas-tiro-league":
-        "Wytrzymała rękawica Tiro League na codzienny trening, żeby rękawice meczowe zostały na dzień meczu.",
-      "gk-gloves-adidas-predator-fingersave":
-        "Lateks Predator Pro z usztywnieniami fingersave, przydatny gdy chcesz dodatkowej ochrony przy wybiciach i mocnych strzałach.",
-      "gk-gloves-adidas-copa-gl-club":
-        "Klubowa rękawica Copa o wygodnym kroju, dla bramkarzy, którzy chcą prostej, pewnej pary treningowej.",
-      "gk-gloves-adidas-match-fingersave":
-        "Rękawice adidas o kroju meczowym z ochroną fingersave, dla wsparcia bez pełnej rękawicy z usztywnieniami.",
-      "protection-storelli-exoshield-pants":
-        "Wzmocnione biodra, uda i kolana łagodzą rzuty na sztuczną murawę albo twardą ziemię.",
-      "care-t1tan-turboclean":
-        "Czyści ziemię i trawę z lateksu, żeby rękawice treningowe trzymały przyczepność między sesjami.",
-      "gk-gloves-t1tan-classic":
-        "Czarna rękawica T1TAN z ochroną palców, dla czystego wyglądu meczowego i dodatkowego wsparcia.",
-      "gk-gloves-t1tan-rebel":
-        "Przyczepna rękawica meczowa T1TAN dla bramkarzy, którzy chcą klejącej dłoni przy dośrodkowaniach i strzałach.",
-      "training-franklin-steel-goal":
-        "Bramka ze stalową ramą, którą szybko rozstawisz do wykończenia na podwórku i pracy nad reakcją.",
-      "training-amazon-basics-pop-up-goal":
-        "Przenośna bramka pop-up do samodzielnych powtórzeń, gry na małej przestrzeni i treningu w podróży.",
-      "training-sklz-agility-ladder":
-        "Praca na drabince wyostrza pierwsze kroki przed rzutem, sytuacją jeden na jeden albo interwencją po stracie.",
-      "training-adidas-predator-ball":
-        "Piłka treningowa Predator do pracy nad interwencjami i wznowieniami.",
-      "training-adidas-field-cones":
-        "Pachołki wyznaczają ustawienie, kąty powrotu i cele wznowień na treningu bramkarskim.",
-    },
   },
   accomplishments: {
     seasonTitle: "2026–27 ICSF Columbus Roma",

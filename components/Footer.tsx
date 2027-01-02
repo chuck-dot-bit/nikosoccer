@@ -10,7 +10,6 @@ const navKeys = {
   "/brief": "brief",
   "/laughs": "laughs",
   "/sports-management": "sports",
-  "/shop": "shop",
   "/about": "about",
 } as const;
 
@@ -20,6 +19,7 @@ const familySites = [
   { name: "BreachStance", href: "https://breachstance.com" },
   { name: "Exhibit Cre8ive", href: "https://exhibitcre8ive.com" },
   { name: "NikoSoccer", href: "https://nikosoccer.football" },
+  { name: "NikoDynamo", href: "https://nikodynamo.com" },
 ] as const;
 
 export function Footer({ locale }: { locale: Locale }) {
@@ -43,7 +43,9 @@ export function Footer({ locale }: { locale: Locale }) {
         </nav>
         <div className="footer-note">
           <RecruitLink locale={locale} />
-          <p>{dict.amazonDisclosure}</p>
+          <p>
+            Gear picks: <a href="https://nikodynamo.com/shop/">NikoDynamo</a>
+          </p>
         </div>
       </div>
       <div className="wrap footer-sites">
