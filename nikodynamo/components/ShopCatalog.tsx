@@ -7,6 +7,7 @@ import {
   enabledShopMarketplaces,
   marketplaceById,
   marketplaceDisplayHost,
+  marketplaceForShopLanguage,
   readBrowserShopMarketplace,
   rememberShopMarketplace,
   shopCardsForAudience,
@@ -150,12 +151,14 @@ export function ShopCatalog({
   const copy = getDictionary(locale).shop;
   const dict = getDictionary(locale);
   const marketplaces = enabledShopMarketplaces();
-  const [marketplaceId, setMarketplaceId] = useState<ShopMarketplaceId>("ca");
+  const [marketplaceId, setMarketplaceId] = useState<ShopMarketplaceId>(
+    marketplaceForShopLanguage(locale) ?? "ca",
+  );
   const [filter, setFilter] = useState<string>(sport ? "All" : audience === "aleks" ? "Women's" : "All");
 
   useEffect(() => {
-    setMarketplaceId(readBrowserShopMarketplace());
-  }, []);
+    setMarketplaceId(readBrowserShopMarketplace(locale));
+  }, [locale]);
 
   const marketplace = marketplaceById(marketplaceId);
   const products = useMemo(

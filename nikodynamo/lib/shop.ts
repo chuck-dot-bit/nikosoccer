@@ -318,7 +318,23 @@ export function resolveShopMarketplace(stored: string | null, detected: ShopMark
   return enabledShopMarketplaces()[0]?.id ?? "ca";
 }
 
-export function readBrowserShopMarketplace(): ShopMarketplaceId {
+const languageMarketplace: Partial<Record<string, ShopMarketplaceId>> = {
+  fr: "fr",
+  de: "de",
+  it: "it",
+  es: "es",
+  nl: "de",
+  pl: "de",
+  sv: "de",
+};
+
+export function marketplaceForShopLanguage(locale: string): ShopMarketplaceId | null {
+  const mapped = languageMarketplace[locale];
+  if (mapped && isShopMarketplaceEnabled(mapped)) return mapped;
+  return null;
+}
+
+export function readBrowserShopMarketplace(locale = "en"): ShopMarketplaceId {
   let stored: string | null = null;
   try {
     stored = window.localStorage.getItem(shopMarketplaceStorageKey);
@@ -326,7 +342,8 @@ export function readBrowserShopMarketplace(): ShopMarketplaceId {
     stored = null;
   }
 
-  const detected = detectShopMarketplace({
+  const languageDefault = marketplaceForShopLanguage(locale);
+  const detected = languageDefault ?? detectShopMarketplace({
     timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
     locales: navigator.languages?.length ? navigator.languages : [navigator.language],
   });
