@@ -95,6 +95,7 @@ const navKeys = {
   "/hockey": "hockey",
   "/cfl": "cfl",
   "/nfl": "nfl",
+  "/lacrosse": "lacrosse",
   "/video": "video",
   "/tips": "tips",
   "/brief": "brief",

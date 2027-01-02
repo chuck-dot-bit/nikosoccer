@@ -1165,5 +1165,426 @@
         "asin": "B0D7C4V177"
       }
     }
+  },
+  {
+    "id": "lax-stick-stallion-attack",
+    "sport": "lacrosse",
+    "category": "Sticks",
+    "subCategory": "Field attack stick",
+    "brand": "STX",
+    "name": "STX Stallion 200 Attack and Midfield Complete Lacrosse Stick",
+    "listings": {
+      "ca": {
+        "asin": "B075PCS6RH",
+        "youth": true
+      },
+      "us": {
+        "asin": "B075PCS6RH",
+        "youth": true
+      }
+    },
+    "why_we_recommend": "A complete field lacrosse stick with head, shaft, and mesh pocket for attack and midfield."
+  },
+  {
+    "id": "lax-stick-stallion-defense",
+    "sport": "lacrosse",
+    "category": "Sticks",
+    "subCategory": "Field defense stick",
+    "brand": "STX",
+    "name": "STX Stallion 200 Defense Complete Lacrosse Stick",
+    "listings": {
+      "ca": {
+        "asin": "B0788BNRM7"
+      },
+      "us": {
+        "asin": "B0788BNRM7"
+      }
+    },
+    "why_we_recommend": "A longer complete defense stick for field lacrosse ground balls and checks."
+  },
+  {
+    "id": "lax-stick-fatboy-box",
+    "sport": "lacrosse",
+    "category": "Sticks",
+    "subCategory": "Box lacrosse stick",
+    "brand": "Warrior",
+    "name": "Warrior Fatboy Next Intermediate Box Lacrosse Stick",
+    "listings": {
+      "ca": {
+        "asin": "B07WLNV8F6"
+      },
+      "us": {
+        "asin": "B07WLNV8F6"
+      }
+    },
+    "why_we_recommend": "An intermediate box lacrosse stick built with a thicker wall for indoor play."
+  },
+  {
+    "id": "lax-gloves-stallion",
+    "sport": "lacrosse",
+    "category": "Gloves",
+    "subCategory": "Field gloves",
+    "brand": "STX",
+    "name": "STX Stallion 75 Lacrosse Gloves",
+    "listings": {
+      "ca": {
+        "asin": "B0CK2T5XHM",
+        "youth": true
+      },
+      "us": {
+        "asin": "B0CK2T5XHM",
+        "youth": true
+      }
+    },
+    "why_we_recommend": "Beginner field lacrosse gloves with a vented palm and a flexible thumb."
+  },
+  {
+    "id": "lax-gloves-rzr",
+    "sport": "lacrosse",
+    "category": "Gloves",
+    "subCategory": "Field gloves",
+    "brand": "STX",
+    "name": "STX RZR 2 Lacrosse Gloves",
+    "listings": {
+      "ca": {
+        "asin": "B0CTB17T73"
+      },
+      "us": {
+        "asin": "B0CTB17T73"
+      }
+    },
+    "why_we_recommend": "Field lacrosse gloves with padding in the contact zones and a flexible cuff."
+  },
+  {
+    "id": "lax-arms-stallion",
+    "sport": "lacrosse",
+    "category": "Arm Guards",
+    "subCategory": "Arm pads",
+    "brand": "STX",
+    "name": "STX Stallion 75 Lacrosse Arm Pads",
+    "listings": {
+      "ca": {
+        "asin": "B08V9DPNKY",
+        "youth": true
+      },
+      "us": {
+        "asin": "B08V9DPNKY",
+        "youth": true
+      }
+    },
+    "why_we_recommend": "Arm pads with elbow inserts for new field lacrosse players."
+  },
+  {
+    "id": "lax-shoulders-maverik",
+    "sport": "lacrosse",
+    "category": "Shoulder & Rib Pads",
+    "subCategory": "Shoulder pads",
+    "brand": "Maverik",
+    "name": "Maverik MX Lacrosse Shoulder Pads",
+    "listings": {
+      "ca": {
+        "asin": "B07JB9W67J"
+      },
+      "us": {
+        "asin": "B07JB9W67J"
+      }
+    },
+    "why_we_recommend": "Lacrosse shoulder pads for field players who take contact."
+  },
+  {
+    "id": "lax-shoulders-stinger",
+    "sport": "lacrosse",
+    "category": "Shoulder & Rib Pads",
+    "subCategory": "Shoulder pads",
+    "brand": "STX",
+    "name": "STX Stinger Lacrosse Shoulder Pads",
+    "listings": {
+      "ca": {
+        "asin": "B0043M4MEG",
+        "youth": true
+      },
+      "us": {
+        "asin": "B0043M4MEG",
+        "youth": true
+      }
+    },
+    "why_we_recommend": "Starter lacrosse shoulder pads with molded caps and removable bicep pads."
+  },
+  {
+    "id": "lax-ribs-stinger",
+    "sport": "lacrosse",
+    "category": "Shoulder & Rib Pads",
+    "subCategory": "Rib pads",
+    "brand": "STX",
+    "name": "STX Stinger Lacrosse Rib Pads",
+    "listings": {
+      "ca": {
+        "asin": "B00KQCBSDA"
+      }
+    },
+    "why_we_recommend": "Lacrosse rib pads that cover the ribs, kidney, and spine."
+  },
+  {
+    "id": "lax-goalie-stick",
+    "sport": "lacrosse",
+    "category": "Goalie Gear",
+    "subCategory": "Goalie stick",
+    "brand": "STX",
+    "name": "STX Eclipse 3 Complete Lacrosse Goalie Stick",
+    "listings": {
+      "ca": {
+        "asin": "B0D82LPBL1"
+      },
+      "us": {
+        "asin": "B0D82LPBL1"
+      }
+    },
+    "why_we_recommend": "A complete lacrosse goalie stick with a goalie-length handle and mesh already strung."
+  },
+  {
+    "id": "lax-goalie-gloves",
+    "sport": "lacrosse",
+    "category": "Goalie Gear",
+    "subCategory": "Goalie gloves",
+    "brand": "STX",
+    "name": "STX Cell VI Lacrosse Goalie Gloves",
+    "listings": {
+      "ca": {
+        "asin": "B0CZS3NHSZ"
+      },
+      "us": {
+        "asin": "B0CZS3NHSZ"
+      }
+    },
+    "why_we_recommend": "Lacrosse goalie gloves with extra thumb protection and a vented backhand."
+  },
+  {
+    "id": "lax-balls-stx",
+    "sport": "lacrosse",
+    "category": "Balls",
+    "subCategory": "Game balls",
+    "brand": "STX",
+    "name": "STX Lacrosse Balls, 6 Pack",
+    "listings": {
+      "ca": {
+        "asin": "B00FPFZG04"
+      },
+      "us": {
+        "asin": "B00FPFZG04"
+      }
+    },
+    "why_we_recommend": "Regulation-size lacrosse balls for field, box, and wall practice."
+  },
+  {
+    "id": "lax-balls-gladiator",
+    "sport": "lacrosse",
+    "category": "Balls",
+    "subCategory": "Game balls",
+    "brand": "Gladiator",
+    "name": "Gladiator Official Lacrosse Game Balls",
+    "listings": {
+      "ca": {
+        "asin": "B07JZDZGMH"
+      },
+      "us": {
+        "asin": "B07JZDZGMH"
+      }
+    },
+    "why_we_recommend": "Official lacrosse game balls. The listing says they meet NOCSAE standards and are SEI certified."
+  },
+  {
+    "id": "lax-bag",
+    "sport": "lacrosse",
+    "category": "Bags",
+    "subCategory": "Equipment bag",
+    "brand": "Apex Outdoors",
+    "name": "Lacrosse Backpack with Two Stick Holders",
+    "listings": {
+      "ca": {
+        "asin": "B0F23WS4KQ"
+      },
+      "us": {
+        "asin": "B0F23WS4KQ"
+      }
+    },
+    "why_we_recommend": "A lacrosse bag with stick holders and a separate shoe compartment."
+  },
+  {
+    "id": "lax-train-rebounder",
+    "sport": "lacrosse",
+    "category": "Training Aids",
+    "subCategory": "Rebounder",
+    "brand": "STX",
+    "name": "STX Multi-Position Lacrosse Training Rebounder",
+    "listings": {
+      "ca": {
+        "asin": "B0018BEGOG"
+      },
+      "us": {
+        "asin": "B0018BEGOG"
+      }
+    },
+    "why_we_recommend": "A rebounder for solo passing and catching practice."
+  },
+  {
+    "id": "lax-helmet-warrior-evo",
+    "sport": "lacrosse",
+    "category": "Helmets",
+    "subCategory": "Field helmet",
+    "brand": "Warrior",
+    "name": "Warrior Evo Lacrosse Helmet",
+    "listings": {
+      "ca": {
+        "asin": "B0815V77GQ"
+      },
+      "us": {
+        "asin": "B0815V77GQ"
+      }
+    },
+    "why_we_recommend": "A men's field lacrosse helmet. The Amazon listing states that it meets all NOCSAE standards and is SEI certified."
+  },
+  {
+    "id": "lax-w-headgear-cascade-lx",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Headgear",
+    "subCategory": "Women's lacrosse headgear",
+    "brand": "Cascade",
+    "name": "Cascade LX Women's Lacrosse Headgear and Goggle",
+    "listings": {
+      "ca": {
+        "asin": "B01N9SEOPI"
+      },
+      "us": {
+        "asin": "B01N9SEOPI"
+      }
+    },
+    "why_we_recommend": "Women's lacrosse headgear with an integrated goggle. The Amazon.ca listing states ASTM F3137 for women's lacrosse headgear and ASTM F3077 for women's lacrosse goggles."
+  },
+  {
+    "id": "lax-w-goggles-iris",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Eye Protection",
+    "subCategory": "Women's lacrosse goggles",
+    "brand": "Cascade",
+    "name": "Cascade Iris Women's Lacrosse Goggles",
+    "listings": {
+      "ca": {
+        "asin": "B000246KAI"
+      },
+      "us": {
+        "asin": "B000246KAI"
+      }
+    },
+    "why_we_recommend": "Women's lacrosse goggles. The listing states ASTM F803-03 for women's lacrosse."
+  },
+  {
+    "id": "lax-w-stick-crux-mesh",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Sticks",
+    "subCategory": "Women's complete stick",
+    "brand": "STX",
+    "name": "STX Crux 400 Women's Complete Lacrosse Stick with Crux Mesh Pocket",
+    "listings": {
+      "ca": {
+        "asin": "B0C4M7XH12"
+      },
+      "us": {
+        "asin": "B0C4M7XH12"
+      }
+    },
+    "why_we_recommend": "A women's complete lacrosse stick with a Crux head, mesh pocket, and alloy handle."
+  },
+  {
+    "id": "lax-w-stick-crux-7075",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Sticks",
+    "subCategory": "Women's complete stick",
+    "brand": "STX",
+    "name": "STX Crux 400 Women's Complete Lacrosse Stick with 7075 Handle",
+    "listings": {
+      "ca": {
+        "asin": "B07KK18DXG"
+      },
+      "us": {
+        "asin": "B07KK18DXG"
+      }
+    },
+    "why_we_recommend": "A women's complete lacrosse stick built for attack, with a 7075 alloy handle."
+  },
+  {
+    "id": "lax-w-goalie-sultra",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Goalie Gear",
+    "subCategory": "Women's goalie glove",
+    "brand": "STX",
+    "name": "STX Sultra Women's Lacrosse Goalie Glove",
+    "listings": {
+      "ca": {
+        "asin": "B0047Z17DI"
+      },
+      "us": {
+        "asin": "B0047Z17DI"
+      }
+    },
+    "why_we_recommend": "A women's lacrosse goalie glove with a narrower palm and thumb padding."
+  },
+  {
+    "id": "lax-w-balls",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Balls",
+    "subCategory": "Game balls",
+    "brand": "STX",
+    "name": "STX Lacrosse Balls, 6 Pack",
+    "listings": {
+      "ca": {
+        "asin": "B00FPFZG04"
+      },
+      "us": {
+        "asin": "B00FPFZG04"
+      }
+    },
+    "why_we_recommend": "Regulation-size lacrosse balls for women's field practice and games."
+  },
+  {
+    "id": "lax-w-rebounder",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Training Aids",
+    "subCategory": "Rebounder",
+    "brand": "STX",
+    "name": "STX Multi-Position Lacrosse Training Rebounder",
+    "listings": {
+      "ca": {
+        "asin": "B0018BEGOG"
+      },
+      "us": {
+        "asin": "B0018BEGOG"
+      }
+    },
+    "why_we_recommend": "A rebounder for women's lacrosse passing and catching practice."
+  },
+  {
+    "id": "lax-w-bag",
+    "sport": "lacrosse",
+    "aleks": true,
+    "category": "Bags",
+    "subCategory": "Equipment bag",
+    "brand": "Apex Outdoors",
+    "name": "Lacrosse Backpack with Two Stick Holders",
+    "listings": {
+      "ca": {
+        "asin": "B0F23WS4KQ"
+      },
+      "us": {
+        "asin": "B0F23WS4KQ"
+      }
+    },
+    "why_we_recommend": "A lacrosse bag that holds two sticks, goggles, and a change of shoes."
   }
 ]

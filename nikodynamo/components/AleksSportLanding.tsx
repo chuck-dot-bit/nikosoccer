@@ -20,6 +20,12 @@ const copy: Record<SportShopId, { kicker: string; title: string; lede: string; s
     lede: "Women's-fit football gloves, training gear, protective gear, and women's football apparel.",
     shop: "/aleks/nfl/shop/",
   },
+  lacrosse: {
+    kicker: "AleksDynamo lacrosse",
+    title: "Women's lacrosse",
+    lede: "Women's lacrosse sticks, goalie gloves, balls, and training aids, plus women's lacrosse headgear and goggles.",
+    shop: "/aleks/lacrosse/shop/",
+  },
 };
 
 export function AleksSportLanding({ sport }: { sport: SportShopId }) {
@@ -54,6 +60,11 @@ export function AleksSportLanding({ sport }: { sport: SportShopId }) {
           <p className="kicker">NFL</p>
           <h2>Women&apos;s NFL football</h2>
           <p>Gloves, training gear, and women&apos;s football apparel.</p>
+        </Link>
+        <Link className="sport-card" href="/aleks/lacrosse/">
+          <p className="kicker">Lacrosse</p>
+          <h2>Women&apos;s lacrosse</h2>
+          <p>Women&apos;s sticks, headgear, goggles, and training gear.</p>
         </Link>
       </nav>
     </div>
