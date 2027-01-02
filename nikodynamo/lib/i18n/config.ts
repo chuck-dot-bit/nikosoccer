@@ -57,6 +57,7 @@ export const ogLocale: Record<Locale, string> = {
 export const localizedCorePaths = [
   "/",
   "/shop",
+  "/aleks/shop",
   "/hockey/shop",
   "/cfl/shop",
   "/nfl/shop",

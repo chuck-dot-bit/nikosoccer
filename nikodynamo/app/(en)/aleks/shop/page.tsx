@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import { ShopView } from "@/components/ShopView";
+import { aleksShopCopy } from "@/lib/aleksShopCopy";
 import { pageMeta } from "@/lib/seo";
 
+const copy = aleksShopCopy("en");
+
 export const metadata: Metadata = pageMeta({
-  title: "AleksDynamo Shop",
-  description:
-    "Women's-game training gear on AleksDynamo, with Amazon affiliate links. As an Amazon Associate I earn from qualifying purchases.",
+  title: copy.title,
+  description: copy.description,
   path: "/aleks/shop",
+  locale: "en",
+  localizedPath: "/aleks/shop",
 });
 
 export default function AleksShopPage() {

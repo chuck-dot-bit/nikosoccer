@@ -81,6 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const localized = prefixedLocales.flatMap((lang) => [
     { url: `${siteUrl}/${lang}/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/shop/`, lastModified: siteUpdated },
+    { url: `${siteUrl}/${lang}/aleks/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/hockey/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/cfl/shop/`, lastModified: siteUpdated },
     { url: `${siteUrl}/${lang}/nfl/shop/`, lastModified: siteUpdated },

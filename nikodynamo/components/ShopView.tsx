@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
 import { ShopCatalog } from "@/components/ShopCatalog";
 import { AMAZON_ASSOCIATE_DISCLOSURE } from "@/lib/amazonAffiliate";
+import { aleksShopCopy } from "@/lib/aleksShopCopy";
 import { getDictionary } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/config";
 import type { SportShopId } from "@/lib/shop";
@@ -87,20 +88,21 @@ export function ShopView({
   const dict = getDictionary(locale);
   const copy = dict.shop;
   const aleks = audience === "aleks";
+  const aleksCopy = aleksShopCopy(locale);
   const sportText = sport ? sportCopy[sport] : null;
 
   return (
     <div className={`wrap page${aleks ? " aleks-page" : ""}`}>
       <PageHeader
         kicker={aleks ? "AleksDynamo" : sport ? sport.toUpperCase() : copy.kicker}
-        title={sportText ? (aleks ? sportText.aleksTitle : sportText.title) : aleks ? "AleksDynamo Shop" : copy.heading}
+        title={sportText ? (aleks ? sportText.aleksTitle : sportText.title) : aleks ? aleksCopy.title : copy.heading}
         lede={
           sportText
             ? aleks
               ? sportText.aleksLede
               : sportText.lede
             : aleks
-              ? "Women's-game training gear, gloves, and kit from the NikoDynamo catalog. Choose a country, then open the matching Amazon listing."
+              ? aleksCopy.lede
               : copy.lede
         }
       />
