@@ -4389,6 +4389,9 @@
     "listings": {
       "it": {
         "asin": "B0DHVTSPFG"
+      },
+      "fr": {
+        "asin": "B0DHVTSPFG"
       }
     }
   },
@@ -6896,6 +6899,9 @@
     "listings": {
       "fr": {
         "asin": "B0BRQXLRSP"
+      },
+      "es": {
+        "asin": "B0BRQXLRSP"
       }
     }
   },
@@ -7195,6 +7201,9 @@
     "listings": {
       "it": {
         "asin": "B071P2MQ5D"
+      },
+      "es": {
+        "asin": "B071P2MQ5D"
       }
     }
   },
@@ -7268,6 +7277,345 @@
     "listings": {
       "it": {
         "asin": "B0H7XJMR9K"
+      }
+    }
+  },
+  {
+    "id": "hb-shoes-courtstabil-fr",
+    "sport": "handball",
+    "category": "Court Shoes",
+    "subCategory": "Men's indoor court shoes",
+    "brand": "adidas",
+    "name": "adidas Men's Courtstabil Indoor Handball Shoes",
+    "why_we_recommend": "adidas Courtstabil indoor shoes with a REPETITOR midsole for handball cuts and jumps.",
+    "listings": {
+      "fr": {
+        "asin": "B0FWD8R8C6"
+      }
+    }
+  },
+  {
+    "id": "hb-ball-select-torneo-fr",
+    "sport": "handball",
+    "category": "Balls",
+    "subCategory": "Training handball",
+    "brand": "Select",
+    "name": "Select Torneo V26-28 Handball, Size 1",
+    "why_we_recommend": "An EHF-approved Select Torneo training handball with a soft synthetic cover.",
+    "listings": {
+      "fr": {
+        "asin": "B0H3RFBV2N"
+      }
+    }
+  },
+  {
+    "id": "rg-jersey-canterbury-vapodri-fr",
+    "sport": "rugby",
+    "category": "Apparel",
+    "subCategory": "Rugby training jersey",
+    "brand": "Canterbury",
+    "name": "Canterbury Vapodri Evader Men's Rugby Jersey",
+    "why_we_recommend": "A Canterbury Vapodri rugby jersey built for training sessions and match-day warm-ups.",
+    "listings": {
+      "fr": {
+        "asin": "B0815JG4V2"
+      }
+    }
+  },
+  {
+    "id": "train-garmin-vivoactive5-fr",
+    "sport": "training",
+    "category": "Sport Watches",
+    "subCategory": "GPS smartwatch",
+    "brand": "Garmin",
+    "name": "Garmin vívoactive 5 GPS Smartwatch",
+    "why_we_recommend": "A Garmin GPS smartwatch for training, recovery, and daily activity tracking.",
+    "bestSeller": true,
+    "listings": {
+      "fr": {
+        "asin": "B0CG6LLQX3"
+      }
+    }
+  },
+  {
+    "id": "train-ladder-sveltus-fr",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Agility ladder",
+    "brand": "Sveltus",
+    "name": "Sveltus Agility Ladder, 5 m",
+    "why_we_recommend": "A 10-rung agility ladder for footwork, acceleration, and change-of-direction drills.",
+    "listings": {
+      "fr": {
+        "asin": "B01HRP5QUE"
+      }
+    }
+  },
+  {
+    "id": "fit-mat-basics-tpe-fr",
+    "sport": "fitness",
+    "category": "Yoga Mats",
+    "subCategory": "TPE exercise mat",
+    "brand": "Amazon Basics",
+    "name": "Amazon Basics 1/4 Inch TPE Exercise Yoga Mat",
+    "why_we_recommend": "A non-slip TPE mat with a carry strap for yoga, mobility, and home workouts.",
+    "bestSeller": true,
+    "listings": {
+      "fr": {
+        "asin": "B0DM6GLX8J"
+      }
+    }
+  },
+  {
+    "id": "cfl-guard-venum-fr",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Football mouthguard",
+    "brand": "Venum",
+    "name": "Venum Elite OG Mouthguard",
+    "why_we_recommend": "A Venum lipguard mouthguard made for American football contact.",
+    "listings": {
+      "fr": {
+        "asin": "B0FBX8FDBR"
+      }
+    }
+  },
+  {
+    "id": "cfl-guard-sd3300-fr",
+    "sport": "cfl",
+    "category": "Protective Gear",
+    "subCategory": "Lipguard mouthguard",
+    "brand": "Shock Doctor",
+    "name": "Shock Doctor 3300 Max Air Flow Lipguard",
+    "why_we_recommend": "A Shock Doctor Max Air Flow lipguard with a wide breathing channel for football.",
+    "listings": {
+      "fr": {
+        "asin": "B07BLZH967"
+      }
+    }
+  },
+  {
+    "id": "cfl-tee-franklin-fr",
+    "sport": "cfl",
+    "category": "Training Gear",
+    "subCategory": "Kicking tee",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports Pro T Kicking Tee",
+    "why_we_recommend": "A Franklin Pro T kicking tee for field-goal and kickoff practice.",
+    "listings": {
+      "fr": {
+        "asin": "B001AXAAGA"
+      }
+    }
+  },
+  {
+    "id": "nfl-guard-venum-fr",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Football mouthguard",
+    "brand": "Venum",
+    "name": "Venum Elite OG Mouthguard",
+    "why_we_recommend": "A Venum lipguard mouthguard made for American football contact.",
+    "listings": {
+      "fr": {
+        "asin": "B0FBX8FDBR"
+      }
+    }
+  },
+  {
+    "id": "nfl-guard-sd3300-fr",
+    "sport": "nfl",
+    "category": "Protective Gear",
+    "subCategory": "Lipguard mouthguard",
+    "brand": "Shock Doctor",
+    "name": "Shock Doctor 3300 Max Air Flow Lipguard",
+    "why_we_recommend": "A Shock Doctor Max Air Flow lipguard with a wide breathing channel for football.",
+    "listings": {
+      "fr": {
+        "asin": "B07BLZH967"
+      }
+    }
+  },
+  {
+    "id": "nfl-tee-franklin-fr",
+    "sport": "nfl",
+    "category": "Training Gear",
+    "subCategory": "Kicking tee",
+    "brand": "Franklin Sports",
+    "name": "Franklin Sports Pro T Kicking Tee",
+    "why_we_recommend": "A Franklin Pro T kicking tee for field-goal and kickoff practice.",
+    "listings": {
+      "fr": {
+        "asin": "B001AXAAGA"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-adidas-essnova-us",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Carbon padel racket",
+    "brand": "adidas",
+    "name": "adidas ESSNOVA Carbon 3.1 Padel Racket",
+    "why_we_recommend": "An adidas carbon padel racket for players who want a firmer, more responsive face.",
+    "listings": {
+      "us": {
+        "asin": "B09MS98PTN"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-head-vibe-uk",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Beginner padel racket",
+    "brand": "HEAD",
+    "name": "HEAD Vibe 2025 Padel Racquet",
+    "why_we_recommend": "A HEAD Vibe padel racket with a large sweet spot for club and casual play.",
+    "bestSeller": true,
+    "listings": {
+      "uk": {
+        "asin": "B0DQKKT6Z3"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-bullpadel-nitro-es",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Power padel racket",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Nitro Power 2027 Padel Racket",
+    "why_we_recommend": "A Bullpadel Nitro Power racket with a diamond shape for attacking padel play.",
+    "listings": {
+      "es": {
+        "asin": "B0HG1VYLB6"
+      }
+    }
+  },
+  {
+    "id": "pd-racket-bullpadel-pearl-es",
+    "sport": "padel",
+    "category": "Rackets",
+    "subCategory": "Power padel racket",
+    "brand": "Bullpadel",
+    "name": "Bullpadel Pearl 2026 Padel Racket",
+    "why_we_recommend": "A Bullpadel Pearl racket with a high balance for powerful finishes at the net.",
+    "listings": {
+      "es": {
+        "asin": "B0FHC3XXMC"
+      }
+    }
+  },
+  {
+    "id": "run-asics-gt1000-14-ca",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's stability trainer",
+    "brand": "ASICS",
+    "name": "ASICS Men's GT-1000 14 Running Shoes",
+    "why_we_recommend": "ASICS GT-1000 14 shoes with FF BLAST cushioning for daily road running.",
+    "listings": {
+      "ca": {
+        "asin": "B0F5YK7NG8"
+      }
+    }
+  },
+  {
+    "id": "run-adidas-duramo-sl2-us",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's daily trainer",
+    "brand": "adidas",
+    "name": "adidas Men's Duramo SL 2 Running Shoes",
+    "why_we_recommend": "adidas Duramo SL 2 shoes with LIGHTMOTION cushioning for everyday road runs.",
+    "listings": {
+      "us": {
+        "asin": "B0D2JFR1JP"
+      }
+    }
+  },
+  {
+    "id": "run-adidas-duramo-sl2-de",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's daily trainer",
+    "brand": "adidas",
+    "name": "adidas Men's Duramo SL 2 Running Shoes",
+    "why_we_recommend": "adidas Duramo SL 2 shoes with LIGHTMOTION cushioning for everyday road runs.",
+    "listings": {
+      "de": {
+        "asin": "B0CYT8GJMB"
+      }
+    }
+  },
+  {
+    "id": "run-adidas-adizero-sl2-de",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's tempo trainer",
+    "brand": "adidas",
+    "name": "adidas Men's Adizero SL2 Running Shoes",
+    "why_we_recommend": "adidas Adizero SL2 shoes with Lightstrike Pro cushioning for faster training runs.",
+    "listings": {
+      "de": {
+        "asin": "B0GXFK9TFR"
+      }
+    }
+  },
+  {
+    "id": "run-adidas-duramo-sl2-fr",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's daily trainer",
+    "brand": "adidas",
+    "name": "adidas Men's Duramo SL 2 Running Shoes",
+    "why_we_recommend": "adidas Duramo SL 2 shoes with LIGHTMOTION cushioning for everyday road runs.",
+    "listings": {
+      "fr": {
+        "asin": "B0FW9739L7"
+      }
+    }
+  },
+  {
+    "id": "run-adidas-duramo-sl2-it",
+    "sport": "running",
+    "category": "Running Shoes",
+    "subCategory": "Men's daily trainer",
+    "brand": "adidas",
+    "name": "adidas Men's Duramo SL 2 Running Shoes",
+    "why_we_recommend": "adidas Duramo SL 2 shoes with LIGHTMOTION cushioning for everyday road runs.",
+    "listings": {
+      "it": {
+        "asin": "B0FW3RQFQ1"
+      }
+    }
+  },
+  {
+    "id": "train-ladder-sveltus-it",
+    "sport": "training",
+    "category": "Training Aids",
+    "subCategory": "Agility ladder",
+    "brand": "Sveltus",
+    "name": "Sveltus Agility Ladder, 5 m",
+    "why_we_recommend": "A 10-rung agility ladder for footwork, acceleration, and change-of-direction drills.",
+    "listings": {
+      "it": {
+        "asin": "B01HRP5QUE"
+      }
+    }
+  },
+  {
+    "id": "fit-bands-portentum-it",
+    "sport": "fitness",
+    "category": "Resistance Bands",
+    "subCategory": "Loop band set",
+    "brand": "PORTENTUM",
+    "name": "PORTENTUM Resistance Bands, Set of 5",
+    "why_we_recommend": "A five-band resistance set for strength, mobility, and home workouts.",
+    "listings": {
+      "it": {
+        "asin": "B0CPYH9DTB"
       }
     }
   }
